@@ -3,7 +3,7 @@
         "source": "ICNScraper",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.022497967335705957,
+        "duration_minutes": 0.025920074914271632,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -16,7 +16,7 @@
         "source": "GapkiScraper",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.05458538371603936,
+        "duration_minutes": 0.04518771436996758,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -29,26 +29,20 @@
         "source": "MinerbaScraper",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.2548051232782503,
+        "duration_minutes": 0.051483614401270944,
         "requests": 1,
-        "successful_requests": 0,
-        "failed_requests": 1,
-        "http_statuses": [],
-        "failures": [
-            {
-                "stage": "fetch",
-                "url": "https://www.minerba.esdm.go.id/berita/minerba/1",
-                "status": null,
-                "reason": "ConnectionError",
-                "message": "HTTPSConnectionPool(host='www.minerba.esdm.go.id', port=443): Max retries exceeded with url: /berita/minerba/1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.minerba.esdm.go.id', port=443): Failed to resolve 'www.minerba.esdm.go.id' ([Errno -5] No address associated with hostname)\"))"
-            }
-        ]
+        "successful_requests": 1,
+        "failed_requests": 0,
+        "http_statuses": [
+            200
+        ],
+        "failures": []
     },
     {
         "source": "IdnMinerScraper",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.008811581701350709,
+        "duration_minutes": 0.015462728131872912,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -60,8 +54,8 @@
     {
         "source": "IDNFinancialScraper",
         "date": "20261129",
-        "articles_found": 1,
-        "duration_minutes": 0.004035501515803238,
+        "articles_found": 4,
+        "duration_minutes": 0.005425661018428703,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -73,21 +67,22 @@
     {
         "source": "BisnisMarket",
         "date": "20261129",
-        "articles_found": 2,
-        "duration_minutes": 1.3593740393718083,
-        "requests": 10,
-        "successful_requests": 5,
-        "failed_requests": 5,
+        "articles_found": 5,
+        "duration_minutes": 2.805176869415057,
+        "requests": 11,
+        "successful_requests": 9,
+        "failed_requests": 2,
         "http_statuses": [
             403,
             200,
             403,
             200,
-            403,
             200,
-            403,
             200,
-            403,
+            200,
+            200,
+            200,
+            200,
             200
         ],
         "failures": [
@@ -100,28 +95,7 @@
             },
             {
                 "stage": "fetch",
-                "url": "https://www.bisnis.com/index?categoryId=5&type=indeks&page=1",
-                "status": 403,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 403"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://finansial.bisnis.com/read/20261129/89/2025222/kantongi-peringkat-kredit-solid-transaksi-repo-obligasi-smf-tembus-rp13-triliun",
-                "status": 403,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 403"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://finansial.bisnis.com/read/20261129/89/2025220/sarana-multigriya-smf-salurkan-flpp-senilai-rp3821-triliun-per-september-2026",
-                "status": 403,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 403"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.bisnis.com/index?categoryId=5&type=indeks&page=2",
+                "url": "https://market.bisnis.com/read/20261129/235/2025233/harga-buyback-emas-antam-ubs-galeri-24-di-pegadaian-hari-ini-minggu-29-november-2026",
                 "status": 403,
                 "reason": "HTTPStatusError",
                 "message": "Received status code 403"
@@ -132,7 +106,7 @@
         "source": "BloombergTechnoz",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.011113552136036257,
+        "duration_minutes": 0.020151538432886203,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -144,12 +118,18 @@
     {
         "source": "InvestorID",
         "date": "20261129",
-        "articles_found": 0,
-        "duration_minutes": 0.24969865669651578,
-        "requests": 6,
-        "successful_requests": 6,
+        "articles_found": 2,
+        "duration_minutes": 0.5713642274650435,
+        "requests": 12,
+        "successful_requests": 12,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
             200,
             200,
             200,
@@ -163,7 +143,7 @@
         "source": "AbafScraper",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.11251508030109107,
+        "duration_minutes": 0.0074606084963306785,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -177,22 +157,42 @@
         "source": "JakartaGlobe",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.08271696586161852,
-        "requests": 3,
-        "successful_requests": 3,
-        "failed_requests": 0,
+        "duration_minutes": 0.5237210208162044,
+        "requests": 8,
+        "successful_requests": 6,
+        "failed_requests": 2,
         "http_statuses": [
             200,
             200,
+            200,
+            200,
+            200,
+            409,
+            407,
             200
         ],
-        "failures": []
+        "failures": [
+            {
+                "stage": "fetch",
+                "url": "https://jakartaglobe.id/business/jci-rallies-373-as-msci-reform-hopes-lift-indonesia-stocks",
+                "status": 409,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 409"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://jakartaglobe.id/business/jci-rallies-373-as-msci-reform-hopes-lift-indonesia-stocks",
+                "status": 407,
+                "reason": "WebUnlockerError",
+                "message": "Invalid authentication: check credentials and retry. Bright Data credentials include your account ID, zone name and password"
+            }
+        ]
     },
     {
         "source": "AntaraNews",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.027429498638957737,
+        "duration_minutes": 0.01418566336700072,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -206,7 +206,7 @@
         "source": "AsianTelecom",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.0265791237509499,
+        "duration_minutes": 0.013434517267160117,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -220,7 +220,7 @@
         "source": "JakartaPost",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.021083539134512344,
+        "duration_minutes": 0.03218234323430806,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -233,12 +233,16 @@
     {
         "source": "KontanInvestasi",
         "date": "20261129",
-        "articles_found": 1,
-        "duration_minutes": 0.14325178820484627,
-        "requests": 3,
-        "successful_requests": 3,
+        "articles_found": 6,
+        "duration_minutes": 0.4814242722466588,
+        "requests": 7,
+        "successful_requests": 7,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
             200,
             200,
             200
@@ -249,7 +253,7 @@
         "source": "EmitenNews",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.02460622750222683,
+        "duration_minutes": 0.02714187277791401,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -263,7 +267,7 @@
         "source": "BCANews",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.017359692386041084,
+        "duration_minutes": 0.014361132968527575,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -275,21 +279,8 @@
     {
         "source": "CNBCMarket",
         "date": "20261129",
-        "articles_found": 0,
-        "duration_minutes": 0.005434484585809211,
-        "requests": 1,
-        "successful_requests": 1,
-        "failed_requests": 0,
-        "http_statuses": [
-            200
-        ],
-        "failures": []
-    },
-    {
-        "source": "CNNEkonomi",
-        "date": "20261129",
-        "articles_found": 1,
-        "duration_minutes": 0.045410453962783016,
+        "articles_found": 2,
+        "duration_minutes": 0.013532902634081741,
         "requests": 3,
         "successful_requests": 3,
         "failed_requests": 0,
@@ -301,17 +292,33 @@
         "failures": []
     },
     {
+        "source": "CNNEkonomi",
+        "date": "20261129",
+        "articles_found": 3,
+        "duration_minutes": 0.03540191537855814,
+        "requests": 5,
+        "successful_requests": 5,
+        "failed_requests": 0,
+        "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200
+        ],
+        "failures": []
+    },
+    {
         "source": "KompasMoney",
         "date": "20261129",
-        "articles_found": 0,
-        "duration_minutes": 0.12162322581280023,
-        "requests": 3,
-        "successful_requests": 0,
-        "failed_requests": 3,
+        "articles_found": 7,
+        "duration_minutes": 0.09866668448473016,
+        "requests": 2,
+        "successful_requests": 1,
+        "failed_requests": 1,
         "http_statuses": [
             202,
-            202,
-            407
+            200
         ],
         "failures": [
             {
@@ -320,20 +327,6 @@
                 "status": 202,
                 "reason": "HTTPStatusError",
                 "message": "Received status code 202"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://money.kompas.com/sitemap-news-money.xml",
-                "status": 202,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 202"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://money.kompas.com/sitemap-news-money.xml",
-                "status": 407,
-                "reason": "WebUnlockerError",
-                "message": "Invalid authentication: check credentials and retry. Bright Data credentials include your account ID, zone name and password"
             }
         ]
     },
@@ -341,7 +334,7 @@
         "source": "FinanceDetik",
         "date": "20261129",
         "articles_found": 0,
-        "duration_minutes": 0.004220747016370296,
+        "duration_minutes": 0.03480464559979737,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -353,12 +346,13 @@
     {
         "source": "KontanKeuangan",
         "date": "20261129",
-        "articles_found": 0,
-        "duration_minutes": 0.012830397106396656,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 1,
+        "duration_minutes": 0.029976330984694263,
+        "requests": 2,
+        "successful_requests": 2,
         "failed_requests": 0,
         "http_statuses": [
+            200,
             200
         ],
         "failures": []
