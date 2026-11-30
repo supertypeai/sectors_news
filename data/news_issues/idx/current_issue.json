@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-11-30",
   "window_start": "2026-11-29T13:50:00Z",
-  "window_end": "2026-11-30T05:57:12Z",
+  "window_end": "2026-11-30T09:57:29Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -16,12 +16,26 @@
     "supporting_news_ids": [
       34078
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
-    "market_structure_policy": [
+    "macro_flows": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "Rupiah closes at a record-low level against the US dollar",
+        "headline": "Rupiah closes at record-low Rp18,394 per US dollar",
+        "blurb": "It weakened 0.35% from Friday’s close of Rp18,330. At 15:00 WIB, it was Asia’s worst-performing currency after touching Rp18,403 intraday.",
+        "tickers": [],
+        "supporting_news_ids": [
+          34090
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_03",
         "slot": "story",
         "event": "MSCI November 2026 rebalancing removes BRPT and BRMS from Global Standard indexes",
         "headline": "MSCI removes two stocks, BRPT and BRMS, from Global Standard indexes",
@@ -40,12 +54,25 @@
         "supporting_news_ids": [
           34068
         ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "MSCI considers reclassifying Indonesia as a Standalone Market",
+        "headline": "MSCI consults on standalone status as Mirae sees Rp202.18 trillion at risk",
+        "blurb": "Mirae Asset Sekuritas sees a Standalone Market outcome as most likely and says it would remove Indonesian stocks from the MSCI Emerging Markets index. The consultation runs through 30 April 2027, with MSCI’s decision due by 30 June 2027.",
+        "tickers": [],
+        "supporting_news_ids": [
+          34094,
+          34080
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "deals_control": [
       {
-        "id": "cur_03",
+        "id": "cur_05",
         "slot": "story",
         "event": "IDEA shareholders approve Nawasena acquisition of a 66.58% stake",
         "headline": "IDEA shareholders approve Nawasena's acquisition of a 66.58% stake",
@@ -56,27 +83,43 @@
         "supporting_news_ids": [
           34075
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_04",
+        "id": "cur_06",
         "slot": "story",
-        "event": "UNVR agrees to sell its food business to McCormick",
+        "event": "Unilever Indonesia agrees to sell its food business to McCormick",
         "headline": "UNVR agrees to sell food business to McCormick for Rp20.5 trillion",
-        "blurb": "UOB Kay Hian recommends buying Unilever Indonesia shares with a Rp1,800 target price. The price excludes VAT, and the sale includes the Bango and Royco brands; it awaits regulatory approval, will be discussed at a shareholder meeting on 29 January 2027 and is targeted to close by mid-2027.",
+        "blurb": "The agreement, signed on 27 November, covers Bango and Royco, and the price excludes VAT. The sale remains subject to regulatory approval, with closing expected around mid-2027 after Unilever’s global Foods separation; shareholders will discuss it on 29 January 2027. UOB Kay Hian cut its 2026 and 2027 net profit forecasts by 1.9% and 6.4%, respectively.",
         "tickers": [
           "UNVR.JK"
         ],
         "supporting_news_ids": [
+          34087,
           34076,
           34066
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: UOB Kay Hian recommends buying with a Rp1,800 target price."
+        "copy_decision": "rewritten: 1 new articles with a new fact: UOB Kay Hian cut its 2026 and 2027 net profit forecasts by 1.9% and 6.4%, respectively."
+      },
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "Tokyu Construction acquires a 25% stake in DGIK from GDK",
+        "headline": "Tokyu Construction acquires 25% of DGIK from GDK for up to Rp199 per share",
+        "blurb": "Nusa Konstruksi completed the transfer of 1.38 billion shares from GDK to Tokyu, at Rp166 and Rp165 per share. Initial payment settlement is complete, while additional payments depend on the company’s 2026 and 2027 performance. Tokyu now holds 25%, while GDK retains 50.7% and remains the controlling shareholder.",
+        "tickers": [
+          "DGIK.JK"
+        ],
+        "supporting_news_ids": [
+          34089,
+          34092
+        ],
+        "copy_decision": "new story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_05",
+        "id": "cur_08",
         "slot": "story",
         "event": "BPI Danantara reports April–December 2025 consolidated net profit",
         "headline": "BPI Danantara reports Rp203.4 trillion April–December 2025 net profit",
@@ -90,7 +133,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_06",
+        "id": "cur_09",
         "slot": "story",
         "event": "XLSMART reports customer growth and targets 5G coverage in over 100 cities",
         "headline": "EXCL reports 1% customer growth and targets 5G in over 100 cities",
@@ -101,12 +144,26 @@
         "supporting_news_ids": [
           34079
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "BTN reports 16.55% net profit growth through October 2026",
+        "headline": "BBTN reports 16.55% net profit growth through October",
+        "blurb": "BTN's consolidated net profit reached Rp2.92 trillion, up from Rp2.50 trillion a year earlier. Credit and financing grew 13.67% to Rp438.31 trillion, while assets rose 11.94% to Rp563.61 trillion.",
+        "tickers": [
+          "BBTN.JK"
+        ],
+        "supporting_news_ids": [
+          34093
+        ],
         "copy_decision": "new story"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_07",
+        "id": "cur_11",
         "slot": "story",
         "event": "Allo Bank realizes Rp293.17 billion share buyback",
         "headline": "BBHI realizes Rp293.17 billion share buyback",
@@ -120,7 +177,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_08",
+        "id": "cur_12",
         "slot": "story",
         "event": "CBDK plans Rp150 billion share buyback",
         "headline": "CBDK plans share buyback of up to Rp150 billion",
@@ -129,15 +186,16 @@
           "CBDK.JK"
         ],
         "supporting_news_ids": [
+          34091,
           34077
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: 1 new articles, no new fact"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_09",
+      "id": "cur_13",
       "slot": "flash",
       "event": "PTPP completes Harapan Kita-Tokushukai Building",
       "headline": "PT PP (Persero) Tbk (PTPP) Completes Harapan Kita-Tokushukai Building On Schedule",
@@ -152,7 +210,21 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_14",
+      "slot": "flash",
+      "event": "AVIA buys Palembang land for a mortar plant",
+      "headline": "PT Avia Avian Tbk (AVIA) Buys Rp46.75 Billion Land in Palembang to Build Mortar Plant",
+      "blurb": null,
+      "tickers": [
+        "AVIA.JK"
+      ],
+      "supporting_news_ids": [
+        34086
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_15",
       "slot": "flash",
       "event": "BFIN announces interim dividend of Rp35 per share",
       "headline": "PT BFI Finance Indonesia Tbk (BFIN) to Pay Interim Dividend of Rp 35 Per Share",
@@ -166,7 +238,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_16",
       "slot": "flash",
       "event": "IFG insurers sign merger agreement with Jasindo as surviving entity",
       "headline": "Jasindo will survive its planned merger with BRI Insurance and JRP, with the IFG Group retaining a 56.72% stake.",
@@ -176,42 +248,49 @@
         34071,
         34070
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The merger is targeted to take effect on 1 January 2027."
-    },
-    {
-      "id": "cur_12",
-      "slot": "flash",
-      "event": "MSCI classification consultation prompts estimate of potential Indonesian market outflows",
-      "headline": "Foreign Investors Could Withdraw Up to Rp110 Trillion from Indonesian Stock Market if Reclassified as Standalone Market",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        34080
-      ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-01-29",
-      "timing_label": "29 Jan 2027",
-      "title": "UNVR shareholders vote on proposed Rp20.5 trillion food-business sale",
+      "sort_date": "2026-12-01",
+      "timing_label": "1 Dec",
+      "title": "MSCI November index changes take effect, removing BRPT and BRMS from Global Standard",
       "tickers": [
-        "UNVR.JK"
+        "AVIA.JK",
+        "BRMS.JK",
+        "BRPT.JK",
+        "CTRA.JK",
+        "EMTK.JK",
+        "JSMR.JK",
+        "MTEL.JK",
+        "RAJA.JK",
+        "WIFI.JK"
       ],
       "supporting_news_ids": [
-        34076,
-        34066
+        34068
       ]
     },
     {
       "id": "wtw_02",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "MSCI decision due on Indonesia's market classification",
+      "sort_date": "2027-01-01",
+      "timing_label": "1 Jan 2027",
+      "title": "Jasindo merger with BRINS and JRP takes effect",
       "tickers": [],
       "supporting_news_ids": [
+        34071,
+        34070
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2027-04-30",
+      "timing_label": "30 Apr 2027",
+      "title": "MSCI consultation on Indonesia's market classification closes",
+      "tickers": [],
+      "supporting_news_ids": [
+        34094,
         34080
       ]
     }
