@@ -1,33 +1,82 @@
 {
   "issue_date": "2026-11-30",
   "window_start": "2026-11-29T13:50:00Z",
-  "window_end": "2026-11-30T01:47:15Z",
+  "window_end": "2026-11-30T05:57:12Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "MSCI November 2026 index rebalancing takes effect",
-    "headline": "MSCI November rebalancing takes effect on 1 December with two Global Standard exits",
-    "blurb": "The changes were implemented at the close of trading on 30 November. Barito Pacific and Bumi Resources Minerals were removed from the Global Standard Indexes, with Bumi Resources Minerals the sole Indonesian addition to the Small Cap Index; no Indonesian issuers joined Global Standard. BRI Danareksa Sekuritas said investors should watch for potential ownership adjustments and transaction volatility ahead of the effective date.",
+    "event": "Bareskrim signals possible stock-manipulation probe into BREN and CUAN",
+    "headline": "Bareskrim signals possible BREN, CUAN probes after DSSA case with Rp16 trillion losses",
+    "blurb": "The separate Dian Swastatika Sentosa case involved three suspects over alleged stock inflation through fictitious trades from 2023 to 2025. Investigators have examined about 61 witnesses and two expert witnesses, while OJK imposed a Rp1.5 trillion fine related to the case.",
     "tickers": [
-      "BRPT.JK",
-      "BRMS.JK",
-      "AVIA.JK",
-      "RAJA.JK",
-      "JSMR.JK",
-      "EMTK.JK",
-      "WIFI.JK",
-      "CTRA.JK",
-      "MTEL.JK"
+      "DSSA.JK",
+      "BREN.JK",
+      "CUAN.JK"
     ],
     "supporting_news_ids": [
-      34068
+      34078
     ],
     "copy_decision": "new story"
   },
   "sections": {
-    "earnings_guidance": [
+    "market_structure_policy": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "MSCI November 2026 rebalancing removes BRPT and BRMS from Global Standard indexes",
+        "headline": "MSCI removes two stocks, BRPT and BRMS, from Global Standard indexes",
+        "blurb": "BRPT shares rose 26.40% to Rp790 this week, according to Stockbit data. The changes take effect on 1 December, with BRMS the sole addition to the MSCI Small Cap Index.",
+        "tickers": [
+          "BRPT.JK",
+          "BRMS.JK",
+          "AVIA.JK",
+          "RAJA.JK",
+          "JSMR.JK",
+          "EMTK.JK",
+          "WIFI.JK",
+          "CTRA.JK",
+          "MTEL.JK"
+        ],
+        "supporting_news_ids": [
+          34068
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "IDEA shareholders approve Nawasena acquisition of a 66.58% stake",
+        "headline": "IDEA shareholders approve Nawasena's acquisition of a 66.58% stake",
+        "blurb": "Nawasena Nugra Investama will acquire 707.32 million shares for about Rp38 billion, or Rp53.73 per share. At the 12 November meeting, shareholders also approved board changes, including Dimas Beck's appointment as independent commissioner.",
+        "tickers": [
+          "IDEA.JK"
+        ],
+        "supporting_news_ids": [
+          34075
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "UNVR agrees to sell its food business to McCormick",
+        "headline": "UNVR agrees to sell food business to McCormick for Rp20.5 trillion",
+        "blurb": "UOB Kay Hian recommends buying Unilever Indonesia shares with a Rp1,800 target price. The price excludes VAT, and the sale includes the Bango and Royco brands; it awaits regulatory approval, will be discussed at a shareholder meeting on 29 January 2027 and is targeted to close by mid-2027.",
+        "tickers": [
+          "UNVR.JK"
+        ],
+        "supporting_news_ids": [
+          34076,
+          34066
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: UOB Kay Hian recommends buying with a Rp1,800 target price."
+      }
+    ],
+    "earnings_guidance": [
+      {
+        "id": "cur_05",
         "slot": "story",
         "event": "BPI Danantara reports April–December 2025 consolidated net profit",
         "headline": "BPI Danantara reports Rp203.4 trillion April–December 2025 net profit",
@@ -38,28 +87,26 @@
         "supporting_news_ids": [
           34061
         ],
-        "copy_decision": "new story"
-      }
-    ],
-    "deals_control": [
+        "copy_decision": "kept: same articles"
+      },
       {
-        "id": "cur_03",
+        "id": "cur_06",
         "slot": "story",
-        "event": "Unilever Indonesia divests food business to McCormick Foods Indonesia",
-        "headline": "UNVR to divest Rp20.5 trillion food business to McCormick Foods Indonesia",
-        "blurb": "Unilever Indonesia’s transaction is valued excluding VAT, awaits regulatory approval and is targeted to close by mid-2027. The sale supports its shift to a pure-play home and personal care company. UOB Kay Hian cut 2026 and 2027 net profit forecasts by 1.9% and 6.4%, respectively.",
+        "event": "XLSMART reports customer growth and targets 5G coverage in over 100 cities",
+        "headline": "EXCL reports 1% customer growth and targets 5G in over 100 cities",
+        "blurb": "XLSMART's mobile customer base reached 70 million in Q3 2026. Blanket 5G coverage stood at 80 cities and regencies as of 3 November, with about 36,000 5G BTS among roughly 297,000 total. The company aims to extend coverage to over 100 cities by end-2026.",
         "tickers": [
-          "UNVR.JK"
+          "EXCL.JK"
         ],
         "supporting_news_ids": [
-          34066
+          34079
         ],
         "copy_decision": "new story"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_04",
+        "id": "cur_07",
         "slot": "story",
         "event": "Allo Bank realizes Rp293.17 billion share buyback",
         "headline": "BBHI realizes Rp293.17 billion share buyback",
@@ -70,13 +117,27 @@
         "supporting_news_ids": [
           34067
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "CBDK plans Rp150 billion share buyback",
+        "headline": "CBDK plans share buyback of up to Rp150 billion",
+        "blurb": "The buyback, including transaction fees, will use internal cash rather than debt and is scheduled to run from 30 November to 28 February 2027. Pro forma, assets would fall 0.67%, while earnings per share stays at Rp13,717.98 and ROE rises from 13.68% to 13.83%.",
+        "tickers": [
+          "CBDK.JK"
+        ],
+        "supporting_news_ids": [
+          34077
+        ],
         "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
+      "id": "cur_09",
       "slot": "flash",
       "event": "PTPP completes Harapan Kita-Tokushukai Building",
       "headline": "PT PP (Persero) Tbk (PTPP) Completes Harapan Kita-Tokushukai Building On Schedule",
@@ -88,10 +149,10 @@
       "supporting_news_ids": [
         34062
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_06",
+      "id": "cur_10",
       "slot": "flash",
       "event": "BFIN announces interim dividend of Rp35 per share",
       "headline": "PT BFI Finance Indonesia Tbk (BFIN) to Pay Interim Dividend of Rp 35 Per Share",
@@ -102,17 +163,30 @@
       "supporting_news_ids": [
         34064
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_11",
       "slot": "flash",
-      "event": "Three state-owned insurers sign conditional merger agreement",
-      "headline": "Three State-Owned General Insurers to Merge with PT Asuransi Jasa Indonesia (Jasindo) as Surviving Entity",
+      "event": "IFG insurers sign merger agreement with Jasindo as surviving entity",
+      "headline": "Jasindo will survive its planned merger with BRI Insurance and JRP, with the IFG Group retaining a 56.72% stake.",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
+        34071,
         34070
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The merger is targeted to take effect on 1 January 2027."
+    },
+    {
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "MSCI classification consultation prompts estimate of potential Indonesian market outflows",
+      "headline": "Foreign Investors Could Withdraw Up to Rp110 Trillion from Indonesian Stock Market if Reclassified as Standalone Market",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34080
       ],
       "copy_decision": "new story"
     }
@@ -120,44 +194,25 @@
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-01",
-      "timing_label": "1 Dec",
-      "title": "MSCI November index changes take effect, removing BRPT and BRMS from Standard Index",
+      "sort_date": "2027-01-29",
+      "timing_label": "29 Jan 2027",
+      "title": "UNVR shareholders vote on proposed Rp20.5 trillion food-business sale",
       "tickers": [
-        "AVIA.JK",
-        "BRMS.JK",
-        "BRPT.JK",
-        "CTRA.JK",
-        "EMTK.JK",
-        "JSMR.JK",
-        "MTEL.JK",
-        "RAJA.JK",
-        "WIFI.JK"
+        "UNVR.JK"
       ],
       "supporting_news_ids": [
-        34068
+        34076,
+        34066
       ]
     },
     {
       "id": "wtw_02",
-      "sort_date": "2026-12-02",
-      "timing_label": "2 Dec",
-      "title": "BBHI share buyback period ends",
-      "tickers": [
-        "BBHI.JK"
-      ],
-      "supporting_news_ids": [
-        34067
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-01-01",
-      "timing_label": "1 Jan 2027",
-      "title": "Jasindo merger with BRI Insurance and JRP targeted to take effect",
+      "sort_date": "2027-06-30",
+      "timing_label": "By 30 Jun 2027",
+      "title": "MSCI decision due on Indonesia's market classification",
       "tickers": [],
       "supporting_news_ids": [
-        34070
+        34080
       ]
     }
   ]
