@@ -1,39 +1,25 @@
 {
   "issue_date": "2026-12-01",
   "window_start": "2026-11-30T13:50:00Z",
-  "window_end": "2026-12-01T01:47:23Z",
+  "window_end": "2026-12-01T05:57:27Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Rupiah closes at a record low near Rp18,400 per US dollar",
-    "headline": "Rupiah closes at record low of Rp18,390 per US dollar",
-    "blurb": "After its close at Rp18,390 per US dollar, the rupiah repeatedly broke through Rp18,400 in NDF trading, while five-year domestic bond yields reached 7.64%, their highest since 2019. Pressure came from a 0.39% rise in the dollar index to 104.42, year-end corporate dollar demand and concerns over possible MSCI reclassification. Markets await BPS inflation data, with Bloomberg consensus at 3.11% and some economists forecasting as high as 3.28%.",
-    "tickers": [],
-    "supporting_news_ids": [
-      34135
+    "event": "Unilever Indonesia agrees to sell its Foods business to McCormick",
+    "headline": "UNVR agrees to sell Foods business to McCormick for Rp20.5 trillion",
+    "blurb": "The sale covers Bango soy sauce and Royco seasoning and forms part of a broader partnership announced in March 2026. The Rp20.5 trillion valuation excludes value-added tax. The move supports Unilever Indonesia’s strategy to focus on Beauty & Wellbeing, Personal Care and Home Care. Foods will continue operating within Unilever Indonesia during the transition, with completion expected by mid-2027 pending regulatory approval.",
+    "tickers": [
+      "UNVR.JK"
     ],
-    "copy_decision": "new story"
+    "supporting_news_ids": [
+      34145
+    ],
+    "copy_decision": "rewritten: moved from story to lead"
   },
   "sections": {
-    "deals_control": [
-      {
-        "id": "cur_02",
-        "slot": "story",
-        "event": "Unilever Indonesia agrees to sell its Foods business to McCormick",
-        "headline": "UNVR agrees to sell Foods business to McCormick for Rp20.5 trillion",
-        "blurb": "The valuation excludes VAT and includes Bango and Royco, supporting Unilever Indonesia’s strategy to focus on Beauty & Wellbeing, Personal Care and Home Care. The Foods business will remain part of Unilever Indonesia during the transition, with completion expected by mid-2027 pending regulatory approval.",
-        "tickers": [
-          "UNVR.JK"
-        ],
-        "supporting_news_ids": [
-          34145
-        ],
-        "copy_decision": "new story"
-      }
-    ],
     "earnings_guidance": [
       {
-        "id": "cur_03",
+        "id": "cur_02",
         "slot": "story",
         "event": "Singaraja Putra reports 1,850% net profit increase",
         "headline": "SINI reports 1,850% net profit increase to Rp670.79 billion",
@@ -44,33 +30,50 @@
         "supporting_news_ids": [
           34142
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "BNI reports October 2026 profit and loan growth",
+        "headline": "BBNI reports Rp18.28 trillion profit through October as loans grow 21.23%",
+        "blurb": "BNI’s net profit rose 8.01% year on year from Rp16.93 trillion, while net interest income increased 12.60% to Rp35.97 trillion. Third-party funds grew 22.08% to Rp1,112.69 trillion, and the loan-to-deposit ratio eased to 86.64% from 87.25%.",
+        "tickers": [
+          "BBNI.JK"
+        ],
+        "supporting_news_ids": [
+          34172
+        ],
         "copy_decision": "new story"
       },
       {
         "id": "cur_04",
         "slot": "story",
-        "event": "Medco Energi reports nine-month 2026 net profit surge",
-        "headline": "MEDC reports nine-month net profit up 393.53% to USD406.28 million",
-        "blurb": "Medco Energi's revenue rose 18.71% to USD2.07 billion, while gross profit climbed to USD905.04 million. Profit from associates and joint ventures swung to USD212.29 million from a USD9.3 million loss.",
+        "event": "Medco reports nine-month profit growth and higher oil and gas production",
+        "headline": "MEDC reports nine-month profit growth to US$406.28 million as production tops guidance",
+        "blurb": "Medco Energi’s oil and gas production rose 14% to 170.4 thousand boepd, above its full-year guidance of 165,000–170,000 boepd. Net profit was up from US$82.32 million in the same period of 2025. The company declared an interim dividend of Rp22 per share, payable on 2 December.",
         "tickers": [
           "MEDC.JK"
         ],
         "supporting_news_ids": [
+          34156,
+          34167,
+          34149,
           34144
         ],
-        "copy_decision": "new story"
+        "copy_decision": "rewritten: 3 new articles with a new fact: Oil and gas production rose 14 percent to 170.4 thousand boepd, above full-year 2026 guidance."
       },
       {
         "id": "cur_05",
         "slot": "story",
-        "event": "Timah reports nine-month 2026 net profit surge",
-        "headline": "TINS reports nine-month net profit up 584 percent to Rp4.12 trillion",
-        "blurb": "Revenue rose 144 percent to Rp16.14 trillion as tin sales volume increased 72 percent to 16,304 metric tons and the average selling price climbed 52 percent to US$51,011 per ton. Fourth-quarter sales are expected to be supported by healthy demand and year-end inventory stocking as Timah works toward its 2026 RKAP target.",
+        "event": "Tower Bersama reports Q3 2026 net profit of Rp1.07 trillion",
+        "headline": "TBIG reports Q3 2026 net profit of Rp1.07 trillion",
+        "blurb": null,
         "tickers": [
-          "TINS.JK"
+          "TBIG.JK"
         ],
         "supporting_news_ids": [
-          34146
+          34150
         ],
         "copy_decision": "new story"
       }
@@ -89,28 +92,132 @@
         "supporting_news_ids": [
           34143
         ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "S&P DJI to remove Indonesian stocks flagged for high shareholding concentration",
+        "headline": "S&P DJI will remove flagged Indonesian stocks from indexes on 21 December",
+        "blurb": "The move covers securities identified by local authorities under the high shareholding concentration framework and is part of S&P DJI’s December quarterly rebalance, using 18 December closing prices. S&P DJI will continue monitoring ownership-transparency developments and the Indonesia Stock Exchange’s new guidelines.",
+        "tickers": [],
+        "supporting_news_ids": [
+          34153,
+          34163
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "BSI prepares a rights issue to raise free float after HSC-related index exclusion",
+        "headline": "BRIS prepares 6.8 billion-share rights issue to lift free float after HSC exclusion",
+        "blurb": "BSI said its index removals followed the exchange’s High Shareholding Concentration policy, not weaker fundamentals. Free float could rise from about 9.24% to 20.8% if Bank Mandiri, BNI and BRI transfer preemptive rights to others, including the public. Completion is targeted for March 2027.",
+        "tickers": [
+          "BRIS.JK"
+        ],
+        "supporting_news_ids": [
+          34165,
+          34171
+        ],
         "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_07",
+      "id": "cur_09",
       "slot": "flash",
-      "event": "ADRO announces US$350 million interim dividend",
-      "headline": "PT Alamtri Resources Indonesia (ADRO) plans a US$350 million interim dividend for 2026.",
+      "event": "ADRO approves US$350 million interim dividend",
+      "headline": "Alamtri Resources Indonesia (ADRO) will distribute a US$350 million interim dividend",
       "blurb": null,
       "tickers": [
         "ADRO.JK"
       ],
       "supporting_news_ids": [
+        34151,
+        34162,
         34137,
         34134
+      ],
+      "copy_decision": "rewritten: 2 new articles with a new fact: The US$350 million dividend is equivalent to approximately Rp6.43 trillion."
+    },
+    {
+      "id": "cur_10",
+      "slot": "flash",
+      "event": "Timah reports nine-month 2026 net profit surge",
+      "headline": "TINS reports nine-month net profit up 584 percent to Rp4.12 trillion",
+      "blurb": null,
+      "tickers": [
+        "TINS.JK"
+      ],
+      "supporting_news_ids": [
+        34146
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_11",
+      "slot": "flash",
+      "event": "Amar Bank reports nine-month net profit growth",
+      "headline": "Amar Bank Net Profit Jumps 30.35% to Rp 227.7 Billion Through September 2026",
+      "blurb": null,
+      "tickers": [
+        "AMAR.JK"
+      ],
+      "supporting_news_ids": [
+        34169
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_08",
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "VIVA reports a sharp profit decline as shares hit the auto-reject bottom",
+      "headline": "Visi Media (VIVA) Net Profit Plunges 91.78 Percent, Stock Hits Auto Reject Bottom",
+      "blurb": null,
+      "tickers": [
+        "VIVA.JK"
+      ],
+      "supporting_news_ids": [
+        34164
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "PaninBank reports modest nine-month net profit growth",
+      "headline": "PaninBank Net Profit Grows Modestly 2.7% to Rp 2.25 Trillion Through Q3 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34170
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_14",
+      "slot": "flash",
+      "event": "Bareskrim reports case-file status for BREN and CUAN matters",
+      "headline": "Bareskrim Has Not Yet Received Case Files for BREN and CUAN, Still at OJK Sanction Stage",
+      "blurb": null,
+      "tickers": [
+        "BREN.JK",
+        "CUAN.JK",
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34152
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_15",
       "slot": "flash",
       "event": "MSCI November 2026 rebalancing removes BRPT and downgrades BRMS",
       "headline": "MSCI removes Bumi Resources Minerals (BRMS) and Barito Pacific (BRPT) from Global Standard, with estimated passive outflows of around Rp 1.2 trillion",
@@ -137,24 +244,82 @@
         34140,
         34113
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "Gudang Garam shares rise after LQ45 inclusion",
+      "headline": "Foreign Investors Drive PT Gudang Garam Tbk (GGRM) Shares Up 6.21% After LQ45 Inclusion",
+      "blurb": null,
+      "tickers": [
+        "GGRM.JK"
+      ],
+      "supporting_news_ids": [
+        34155
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_09",
+      "id": "cur_17",
       "slot": "flash",
-      "event": "MTEL prepares share buyback of up to Rp500 billion",
-      "headline": "PT Dayamitra Telekomunikasi Tbk (MTEL) Prepares Up to Rp 500 Billion Share Buyback After Stock Falls 61%",
+      "event": "SMBC Indonesia plans to delist and go private with a Rp4,500 tender offer",
+      "headline": "PT Bank SMBC Indonesia Tbk (BTPN) Plans Voluntary Delisting and Go Private with Rp4,500 Tender Offer",
+      "blurb": null,
+      "tickers": [
+        "BTPN.JK"
+      ],
+      "supporting_news_ids": [
+        34161
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "MTEL prepares a share buyback of up to Rp500 billion",
+      "headline": "Dayamitra Telekomunikasi (MTEL) plans a share buyback of up to Rp 500 billion",
       "blurb": null,
       "tickers": [
         "MTEL.JK"
       ],
       "supporting_news_ids": [
+        34157,
+        34166,
         34139
+      ],
+      "copy_decision": "rewritten: 2 new articles with a new fact: The buyback period runs from 30 November 2026 to 26 February 2027."
+    },
+    {
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "VICI enters the cum date for its FY2026 interim dividend",
+      "headline": "PT Victoria Care Indonesia Tbk (VICI) Enters Cum Date for FY2026 Interim Dividend Today",
+      "blurb": null,
+      "tickers": [
+        "VICI.JK"
+      ],
+      "supporting_news_ids": [
+        34154
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_10",
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "Darya-Varia plans an interim dividend of Rp80 per share",
+      "headline": "PT Darya-Varia Laboratoria Tbk (DVLA) to Pay Interim Dividend of 62.8% of Profit",
+      "blurb": null,
+      "tickers": [
+        "DVLA.JK"
+      ],
+      "supporting_news_ids": [
+        34159
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_21",
       "slot": "flash",
       "event": "KAQI completes its 2026 workshop expansion with seven new branches",
       "headline": "PT Jantra Grupo Indonesia Tbk (KAQI) completes its 2026 target with seven workshop openings",
@@ -166,10 +331,10 @@
         34138,
         34133
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_22",
       "slot": "flash",
       "event": "Jasindo named surviving entity in BRINS and JRP merger",
       "headline": "PT Asuransi Jasa Indonesia (Jasindo) Named Surviving Entity in Merger of PT BRI Asuransi Indonesia and PT Asuransi Jasaraharja Putera",
@@ -177,6 +342,42 @@
       "tickers": [],
       "supporting_news_ids": [
         34114
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_23",
+      "slot": "flash",
+      "event": "Rupiah closes at a record low near Rp18,400 per US dollar",
+      "headline": "Rupiah closes at record low of Rp18,390 per US dollar",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34135
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from lead"
+    },
+    {
+      "id": "cur_24",
+      "slot": "flash",
+      "event": "GMFI plans a rights issue to raise its free float to 12.5%",
+      "headline": "GMFI Targets 12.5% Free Float Through Rights Issue, Extraordinary General Meeting Scheduled for December 8, 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34148
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_25",
+      "slot": "flash",
+      "event": "Bumi Atsiri Prima launches its IPO",
+      "headline": "PT Bumi Atsiri Prima Tbk (BUAT) Officially Launches IPO of 534 Million Shares at Rp 168 Per Share",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34158
       ],
       "copy_decision": "new story"
     }
@@ -191,32 +392,31 @@
         "ADRO.JK"
       ],
       "supporting_news_ids": [
+        34151,
+        34162,
         34137,
         34134
       ]
     },
     {
       "id": "wtw_02",
+      "sort_date": "2026-12-21",
+      "timing_label": "21 Dec",
+      "title": "S&P DJI removes Indonesian securities flagged for high shareholding concentration from its indexes",
+      "tickers": [],
+      "supporting_news_ids": [
+        34153,
+        34163
+      ]
+    },
+    {
+      "id": "wtw_03",
       "sort_date": "2027-02-09",
       "timing_label": "9 Feb 2027",
       "title": "MSCI conducts its next index review",
       "tickers": [
-        "ASII.JK",
-        "AVIA.JK",
-        "BBCA.JK",
-        "BBNI.JK",
-        "BBRI.JK",
-        "BMRI.JK",
         "BRMS.JK",
-        "BRPT.JK",
-        "CTRA.JK",
-        "EMTK.JK",
-        "JSMR.JK",
-        "MTEL.JK",
-        "RAJA.JK",
-        "TLKM.JK",
-        "UNTR.JK",
-        "WIFI.JK"
+        "BRPT.JK"
       ],
       "supporting_news_ids": [
         34140,
@@ -224,27 +424,25 @@
       ]
     },
     {
-      "id": "wtw_03",
+      "id": "wtw_04",
+      "sort_date": "2027-02-10",
+      "timing_label": "10 Feb 2027",
+      "title": "BTPN tender offer opens at Rp4,500 a share, until 11 Mar",
+      "tickers": [
+        "BTPN.JK"
+      ],
+      "supporting_news_ids": [
+        34161
+      ]
+    },
+    {
+      "id": "wtw_05",
       "sort_date": "2027-06-30",
       "timing_label": "By 30 Jun 2027",
       "title": "MSCI decision due on Indonesia's Standalone Market reclassification",
       "tickers": [
-        "ASII.JK",
-        "AVIA.JK",
-        "BBCA.JK",
-        "BBNI.JK",
-        "BBRI.JK",
-        "BMRI.JK",
         "BRMS.JK",
-        "BRPT.JK",
-        "CTRA.JK",
-        "EMTK.JK",
-        "JSMR.JK",
-        "MTEL.JK",
-        "RAJA.JK",
-        "TLKM.JK",
-        "UNTR.JK",
-        "WIFI.JK"
+        "BRPT.JK"
       ],
       "supporting_news_ids": [
         34140,
