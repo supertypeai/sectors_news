@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-02",
   "window_start": "2026-12-01T13:50:00Z",
-  "window_end": "2026-12-02T09:57:34Z",
+  "window_end": "2026-12-02T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -21,11 +21,12 @@
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "Rupiah hits record lows against the US dollar on December 2",
-        "headline": "Rupiah hits record low above Rp18,400 per US dollar",
-        "blurb": "One report put the close at Rp18,425/US$, the first finish above Rp18,400, while another reported Rp18,399/US$.",
+        "event": "Rupiah sets record lows above Rp18,400 per US dollar",
+        "headline": "Rupiah hits a record low above Rp18,400 per US dollar",
+        "blurb": "Reports put intraday lows between Rp18,405 and Rp18,425, while closing-rate reports also differed. Indonesia’s 10-year government bond yield reached 7.83%, its highest in six years.",
         "tickers": [],
         "supporting_news_ids": [
+          34289,
           34257,
           34262,
           34270,
@@ -33,7 +34,7 @@
           34235,
           34225
         ],
-        "copy_decision": "rewritten: 4 new articles with a new fact: The rupiah closed at Rp18,425/US$, the first close above Rp18,400."
+        "copy_decision": "rewritten: 1 new articles with a new fact: Indonesia’s 10-year government bond yield reached 7.83%, its highest in six years."
       }
     ],
     "market_structure_policy": [
@@ -48,30 +49,48 @@
           34217
         ],
         "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "IDX suspends trading in Ekamas Mora after repeated ARB hits",
+        "headline": "IDX suspends MORA after about 22 hits of the 7% lower price limit",
+        "blurb": "The halt covers Ekamas Mora in the Regular and Cash Markets from the 2 December pre-opening session and will remain until further notice. Its share price fell about 74.68% from Rp3,910 on 16 October to Rp990 on 1 December, and IDX urged investors to monitor company disclosures.",
+        "tickers": [
+          "MORA.JK"
+        ],
+        "supporting_news_ids": [
+          34232
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "S&P Dow Jones Indices removes Indonesian high-concentration stocks",
+        "headline": "S&P DJI will remove Indonesian HSC stocks from all indices on 21 December",
+        "blurb": "IDX and KSEI classified 383 listed companies as having high shareholding concentration as of November. The removals form part of S&P DJI’s December quarterly rebalancing.",
+        "tickers": [
+          "BDMN.JK",
+          "BNGA.JK",
+          "BRIS.JK",
+          "NISP.JK",
+          "HMSP.JK",
+          "MLBI.JK",
+          "MAPI.JK",
+          "PANI.JK",
+          "PGEO.JK"
+        ],
+        "supporting_news_ids": [
+          34281,
+          34210
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "Five Prajogo-linked issuers report Rp2.004 trillion in share buybacks",
-        "headline": "TPIA, CUAN, BREN, BRPT and CDIA report Rp2 trillion in buybacks",
-        "blurb": "As of 30 November, the five had repurchased 1.66 billion shares, with TPIA accounting for about 44% of the total value; all programs remain ongoing. Their deadlines run from 31 December to 22 February 2027, while OJK’s policy allowing buybacks without a shareholder meeting runs through June 2027.",
-        "tickers": [
-          "TPIA.JK",
-          "CUAN.JK",
-          "BREN.JK",
-          "BRPT.JK",
-          "CDIA.JK"
-        ],
-        "supporting_news_ids": [
-          34271,
-          34216
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_05",
+        "id": "cur_06",
         "slot": "story",
         "event": "INKP plans to issue three debt instruments targeting Rp2 trillion and US$25 million",
         "headline": "INKP plans three debt issues targeting Rp2 trillion and US$25 million",
@@ -82,10 +101,10 @@
         "supporting_news_ids": [
           34268
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_06",
+        "id": "cur_07",
         "slot": "story",
         "event": "Bank Maspion reports rights issue subscription progress",
         "headline": "BMAS reports 510,407 rights exercised in rights issue",
@@ -99,7 +118,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_07",
+        "id": "cur_08",
         "slot": "story",
         "event": "TOBA shareholders approve HPS Investment Partners’ investment of up to SGD555 million",
         "headline": "TOBA shareholders approve HPS investment of up to SGD555 million",
@@ -110,12 +129,26 @@
         "supporting_news_ids": [
           34267
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "DMS Propertindo shareholders approve rights issue of up to 100 billion shares",
+        "headline": "KOTA shareholders approve rights issue of up to 100 billion shares",
+        "blurb": "The new shares could account for up to 90.31% of DMS Propertindo’s fully paid-up capital after the rights issue. The Series B shares have a nominal value of Rp25 each, and the issue must be implemented within 12 months of approval on 27 November.",
+        "tickers": [
+          "KOTA.JK"
+        ],
+        "supporting_news_ids": [
+          34266
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "deals_control": [
       {
-        "id": "cur_08",
+        "id": "cur_10",
         "slot": "story",
         "event": "BTPN plans to go private and delist from the IDX",
         "headline": "BTPN plans to go private and delist with a Rp4,500 tender offer",
@@ -127,12 +160,42 @@
           34269,
           34234
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: The Rp4,500 tender offer is 92.3% above BTPN’s last closing price of Rp2,340."
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_11",
+        "slot": "story",
+        "event": "Saratoga acquires 65.46 million Adaro Andalan Indonesia shares",
+        "headline": "SRTG acquires 65.46 million AADI shares for Rp663.39 billion",
+        "blurb": "Saratoga bought the shares through subsidiary Wahana Anugerah Sejahtera at Rp10,135 each, lifting its holding from 17.77% to 18.61%. The purchase came ahead of AADI’s 3 December cum date for a US$500 million interim dividend, scheduled for payment on 11 December.",
+        "tickers": [
+          "SRTG.JK",
+          "AADI.JK"
+        ],
+        "supporting_news_ids": [
+          34275,
+          34280
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_12",
+        "slot": "story",
+        "event": "Fortune Indonesia lends Rp555 billion to subsidiary Borneo Prima",
+        "headline": "FORU lends Rp555 billion to subsidiary Borneo Prima",
+        "blurb": "Borneo Prima will use the funds for part of the working capital needs of its coking coal mining operations. The unsecured facility carries fixed interest of 11.6% a year, paid in advance, over three years from 26 November 2026, with an option to extend.",
+        "tickers": [
+          "FORU.JK"
+        ],
+        "supporting_news_ids": [
+          34279
+        ],
+        "copy_decision": "new story"
       }
     ],
     "other": [
       {
-        "id": "cur_09",
+        "id": "cur_13",
         "slot": "story",
         "event": "Adhi Karya faces a PKPU petition filed by CV Cahaya Sampurna",
         "headline": "ADHI faces PKPU petition from CV Cahaya Sampurna",
@@ -148,26 +211,7 @@
     ],
     "earnings_guidance": [
       {
-        "id": "cur_10",
-        "slot": "story",
-        "event": "Indonesia’s four largest banks report combined net profit growth through October",
-        "headline": "BBCA, BBRI, BMRI and BBNI report 10% combined net profit growth through October",
-        "blurb": "Indo Premier Sekuritas put the banks’ combined bank-only profit at Rp159.5 trillion, while aggregate net interest margin fell 38 bps to 4.8%. The broker maintained an overweight rating on the sector, naming BRI and BCA as its top picks.",
-        "tickers": [
-          "BBRI.JK",
-          "BBCA.JK",
-          "BMRI.JK",
-          "BBNI.JK",
-          "PTPP.JK",
-          "ADHI.JK"
-        ],
-        "supporting_news_ids": [
-          34274
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_11",
+        "id": "cur_14",
         "slot": "story",
         "event": "MedcoEnergi reports nine-month profit and schedules interim dividend payment",
         "headline": "MEDC reports Rp7.47 trillion nine-month profit, schedules Rp22 interim dividend",
@@ -182,7 +226,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_12",
+        "id": "cur_15",
         "slot": "story",
         "event": "CGS International estimates 2027 wage hikes will pressure Alfamart earnings",
         "headline": "CGS sees 2027 wage hikes driving retailer EBIT down 3.9%-12.5%, AMRT most exposed",
@@ -201,38 +245,41 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_13",
+        "id": "cur_16",
         "slot": "story",
-        "event": "CIMB Niaga reports October 2026 net profit down 22.99% year on year",
-        "headline": "BNGA reports 22.99% net profit decline through October",
-        "blurb": "CIMB Niaga's net interest income slipped 1.36% to Rp9.9 trillion, while impairment charges rose 109.11% to Rp1.93 trillion and fee and administrative income fell 7.84% to Rp2.32 trillion. Bank loans increased 14.88% to Rp182.66 trillion, but third-party funds fell 4.35% to Rp272.68 trillion, raising its loan-to-deposit ratio to 85.44% from 76.31%.",
+        "event": "Bank Syariah Indonesia reports Rp6.75 trillion profit through October",
+        "headline": "BRIS reports Rp6.75 trillion profit through October",
+        "blurb": "Bank Syariah Indonesia's net profit rose 10.07% year on year from Rp6.13 trillion in the same period of 2025. Financing grew 14.21% to Rp348.39 trillion, outpacing third-party funds growth of 6.01% and lifting the loan-to-deposit ratio to 90.84% from 84.32%.",
         "tickers": [
-          "BNGA.JK"
+          "BRIS.JK"
         ],
         "supporting_news_ids": [
-          34239
+          34292
         ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_17",
+        "slot": "story",
+        "event": "Singaraja Putra reports Rp670.79 billion nine-month net profit",
+        "headline": "SINI reports Rp670.79 billion nine-month net profit",
+        "blurb": "Singaraja Putra's Rp662.72 billion bargain-purchase gain from its KMS acquisition was a major contributor to the result. The company swung from a Rp38.32 billion loss a year earlier, while revenue rose 104.86% to Rp588.47 billion.",
+        "tickers": [
+          "SINI.JK",
+          "CUAN.JK"
+        ],
+        "supporting_news_ids": [
+          34285,
+          34265,
+          34213
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_14",
-      "slot": "flash",
-      "event": "KOTA shareholders approve a rights issue of up to 100 billion shares",
-      "headline": "PT DMS Propertindo Tbk (KOTA) Shareholders Approve Jumbo Rights Issue of Up to 100 Billion Series B Shares",
-      "blurb": null,
-      "tickers": [
-        "KOTA.JK"
-      ],
-      "supporting_news_ids": [
-        34266
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_15",
+      "id": "cur_18",
       "slot": "flash",
       "event": "Petrindo Jaya Kreasi conducts a Rp500 billion share buyback",
       "headline": "CUAN conducts Rp500 billion share buyback",
@@ -243,81 +290,10 @@
       "supporting_news_ids": [
         34222
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_16",
-      "slot": "flash",
-      "event": "BRI Danareksa raises its MEDC 2026 profit forecast and price target",
-      "headline": "BRI Danareksa Sekuritas Raises PT Medco Energi Internasional Tbk (MEDC) 2026 Net Profit Forecast to US$518 Million with New Price Target Implying Up to 71% Upside",
-      "blurb": null,
-      "tickers": [
-        "MEDC.JK"
-      ],
-      "supporting_news_ids": [
-        34258
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_17",
-      "slot": "flash",
-      "event": "TBIG reports a 2.9% decline in nine-month net profit",
-      "headline": "PT Tower Bersama Infrastructure Tbk (TBIG) Net Profit Falls 2.9% to Rp 1.07 Trillion on Higher Finance Costs",
-      "blurb": null,
-      "tickers": [
-        "TBIG.JK"
-      ],
-      "supporting_news_ids": [
-        34272
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_18",
-      "slot": "flash",
-      "event": "Astra Agro Lestari halts its Rp400 billion share buyback",
-      "headline": "AALI halts its Rp400 billion share buyback",
-      "blurb": null,
-      "tickers": [
-        "AALI.JK"
-      ],
-      "supporting_news_ids": [
-        34221,
-        34207
-      ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_19",
-      "slot": "flash",
-      "event": "Bank Jago plans a Rp193.29 billion MESOP private placement",
-      "headline": "ARTO plans Rp193.29 billion MESOP private placement",
-      "blurb": null,
-      "tickers": [
-        "ARTO.JK"
-      ],
-      "supporting_news_ids": [
-        34233
-      ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_20",
-      "slot": "flash",
-      "event": "IDX suspends trading in Ekamas Mora Republik shares",
-      "headline": "IDX suspends MORA after 74.68% price decline",
-      "blurb": null,
-      "tickers": [
-        "MORA.JK"
-      ],
-      "supporting_news_ids": [
-        34232
-      ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_21",
       "slot": "flash",
       "event": "CIMB Niaga approves Rp1.34 trillion interim dividend",
       "headline": "PT Bank CIMB Niaga Tbk (BNGA) to Distribute Rp 1.34 Trillion Interim Dividend",
@@ -331,7 +307,78 @@
       "copy_decision": "kept: same articles"
     },
     {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "CIMB Niaga reports October 2026 net profit down 22.99% year on year",
+      "headline": "BNGA reports 22.99% net profit decline through October",
+      "blurb": null,
+      "tickers": [
+        "BNGA.JK"
+      ],
+      "supporting_news_ids": [
+        34239
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_21",
+      "slot": "flash",
+      "event": "BRI Danareksa raises its MEDC 2026 profit forecast and price target",
+      "headline": "BRI Danareksa Sekuritas Raises PT Medco Energi Internasional Tbk (MEDC) 2026 Net Profit Forecast to US$518 Million with New Price Target Implying Up to 71% Upside",
+      "blurb": null,
+      "tickers": [
+        "MEDC.JK"
+      ],
+      "supporting_news_ids": [
+        34258
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
       "id": "cur_22",
+      "slot": "flash",
+      "event": "TBIG reports a 2.9% decline in nine-month net profit",
+      "headline": "PT Tower Bersama Infrastructure Tbk (TBIG) Net Profit Falls 2.9% to Rp 1.07 Trillion on Higher Finance Costs",
+      "blurb": null,
+      "tickers": [
+        "TBIG.JK"
+      ],
+      "supporting_news_ids": [
+        34272
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_23",
+      "slot": "flash",
+      "event": "Astra Agro Lestari halts its Rp400 billion share buyback",
+      "headline": "AALI halts its Rp400 billion share buyback",
+      "blurb": null,
+      "tickers": [
+        "AALI.JK"
+      ],
+      "supporting_news_ids": [
+        34221,
+        34207
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_24",
+      "slot": "flash",
+      "event": "Bank Jago plans a Rp193.29 billion MESOP private placement",
+      "headline": "ARTO plans Rp193.29 billion MESOP private placement",
+      "blurb": null,
+      "tickers": [
+        "ARTO.JK"
+      ],
+      "supporting_news_ids": [
+        34233
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_25",
       "slot": "flash",
       "event": "AVIA shareholders approve deletion of 2.85 billion treasury shares",
       "headline": "PT Avia Avian Tbk (AVIA) Holds Extraordinary General Meeting, Shareholders Approve Deletion of 2.85 Billion Treasury Shares",
@@ -342,10 +389,10 @@
       "supporting_news_ids": [
         34263
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_23",
+      "id": "cur_26",
       "slot": "flash",
       "event": "NSSS sets Rp400 billion capex for 2027 and plans a third CPO mill",
       "headline": "PT Nusantara Sawit Sejahtera Tbk (NSSS) Sets Rp 400 Billion Capex and Business Strategy for 2027",
@@ -356,42 +403,28 @@
       "supporting_news_ids": [
         34261
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_24",
+      "id": "cur_27",
       "slot": "flash",
-      "event": "SINI reports a Q3 net profit surge to about Rp670 billion",
-      "headline": "PT Singaraja Putra (SINI) reported net profit of Rp670.79 billion as of 30 September 2026.",
-      "blurb": null,
-      "tickers": [
-        "SINI.JK"
-      ],
-      "supporting_news_ids": [
-        34265,
-        34213
-      ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: Analyst Nafan Aji Gusta said one-off bargain-purchase gains boosted the profit increase."
-    },
-    {
-      "id": "cur_25",
-      "slot": "flash",
-      "event": "BLES plans an interim dividend of Rp10.1 per share",
-      "headline": "PT Superior Prima Sukses Tbk (BLES) declares an interim dividend of Rp89.79 billion",
+      "event": "Superior Prima Sukses plans Rp89.79 billion interim dividend",
+      "headline": "Superior Prima Sukses (BLES) declares an interim dividend of Rp 89.79 billion",
       "blurb": null,
       "tickers": [
         "BLES.JK"
       ],
       "supporting_news_ids": [
+        34286,
         34259,
         34256,
         34231,
         34229
       ],
-      "copy_decision": "rewritten: 2 new articles with a new fact: The interim dividend is Rp10.1 per share, with payment scheduled for 23 December 2026."
+      "copy_decision": "rewritten: 1 new articles with a new fact: Payment is scheduled for 23 December 2026."
     },
     {
-      "id": "cur_26",
+      "id": "cur_28",
       "slot": "flash",
       "event": "Sinar Mas entity increases its stake in Ketrosden Triasmitra",
       "headline": "Sinar Mas Group Tightens Grip on PT Ketrosden Triasmitra Tbk (KETR) Through Additional Share Purchase",
@@ -405,33 +438,38 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_27",
+      "id": "cur_29",
       "slot": "flash",
-      "event": "Asuransi Bintang plans Bintang Graha Loka divestment with rights issue as fallback",
-      "headline": "PT Asuransi Bintang Tbk (ASBI) Plans to Divest 99.83% Stake in PT Bintang Graha Loka for Rp145.57 Billion, With Rights Issue (HMETD) as Fallback Option",
+      "event": "PTPP sells Batam water-company stakes to MOYA Indonesia",
+      "headline": "PT PP (Persero) Tbk (PTPP.JK) divests its stakes in two Batam water companies for Rp63.5 billion",
+      "blurb": null,
+      "tickers": [
+        "PTPP.JK"
+      ],
+      "supporting_news_ids": [
+        34282,
+        34255
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: PT MOYA Indonesia acquired the 40% stakes in both companies, raising its ownership in each to 100%."
+    },
+    {
+      "id": "cur_30",
+      "slot": "flash",
+      "event": "Asuransi Bintang sells 99.83% stake in Bintang Graha Loka",
+      "headline": "Asuransi Bintang (ASBI) plans to sell 99.83% of Bintang Graha Loka for a reported Rp145.33 billion",
       "blurb": null,
       "tickers": [
         "ASBI.JK"
       ],
       "supporting_news_ids": [
+        34290,
+        34276,
         34224
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 2 new articles with a new fact: ASBI received an initial Rp85 billion payment on 30 November 2026."
     },
     {
-      "id": "cur_28",
-      "slot": "flash",
-      "event": "S&P DJI removes HSC-classified Indonesian stocks from its indices",
-      "headline": "S&P DJI to Remove Indonesian Stocks Classified as High Shareholding Concentration from Its Indices",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        34210
-      ],
-      "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_29",
+      "id": "cur_31",
       "slot": "flash",
       "event": "Oil prices surge amid Strait of Hormuz supply disruption fears",
       "headline": "Global Oil Prices Surge Nearly 5% as Middle East Supply Disruption Fears Intensify",
@@ -441,18 +479,6 @@
         34220
       ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_30",
-      "slot": "flash",
-      "event": "PT sells its entire stake in a Batam drinking-water business",
-      "headline": "PT PP (Persero) Tbk Sells Entire Stake in Batam Drinking Water Management Business for IDR63.5 Billion",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        34255
-      ],
-      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
@@ -460,12 +486,14 @@
       "id": "wtw_01",
       "sort_date": "2026-12-03",
       "timing_label": "3 Dec",
-      "title": "BMAS rights issue subscription period closes",
+      "title": "AADI cum-dividend (regular market) for US$500 million interim dividend",
       "tickers": [
-        "BMAS.JK"
+        "AADI.JK",
+        "SRTG.JK"
       ],
       "supporting_news_ids": [
-        34212
+        34275,
+        34280
       ]
     },
     {
@@ -494,24 +522,39 @@
     },
     {
       "id": "wtw_04",
-      "sort_date": "2026-12-18",
-      "timing_label": "18 Dec",
-      "title": "INKP bonds and sukuk list on the IDX",
+      "sort_date": "2026-12-21",
+      "timing_label": "21 Dec",
+      "title": "S&P DJI removes HSC-classified Indonesian securities from its indices",
       "tickers": [
-        "INKP.JK"
+        "BDMN.JK",
+        "BNGA.JK",
+        "BRIS.JK",
+        "HMSP.JK",
+        "MAPI.JK",
+        "MLBI.JK",
+        "NISP.JK",
+        "PANI.JK",
+        "PGEO.JK"
       ],
       "supporting_news_ids": [
-        34268
+        34281,
+        34210
       ]
     },
     {
       "id": "wtw_05",
-      "sort_date": "2026-12-21",
-      "timing_label": "21 Dec",
-      "title": "S&P DJI removes HSC-classified Indonesian securities from its indices",
+      "sort_date": "2027-06-30",
+      "timing_label": "Jun 2027",
+      "title": "MSCI expected decision on Indonesia's market classification",
       "tickers": [],
       "supporting_news_ids": [
-        34210
+        34289,
+        34257,
+        34262,
+        34270,
+        34260,
+        34235,
+        34225
       ]
     }
   ]
