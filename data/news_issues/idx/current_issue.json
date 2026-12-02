@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-02",
   "window_start": "2026-12-01T13:50:00Z",
-  "window_end": "2026-12-02T05:57:28Z",
+  "window_end": "2026-12-02T09:57:34Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -21,15 +21,19 @@
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "Rupiah hits a record low beyond Rp18,400 per US dollar",
-        "headline": "Rupiah breaches Rp18,400 per US dollar to hit record low",
-        "blurb": "The latest report dates the move to 2 December 2026. The rupiah had fallen 9.27% year to date, the worst performance among regional currencies.",
+        "event": "Rupiah hits record lows against the US dollar on December 2",
+        "headline": "Rupiah hits record low above Rp18,400 per US dollar",
+        "blurb": "One report put the close at Rp18,425/US$, the first finish above Rp18,400, while another reported Rp18,399/US$.",
         "tickers": [],
         "supporting_news_ids": [
+          34257,
+          34262,
+          34270,
+          34260,
           34235,
           34225
         ],
-        "copy_decision": "new story"
+        "copy_decision": "rewritten: 4 new articles with a new fact: The rupiah closed at Rp18,425/US$, the first close above Rp18,400."
       }
     ],
     "market_structure_policy": [
@@ -44,39 +48,42 @@
           34217
         ],
         "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "IDX suspends trading in Ekamas Mora Republik shares",
-        "headline": "IDX suspends MORA after 74.68% price decline",
-        "blurb": "Ekamas Mora Republik trading in the Regular and Cash Markets has been halted from the 2 December pre-opening session until further notice. The stock fell from Rp3,910 on 16 October to Rp990 on 1 December, and IDX urged investors to monitor company disclosures.",
-        "tickers": [
-          "MORA.JK"
-        ],
-        "supporting_news_ids": [
-          34232
-        ],
-        "copy_decision": "new story"
-      }
-    ],
-    "deals_control": [
-      {
-        "id": "cur_05",
-        "slot": "story",
-        "event": "SMBC Indonesia plans to go private and delist from the IDX",
-        "headline": "BTPN plans to go private and delist with SMBC's Rp4,500 tender offer",
-        "blurb": "The offer is conditional on extraordinary general meeting approval, and shares have been suspended since 23 November. Investors who do not tender will lose the ability to sell on the exchange, while OJK can reject the application if requirements are unmet.",
-        "tickers": [
-          "BTPN.JK"
-        ],
-        "supporting_news_ids": [
-          34234
-        ],
-        "copy_decision": "new story"
       }
     ],
     "capital_raising_buybacks": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Five Prajogo-linked issuers report Rp2.004 trillion in share buybacks",
+        "headline": "TPIA, CUAN, BREN, BRPT and CDIA report Rp2 trillion in buybacks",
+        "blurb": "As of 30 November, the five had repurchased 1.66 billion shares, with TPIA accounting for about 44% of the total value; all programs remain ongoing. Their deadlines run from 31 December to 22 February 2027, while OJK’s policy allowing buybacks without a shareholder meeting runs through June 2027.",
+        "tickers": [
+          "TPIA.JK",
+          "CUAN.JK",
+          "BREN.JK",
+          "BRPT.JK",
+          "CDIA.JK"
+        ],
+        "supporting_news_ids": [
+          34271,
+          34216
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "INKP plans to issue three debt instruments targeting Rp2 trillion and US$25 million",
+        "headline": "INKP plans three debt issues targeting Rp2 trillion and US$25 million",
+        "blurb": "Indah Kiat’s package comprises up to Rp1.5 trillion of rupiah bonds, Rp500 billion of sukuk and US$25 million of dollar bonds. The public offering runs from 11 to 14 December, with listing scheduled for 18 December.",
+        "tickers": [
+          "INKP.JK"
+        ],
+        "supporting_news_ids": [
+          34268
+        ],
+        "copy_decision": "new story"
+      },
       {
         "id": "cur_06",
         "slot": "story",
@@ -94,50 +101,38 @@
       {
         "id": "cur_07",
         "slot": "story",
-        "event": "Petrindo Jaya Kreasi conducts a Rp500 billion share buyback",
-        "headline": "CUAN conducts Rp500 billion share buyback",
-        "blurb": "Petrindo Jaya Kreasi will execute the program through Trimegah Sekuritas Indonesia, from 19 October to 31 December. The company says retained earnings and cash flow are sufficient to fund it without significantly affecting performance or income.",
+        "event": "TOBA shareholders approve HPS Investment Partners’ investment of up to SGD555 million",
+        "headline": "TOBA shareholders approve HPS investment of up to SGD555 million",
+        "blurb": "At an extraordinary meeting on 27 November, shareholders approved funds and managed accounts of HPS Investment Partners, part of BlackRock, subscribing for newly issued preferred shares and other instruments in SBTH Asia Holdings. The investment will be disbursed in stages to fund TBS’s waste-management growth in Asia, including acquisitions.",
         "tickers": [
-          "CUAN.JK"
+          "TOBA.JK"
         ],
         "supporting_news_ids": [
-          34222
-        ],
-        "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_08",
-        "slot": "story",
-        "event": "Astra Agro Lestari halts its Rp400 billion share buyback",
-        "headline": "AALI halts its Rp400 billion share buyback",
-        "blurb": "Astra Agro Lestari bought back 39.41 million shares for Rp353.25 billion before stopping the program during the second trading session on 30 November. The plan capped repurchases at 20% of paid-up capital and required free float to remain at least 15%; the company cited capital management and funding business priorities.",
-        "tickers": [
-          "AALI.JK"
-        ],
-        "supporting_news_ids": [
-          34221,
-          34207
-        ],
-        "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_09",
-        "slot": "story",
-        "event": "Bank Jago plans a Rp193.29 billion MESOP private placement",
-        "headline": "ARTO plans Rp193.29 billion MESOP private placement",
-        "blurb": "Bank Jago will issue 89.9 million shares at Rp2,150 each, with Phase I covering 85,156,600 shares and Phase II up to 4.75 million. The 30-trading-day exercise period runs from 7 December to 25 January 2027.",
-        "tickers": [
-          "ARTO.JK"
-        ],
-        "supporting_news_ids": [
-          34233
+          34267
         ],
         "copy_decision": "new story"
       }
     ],
+    "deals_control": [
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "BTPN plans to go private and delist from the IDX",
+        "headline": "BTPN plans to go private and delist with a Rp4,500 tender offer",
+        "blurb": "SMBC Indonesia’s controlling shareholder SMBC would make the offer if an extraordinary general meeting approves delisting. The price is 92.3% above BTPN’s last close of Rp2,340, and its shares have been suspended since 23 November.",
+        "tickers": [
+          "BTPN.JK"
+        ],
+        "supporting_news_ids": [
+          34269,
+          34234
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: The Rp4,500 tender offer is 92.3% above BTPN’s last closing price of Rp2,340."
+      }
+    ],
     "other": [
       {
-        "id": "cur_10",
+        "id": "cur_09",
         "slot": "story",
         "event": "Adhi Karya faces a PKPU petition filed by CV Cahaya Sampurna",
         "headline": "ADHI faces PKPU petition from CV Cahaya Sampurna",
@@ -148,10 +143,29 @@
         "supporting_news_ids": [
           34236
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "Indonesia’s four largest banks report combined net profit growth through October",
+        "headline": "BBCA, BBRI, BMRI and BBNI report 10% combined net profit growth through October",
+        "blurb": "Indo Premier Sekuritas put the banks’ combined bank-only profit at Rp159.5 trillion, while aggregate net interest margin fell 38 bps to 4.8%. The broker maintained an overweight rating on the sector, naming BRI and BCA as its top picks.",
+        "tickers": [
+          "BBRI.JK",
+          "BBCA.JK",
+          "BMRI.JK",
+          "BBNI.JK",
+          "PTPP.JK",
+          "ADHI.JK"
+        ],
+        "supporting_news_ids": [
+          34274
+        ],
+        "copy_decision": "new story"
+      },
       {
         "id": "cur_11",
         "slot": "story",
@@ -198,13 +212,112 @@
         "supporting_news_ids": [
           34239
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
       "id": "cur_14",
+      "slot": "flash",
+      "event": "KOTA shareholders approve a rights issue of up to 100 billion shares",
+      "headline": "PT DMS Propertindo Tbk (KOTA) Shareholders Approve Jumbo Rights Issue of Up to 100 Billion Series B Shares",
+      "blurb": null,
+      "tickers": [
+        "KOTA.JK"
+      ],
+      "supporting_news_ids": [
+        34266
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Petrindo Jaya Kreasi conducts a Rp500 billion share buyback",
+      "headline": "CUAN conducts Rp500 billion share buyback",
+      "blurb": null,
+      "tickers": [
+        "CUAN.JK"
+      ],
+      "supporting_news_ids": [
+        34222
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "BRI Danareksa raises its MEDC 2026 profit forecast and price target",
+      "headline": "BRI Danareksa Sekuritas Raises PT Medco Energi Internasional Tbk (MEDC) 2026 Net Profit Forecast to US$518 Million with New Price Target Implying Up to 71% Upside",
+      "blurb": null,
+      "tickers": [
+        "MEDC.JK"
+      ],
+      "supporting_news_ids": [
+        34258
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_17",
+      "slot": "flash",
+      "event": "TBIG reports a 2.9% decline in nine-month net profit",
+      "headline": "PT Tower Bersama Infrastructure Tbk (TBIG) Net Profit Falls 2.9% to Rp 1.07 Trillion on Higher Finance Costs",
+      "blurb": null,
+      "tickers": [
+        "TBIG.JK"
+      ],
+      "supporting_news_ids": [
+        34272
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "Astra Agro Lestari halts its Rp400 billion share buyback",
+      "headline": "AALI halts its Rp400 billion share buyback",
+      "blurb": null,
+      "tickers": [
+        "AALI.JK"
+      ],
+      "supporting_news_ids": [
+        34221,
+        34207
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "Bank Jago plans a Rp193.29 billion MESOP private placement",
+      "headline": "ARTO plans Rp193.29 billion MESOP private placement",
+      "blurb": null,
+      "tickers": [
+        "ARTO.JK"
+      ],
+      "supporting_news_ids": [
+        34233
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "IDX suspends trading in Ekamas Mora Republik shares",
+      "headline": "IDX suspends MORA after 74.68% price decline",
+      "blurb": null,
+      "tickers": [
+        "MORA.JK"
+      ],
+      "supporting_news_ids": [
+        34232
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_21",
       "slot": "flash",
       "event": "CIMB Niaga approves Rp1.34 trillion interim dividend",
       "headline": "PT Bank CIMB Niaga Tbk (BNGA) to Distribute Rp 1.34 Trillion Interim Dividend",
@@ -218,50 +331,67 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_15",
+      "id": "cur_22",
       "slot": "flash",
-      "event": "Singaraja Putra reports Rp670 billion profit",
-      "headline": "PT Singaraja Putra (SINI) Posts Rp670 Billion Profit, Surging 1,650%",
+      "event": "AVIA shareholders approve deletion of 2.85 billion treasury shares",
+      "headline": "PT Avia Avian Tbk (AVIA) Holds Extraordinary General Meeting, Shareholders Approve Deletion of 2.85 Billion Treasury Shares",
+      "blurb": null,
+      "tickers": [
+        "AVIA.JK"
+      ],
+      "supporting_news_ids": [
+        34263
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_23",
+      "slot": "flash",
+      "event": "NSSS sets Rp400 billion capex for 2027 and plans a third CPO mill",
+      "headline": "PT Nusantara Sawit Sejahtera Tbk (NSSS) Sets Rp 400 Billion Capex and Business Strategy for 2027",
+      "blurb": null,
+      "tickers": [
+        "NSSS.JK"
+      ],
+      "supporting_news_ids": [
+        34261
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_24",
+      "slot": "flash",
+      "event": "SINI reports a Q3 net profit surge to about Rp670 billion",
+      "headline": "PT Singaraja Putra (SINI) reported net profit of Rp670.79 billion as of 30 September 2026.",
       "blurb": null,
       "tickers": [
         "SINI.JK"
       ],
       "supporting_news_ids": [
+        34265,
         34213
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 1 new articles with a new fact: Analyst Nafan Aji Gusta said one-off bargain-purchase gains boosted the profit increase."
     },
     {
-      "id": "cur_16",
+      "id": "cur_25",
       "slot": "flash",
-      "event": "Adira Finance reports Q3 2026 net profit up 55%",
-      "headline": "PT Adira Dinamika Multi Finance Tbk (ADMF) Says Multifinance Industry Growth Remains Open in 2027 Despite Challenges",
-      "blurb": null,
-      "tickers": [
-        "ADMF.JK"
-      ],
-      "supporting_news_ids": [
-        34211
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_17",
-      "slot": "flash",
-      "event": "Superior Prima Sukses announces Rp89.79 billion interim dividend",
-      "headline": "PT Superior Prima Sukses Tbk (BLES.JK) declares an interim dividend of Rp89.79 billion for 2026",
+      "event": "BLES plans an interim dividend of Rp10.1 per share",
+      "headline": "PT Superior Prima Sukses Tbk (BLES) declares an interim dividend of Rp89.79 billion",
       "blurb": null,
       "tickers": [
         "BLES.JK"
       ],
       "supporting_news_ids": [
+        34259,
+        34256,
         34231,
         34229
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: 2 new articles with a new fact: The interim dividend is Rp10.1 per share, with payment scheduled for 23 December 2026."
     },
     {
-      "id": "cur_18",
+      "id": "cur_26",
       "slot": "flash",
       "event": "Sinar Mas entity increases its stake in Ketrosden Triasmitra",
       "headline": "Sinar Mas Group Tightens Grip on PT Ketrosden Triasmitra Tbk (KETR) Through Additional Share Purchase",
@@ -272,10 +402,10 @@
       "supporting_news_ids": [
         34230
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_19",
+      "id": "cur_27",
       "slot": "flash",
       "event": "Asuransi Bintang plans Bintang Graha Loka divestment with rights issue as fallback",
       "headline": "PT Asuransi Bintang Tbk (ASBI) Plans to Divest 99.83% Stake in PT Bintang Graha Loka for Rp145.57 Billion, With Rights Issue (HMETD) as Fallback Option",
@@ -289,7 +419,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_20",
+      "id": "cur_28",
       "slot": "flash",
       "event": "S&P DJI removes HSC-classified Indonesian stocks from its indices",
       "headline": "S&P DJI to Remove Indonesian Stocks Classified as High Shareholding Concentration from Its Indices",
@@ -301,7 +431,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_21",
+      "id": "cur_29",
       "slot": "flash",
       "event": "Oil prices surge amid Strait of Hormuz supply disruption fears",
       "headline": "Global Oil Prices Surge Nearly 5% as Middle East Supply Disruption Fears Intensify",
@@ -311,6 +441,18 @@
         34220
       ],
       "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_30",
+      "slot": "flash",
+      "event": "PT sells its entire stake in a Batam drinking-water business",
+      "headline": "PT PP (Persero) Tbk Sells Entire Stake in Batam Drinking Water Management Business for IDR63.5 Billion",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34255
+      ],
+      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
@@ -328,18 +470,6 @@
     },
     {
       "id": "wtw_02",
-      "sort_date": "2026-12-07",
-      "timing_label": "7 Dec",
-      "title": "ARTO MESOP exercise period opens, running until 25 Jan 2027",
-      "tickers": [
-        "ARTO.JK"
-      ],
-      "supporting_news_ids": [
-        34233
-      ]
-    },
-    {
-      "id": "wtw_03",
       "sort_date": "2026-12-09",
       "timing_label": "9 Dec",
       "title": "BNGA cum-dividend (regular market) for Rp53.59 interim dividend",
@@ -351,16 +481,27 @@
       ]
     },
     {
-      "id": "wtw_04",
-      "sort_date": "2026-12-10",
-      "timing_label": "10 Dec",
-      "title": "BLES cum-dividend (regular market) for Rp10.1 interim dividend",
+      "id": "wtw_03",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "INKP public bond and sukuk offering opens, running until 14 Dec",
       "tickers": [
-        "BLES.JK"
+        "INKP.JK"
       ],
       "supporting_news_ids": [
-        34231,
-        34229
+        34268
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2026-12-18",
+      "timing_label": "18 Dec",
+      "title": "INKP bonds and sukuk list on the IDX",
+      "tickers": [
+        "INKP.JK"
+      ],
+      "supporting_news_ids": [
+        34268
       ]
     },
     {
