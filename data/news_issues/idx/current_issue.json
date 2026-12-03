@@ -1,25 +1,42 @@
 {
   "issue_date": "2026-12-03",
   "window_start": "2026-12-02T13:50:00Z",
-  "window_end": "2026-12-03T05:57:58Z",
+  "window_end": "2026-12-03T09:57:44Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Adaro Andalan Indonesia pays US$500 million interim dividend",
-    "headline": "AADI sets US$500 million interim dividend",
-    "blurb": "Adaro Andalan Indonesia will distribute the fiscal 2026 interim dividend from US$683.33 million in net profit for the nine months ended 30 September, a 73% payout ratio. Stockbit Sekuritas estimates about Rp1,176.1 per share, or Rp9.1 trillion in total, using an exchange rate of Rp18,317 per US dollar. The cum date is 3 December, with a 7 December recording date and payment on 11 December, converted at Bank Indonesia’s middle rate on the recording date. Based on the 2 December close of Rp10,700, the indicated yield is approximately 10.99%.",
-    "tickers": [
-      "AADI.JK"
-    ],
+    "event": "Rupiah falls to new record lows above Rp18,400 per US dollar",
+    "headline": "Rupiah hits record low above Rp18,400 per US dollar",
+    "blurb": "The currency traded between Rp18,390 and Rp18,437 per US dollar on 3 December, while the 10-year government bond yield touched 7.9%, its highest since 2020. The rupiah was down 9.41% year to date, and foreign investors recorded net sales of Indonesian equities totaling Rp98.35 trillion from January to November. Articles attributed the currency’s weakness to a stronger US dollar, domestic uncertainty and selling pressure in government bonds. Analysts at Traze Andalan Futures projected further weakness to Rp18,550 per US dollar.",
+    "tickers": [],
     "supporting_news_ids": [
-      34295
+      34321,
+      34329,
+      34305,
+      34306
     ],
-    "copy_decision": "new story"
+    "copy_decision": "rewritten: moved from flash to lead"
   },
   "sections": {
-    "deals_control": [
+    "other": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "AADI declares a US$500 million interim dividend",
+        "headline": "AADI declares US$500 million interim dividend",
+        "blurb": "Adaro Andalan’s FY2026 distribution represents 73% of US$683.33 million in net profit for the nine months ended 30 September. Stockbit Sekuritas estimates about Rp1,176.1 per share at Rp18,317 per US dollar. The recording date is 7 December, with payment on 11 December, converted at Bank Indonesia’s 7 December middle rate.",
+        "tickers": [
+          "AADI.JK"
+        ],
+        "supporting_news_ids": [
+          34295
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_03",
         "slot": "story",
         "event": "BTN completes Rp7.46 trillion loan asset transfer from SMBC Indonesia",
         "headline": "BBTN completes Rp7.47 trillion loan asset transfer from SMBC Indonesia",
@@ -33,64 +50,45 @@
           34312,
           34319
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
-    "earnings_guidance": [
-      {
-        "id": "cur_03",
-        "slot": "story",
-        "event": "MNC Sekuritas cuts Bank Mandiri target price while maintaining Buy",
-        "headline": "MNC Sekuritas cuts BMRI target price to Rp 5,100, maintains Buy",
-        "blurb": "The broker raised its cost of equity assumption to 12.5% amid rising government bond yields, while keeping its 2026-2027 projections unchanged. Bank Mandiri reported Q3 2026 net profit of Rp 15.1 trillion, up 13.9% year on year, taking nine-month profit to Rp 45.5 trillion.",
-        "tickers": [
-          "BMRI.JK"
-        ],
-        "supporting_news_ids": [
-          34308
-        ],
-        "copy_decision": "new story"
-      },
+    "market_structure_policy": [
       {
         "id": "cur_04",
         "slot": "story",
-        "event": "Pindar reports a 14.14% year-on-year net profit decline",
-        "headline": "Pindar reports a 14.14% year-on-year net profit decline",
-        "blurb": "Non-performing loans were identified as the main cause of the decline.",
-        "tickers": [],
+        "event": "IDX extends WIKA’s trading suspension after deferred bond and sukuk payments",
+        "headline": "IDX extends WIKA trading suspension after six scheduled debt payments are deferred",
+        "blurb": "Wijaya Karya deferred six scheduled interest and profit-sharing payments due 3 December, covering three bond series and their corresponding sukuk. The IDX said the delays indicate business continuity problems, and the suspension applies across all markets until further notice.",
+        "tickers": [
+          "WIKA.JK"
+        ],
         "supporting_news_ids": [
-          34303
+          34327,
+          34323
         ],
         "copy_decision": "new story"
       },
       {
         "id": "cur_05",
         "slot": "story",
-        "event": "Bank Syariah Indonesia reports Rp6.75 trillion profit through October",
-        "headline": "Bank Syariah Indonesia reports Rp6.75 trillion profit through October",
-        "blurb": "Profit rose 10.07% year on year from Rp6.13 trillion, supported by financing disbursement of Rp348.39 trillion, up 14.21%. Assets grew 9.69% to Rp472.68 trillion.",
-        "tickers": [],
+        "event": "IDX suspends five issuers over free-float reporting violations",
+        "headline": "IDX suspends AKKU, BAJA, FIRE, KING and KPIG for free-float reporting violations",
+        "blurb": "The Indonesia Stock Exchange began the suspensions on 27 November over non-compliant monthly share-ownership reports for the period ended 30 September. They cover the regular and cash markets and will remain until the issuers correct their reports. Exchange rules allow delisting after a suspension of at least 24 months.",
+        "tickers": [
+          "AKKU.JK",
+          "BAJA.JK",
+          "FIRE.JK",
+          "KING.JK",
+          "KPIG.JK"
+        ],
         "supporting_news_ids": [
-          34315
+          34333
         ],
         "copy_decision": "new story"
       },
       {
         "id": "cur_06",
-        "slot": "story",
-        "event": "Bank Rakyat Indonesia reports Rp44.29 trillion profit through October",
-        "headline": "Bank Rakyat Indonesia reports Rp44.29 trillion profit through October",
-        "blurb": "Its bank-only net profit rose 7.9% year on year, supported by net interest income of Rp95.10 trillion, up 1.75%. Loans grew 12.83% to Rp1,454.51 trillion.",
-        "tickers": [],
-        "supporting_news_ids": [
-          34317
-        ],
-        "copy_decision": "new story"
-      }
-    ],
-    "market_structure_policy": [
-      {
-        "id": "cur_07",
         "slot": "story",
         "event": "IDX High Shareholding Concentration designation prompts banks to pursue corporate actions",
         "headline": "IDX HSC list of 27 banks prompts actions at BNII, BNGA and BTPN",
@@ -106,23 +104,83 @@
         "copy_decision": "kept: same articles"
       }
     ],
-    "capital_raising_buybacks": [
+    "earnings_guidance": [
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "BRI reports Rp44.3 trillion net profit through October 2026",
+        "headline": "BBRI reports Rp44.29 trillion net profit through October 2026",
+        "blurb": "BRI’s October net profit fell 18% year on year to Rp3.6 trillion, down 39% month on month. Cumulative earnings rose 7.9% year on year but reached 75% of Verdhana Sekuritas’ projection; loans grew 12.83% to Rp1,454.51 trillion.",
+        "tickers": [
+          "BBRI.JK"
+        ],
+        "supporting_news_ids": [
+          34324,
+          34317
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: BBRI's October net profit fell 18% year on year to Rp3.6 trillion"
+      },
       {
         "id": "cur_08",
         "slot": "story",
-        "event": "Astra Agro Lestari appoints BCA Sekuritas for a new share buyback",
-        "headline": "AALI appoints BCA Sekuritas for Rp400 billion share buyback",
-        "blurb": "Astra Agro Lestari will run the program from 3 December to 28 February 2027, with repurchases capped at 20% of issued and paid-up capital and free float kept at 15% or more. It will use internal funds rather than loans or public-offering proceeds.",
+        "event": "Major Indonesian banks report slowing profit growth through October 2026",
+        "headline": "Seven of 10 major banks report slower profit growth through October",
+        "blurb": "Bank Mandiri reported net profit of Rp46.52 trillion, up 19.6% year on year, while BNI and SMBC Indonesia also improved their profit-growth pace. Analysts expect pressure to persist through year-end, and RHB Sekuritas expects it to continue through the first half of 2027.",
+        "tickers": [
+          "BMRI.JK"
+        ],
+        "supporting_news_ids": [
+          34331,
+          34334,
+          34302
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "MNC Sekuritas cuts Bank Mandiri target price while maintaining Buy",
+        "headline": "MNC Sekuritas cuts BMRI target price to Rp 5,100, maintains Buy",
+        "blurb": "The broker raised its cost of equity assumption to 12.5% amid rising government bond yields, while keeping its 2026-2027 projections unchanged. Bank Mandiri reported Q3 2026 net profit of Rp 15.1 trillion, up 13.9% year on year, taking nine-month profit to Rp 45.5 trillion.",
+        "tickers": [
+          "BMRI.JK"
+        ],
+        "supporting_news_ids": [
+          34308
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "Pindar reports a 14.14% year-on-year net profit decline",
+        "headline": "Pindar reports a 14.14% year-on-year net profit decline",
+        "blurb": "Non-performing loans were identified as the main cause of the decline.",
+        "tickers": [],
+        "supporting_news_ids": [
+          34303
+        ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_11",
+        "slot": "story",
+        "event": "AALI prepares a Rp400 billion buyback for December 2026 through February 2027",
+        "headline": "AALI starts Rp400 billion buyback through 28 February 2027",
+        "blurb": "Astra Agro Lestari projects earnings per share to rise from Rp990 to Rp992 after the buyback. BCA Sekuritas will execute repurchases from 3 December through 28 February 2027, capped at 20% of issued and paid-up capital, while free float will remain at least 15%.",
         "tickers": [
           "AALI.JK"
         ],
         "supporting_news_ids": [
+          34326,
           34299
         ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "rewritten: 1 new articles with a new fact: AALI projects earnings per share to rise from Rp990 to Rp992 after the buyback"
       },
       {
-        "id": "cur_09",
+        "id": "cur_12",
         "slot": "story",
         "event": "Astra Agro Lestari ends its previous share buyback program",
         "headline": "AALI ends share buyback program after spending Rp353.25 billion",
@@ -133,13 +191,84 @@
         "supporting_news_ids": [
           34314
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_10",
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "Sawit Sumbermas disburses Rp500 billion interim dividend",
+      "headline": "Sawit Sumbermas (SSMS) Disburses Rp500 Billion Interim Dividend After Strong Nine-Month Results",
+      "blurb": null,
+      "tickers": [
+        "SSMS.JK"
+      ],
+      "supporting_news_ids": [
+        34313
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_14",
+      "slot": "flash",
+      "event": "Waskita wins a Rp361.2 billion North Sumatra flood-control contract",
+      "headline": "Waskita (WSKT) Wins Rp361.2 Billion Flood Control Project Contract in North Sumatra",
+      "blurb": null,
+      "tickers": [
+        "WSKT.JK"
+      ],
+      "supporting_news_ids": [
+        34320
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Bank Syariah Indonesia reports Rp6.75 trillion profit through October",
+      "headline": "Bank Syariah Indonesia reports Rp6.75 trillion profit through October",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34315
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "OJK coordinates with police on manipulation probes involving Barito Renewables and Petrindo",
+      "headline": "OJK coordinates with police on share manipulation probe into Barito Renewables and Petrindo Jaya Kreasi",
+      "blurb": null,
+      "tickers": [
+        "BREN.JK",
+        "CUAN.JK",
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34325
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_17",
+      "slot": "flash",
+      "event": "OJK refers the DSSA manipulation case involving three suspects to police",
+      "headline": "OJK's report on alleged Dian Swastatika Sentosa (DSSA.JK) share manipulation is a police priority, with losses estimated at around Rp16 trillion.",
+      "blurb": null,
+      "tickers": [
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34328,
+        34332
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_18",
       "slot": "flash",
       "event": "Saratoga buys 65.46 million Adaro Andalan shares",
       "headline": "Saratoga (SRTG.JK) raised its stake in Adaro Andalan Indonesia to 18.6165% after buying 65,456,000 shares for Rp663.39 billion.",
@@ -152,10 +281,10 @@
         34316,
         34300
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The Rp663.39 billion purchase lifted Saratoga’s AADI stake to 18.6165%."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_19",
       "slot": "flash",
       "event": "IDX suspends Ekamas Mora shares after a sharp price decline",
       "headline": "Indonesia Stock Exchange Suspends PT Ekamas Mora Republik Tbk (MORA) Shares After Sharp Price Decline",
@@ -166,24 +295,10 @@
       "supporting_news_ids": [
         34309
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
-      "slot": "flash",
-      "event": "Sawit Sumbermas disburses Rp500 billion interim dividend",
-      "headline": "Sawit Sumbermas (SSMS) Disburses Rp500 Billion Interim Dividend After Strong Nine-Month Results",
-      "blurb": null,
-      "tickers": [
-        "SSMS.JK"
-      ],
-      "supporting_news_ids": [
-        34313
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_13",
+      "id": "cur_20",
       "slot": "flash",
       "event": "Andry Hakim discloses a 1.04% stake in Idea Indonesia Akademi",
       "headline": "Andry Hakim Acquires 1.04% Stake in PT Idea Indonesia Akademi Tbk (IDEA) Ahead of Suspension",
@@ -194,10 +309,10 @@
       "supporting_news_ids": [
         34310
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_21",
       "slot": "flash",
       "event": "PNSE says it knows no material facts behind its share-price decline",
       "headline": "Pudjiadi and Sons (PNSE) Explains 24.60% Share Price Drop, Receives Rp49.49 Billion Dividend from Subsidiary",
@@ -211,18 +326,42 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_15",
+      "id": "cur_22",
       "slot": "flash",
-      "event": "Rupiah breaches Rp18,400 as foreign investors sell Indonesian shares",
-      "headline": "Rupiah weakened to Rp18,424/US$ as foreign investors continued selling Indonesian equities",
+      "event": "MSCI plans to review Indonesia’s market classification by June 2027",
+      "headline": "Foreign Selling Continues to Pressure LQ45 Stocks as MSCI Reclassification Risk Looms into 2027",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
-        34305,
-        34306
+        34297
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_23",
+      "slot": "flash",
+      "event": "RLCO prepares expansion and diversification to reduce reliance on bird’s-nest exports",
+      "headline": "PT Abadi Lestari Indonesia Tbk (RLCO) Prepares Scenarios to Reduce Reliance on Processed Edible Bird's Nest Exports",
+      "blurb": null,
+      "tickers": [
+        "RLCO.JK"
+      ],
+      "supporting_news_ids": [
+        34322
       ],
       "copy_decision": "new story"
     }
   ],
-  "what_to_watch": []
+  "what_to_watch": [
+    {
+      "id": "wtw_01",
+      "sort_date": "2027-06-30",
+      "timing_label": "By 30 Jun 2027",
+      "title": "MSCI decides Indonesia’s market classification",
+      "tickers": [],
+      "supporting_news_ids": [
+        34297
+      ]
+    }
+  ]
 }
