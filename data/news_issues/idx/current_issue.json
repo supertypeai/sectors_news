@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-04",
   "window_start": "2026-12-03T13:50:00Z",
-  "window_end": "2026-12-04T05:57:37Z",
+  "window_end": "2026-12-04T09:58:10Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -20,12 +20,70 @@
       34387,
       34379
     ],
-    "copy_decision": "rewritten: moved from flash to lead"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
-    "capital_raising_buybacks": [
+    "deals_control": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "Unilever Indonesia plans to sell its food business to McCormick Foods Indonesia",
+        "headline": "UNVR plans Rp20.5 trillion sale of food business to McCormick Foods Indonesia",
+        "blurb": "The proposed sale covers the Cikarang plant and related assets but excludes Buavita and Lipton Ready-to-Drink. Shareholders must approve it at an extraordinary meeting on 29 January 2027, while management expects short-term revenue and profit declines.",
+        "tickers": [
+          "UNVR.JK"
+        ],
+        "supporting_news_ids": [
+          34394
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "CIMB Niaga prepares capital for its planned sharia unit spin-off",
+        "headline": "BNGA prepares Rp8.5 trillion for planned sharia unit spin-off",
+        "blurb": "CIMB Niaga plans to turn its sharia unit, CIMB Niaga Syariah, into a standalone sharia commercial bank. CEO Lani Darmawan said capital could rise depending on the unit’s business development and growth. The spin-off is targeted for May 2027, and the new bank will prioritize retail and MSME financing growth over corporate financing.",
+        "tickers": [
+          "BNGA.JK"
+        ],
+        "supporting_news_ids": [
+          34417
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Garuda Indonesia and Pelita Air plan to merge",
+        "headline": "GIAA and Pelita Air plan to merge",
+        "blurb": "Garuda and Pelita Air intend the merger to accelerate financial improvement. No merger terms or financial metrics were available.",
+        "tickers": [
+          "GIAA.JK"
+        ],
+        "supporting_news_ids": [
+          34386
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "Artha Mahiya Investama shares plunge as Andry Hakim exits major-holder list",
+        "headline": "AIMS shares plunge about 50% as Andry Hakim exits major-holder list",
+        "blurb": "The shares fell from Rp1,185 at the 12 November close to Rp590 on 3 December. Hakim held 2.3 million shares, or 1.05%, on 30 October but was no longer listed as a shareholder holding more than 1% on 30 November.",
+        "tickers": [
+          "AIMS.JK"
+        ],
+        "supporting_news_ids": [
+          34390
+        ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_06",
         "slot": "story",
         "event": "Five Prajogo Pangestu-affiliated issuers complete share buybacks",
         "headline": "TPIA, BREN, CUAN, BRPT and CDIA complete Rp2 trillion in buybacks",
@@ -40,73 +98,32 @@
         "supporting_news_ids": [
           34391
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
-    "deals_control": [
+    "market_structure_policy": [
       {
-        "id": "cur_03",
+        "id": "cur_07",
         "slot": "story",
-        "event": "Garuda Indonesia and Pelita Air plan to merge",
-        "headline": "GIAA and Pelita Air plan to merge",
-        "blurb": "Garuda and Pelita Air intend the merger to accelerate financial improvement. No merger terms or financial metrics were available.",
-        "tickers": [
-          "GIAA.JK"
-        ],
-        "supporting_news_ids": [
-          34386
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "Solusi Bangun Indonesia plans to go private and delist from IDX",
-        "headline": "SMCB plans to go private and delist over 12.5% free float by 31 March 2027",
-        "blurb": "SMCB reiterated the plan in letters to OJK and the IDX dated 4 December. It says it cannot meet the 15% minimum due by 31 March 2028, and public shareholders could sell their shares back to the company under applicable rules. Further details are due with the 8 December EGM announcement.",
+        "event": "Solusi Bangun Indonesia plans to go private and delist, prompting an IDX suspension",
+        "headline": "SMCB plans to go private and delist, citing 15% float rule as IDX suspends trading",
+        "blurb": "The IDX suspended trading across all markets from the 4 December pre-opening session until further notice. Solusi Bangun Indonesia says it cannot feasibly meet minimum free floats of 12.5% by 31 March 2027 and 15% by 31 March 2028, and plans to offer public shareholders a chance to sell their shares to the company. Further details are due with an extraordinary shareholders meeting announcement on 8 December.",
         "tickers": [
           "SMCB.JK"
         ],
         "supporting_news_ids": [
+          34409,
+          34413,
           34397,
           34388,
           34385
         ],
-        "copy_decision": "rewritten: moved from lead to story"
-      },
-      {
-        "id": "cur_05",
-        "slot": "story",
-        "event": "Artha Mahiya Investama shares plunge as Andry Hakim exits major-holder list",
-        "headline": "AIMS shares plunge about 50% as Andry Hakim exits major-holder list",
-        "blurb": "The shares fell from Rp1,185 at the 12 November close to Rp590 on 3 December. Hakim held 2.3 million shares, or 1.05%, on 30 October but was no longer listed as a shareholder holding more than 1% on 30 November.",
-        "tickers": [
-          "AIMS.JK"
-        ],
-        "supporting_news_ids": [
-          34390
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_06",
-        "slot": "story",
-        "event": "Saratoga increases its indirect stake in Adaro Andalan Indonesia",
-        "headline": "SRTG lifts indirect stake in AADI to 18.61%",
-        "blurb": "Saratoga bought 65.45 million shares for about Rp663.4 billion at Rp10,135 each on 30 November through subsidiary Wahana Anugerah Sejahtera. Its voting stake rose from 17.77% to 18.61%. Saratoga said the purchase was an investment and that it is not Adaro Andalan Indonesia’s controller.",
-        "tickers": [
-          "SRTG.JK",
-          "AADI.JK"
-        ],
-        "supporting_news_ids": [
-          34376
-        ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "rewritten: 2 new articles with a new fact: The IDX suspended SMCB trading across all markets from the pre-opening session on 4 December 2026."
       }
     ],
     "other": [
       {
-        "id": "cur_07",
+        "id": "cur_08",
         "slot": "story",
         "event": "Adhi Karya faces a new PKPU petition from CV Cahaya Sampurna",
         "headline": "ADHI faces new PKPU petition from Cahaya Sampurna in case 113",
@@ -117,12 +134,12 @@
         "supporting_news_ids": [
           34395
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_08",
+        "id": "cur_09",
         "slot": "story",
         "event": "Bank Negara Indonesia reports October 2026 profit and net interest income figures",
         "headline": "BBNI reports October profit of Rp1.92 trillion as NII slips 0.13%",
@@ -133,10 +150,10 @@
         "supporting_news_ids": [
           34400
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_09",
+        "id": "cur_10",
         "slot": "story",
         "event": "Abadi Lestari reports third-quarter 2026 profit growth",
         "headline": "RLCO reports 19.17% third-quarter 2026 net profit growth",
@@ -150,36 +167,55 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_10",
+        "id": "cur_11",
         "slot": "story",
-        "event": "Sentul City reports Q3 growth and outlines five-year development roadmap",
-        "headline": "BKSL reports 47.3% Q3 revenue growth and outlines five-year roadmap",
-        "blurb": "Sentul City recorded Rp1.2 trillion in revenue through Q3 2026, while net profit rose 67.5% to Rp124.2 billion. Its plans include a transit-oriented integrated area, the Ahpoong revitalization and Bio Town, while Uptown Park is planned for launch in Q1 2027.",
+        "event": "Sentul City reports nine-month results and advances Bio Town plans",
+        "headline": "BKSL reports Rp1.2 trillion nine-month revenue and advances Bio Town plans",
+        "blurb": "Gross profit rose 31.0% year on year to Rp607.7 billion, while net profit rose 67.5% to Rp124.2 billion. Sentul City has submitted all required documents to seek National Strategic Project status for Bio Town, its planned integrated health city.",
         "tickers": [
           "BKSL.JK"
         ],
         "supporting_news_ids": [
+          34418,
           34381
         ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "rewritten: 1 new articles with a new fact: Gross profit rose 31.0% year on year to Rp607.7 billion."
       },
       {
-        "id": "cur_11",
+        "id": "cur_12",
         "slot": "story",
-        "event": "BRI reports consumer lending growth and a surge in vehicle loans",
-        "headline": "BRI reports 9.0% consumer loan growth, with vehicle loans up 302.8%",
-        "blurb": "BRI’s consumer loan disbursement reached Rp242.9 trillion at end-Q3 2026, with KPR up 13.1% and Multiguna up 8.9%. Its consumer non-performing loan ratio improved 22 basis points to 2.9% from 3.1% a year earlier.",
-        "tickers": [],
-        "supporting_news_ids": [
-          34384
+        "event": "Central Omega Resources reports nine-month profit growth",
+        "headline": "DKFT reports nine-month net profit up 23.96% to Rp548.37 billion",
+        "blurb": "Central Omega Resources’ sales rose 17.27% to Rp1.46 trillion, while earnings per share increased to Rp97.98 from Rp80.23. Director Feni Silviani Budiman attributed the results to production optimization and consistent cost management.",
+        "tickers": [
+          "DKFT.JK"
         ],
-        "copy_decision": "kept: same articles"
+        "supporting_news_ids": [
+          34414,
+          34410
+        ],
+        "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_12",
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "Saratoga increases its indirect stake in Adaro Andalan Indonesia",
+      "headline": "SRTG lifts indirect stake in AADI to 18.61%",
+      "blurb": null,
+      "tickers": [
+        "SRTG.JK",
+        "AADI.JK"
+      ],
+      "supporting_news_ids": [
+        34376
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_14",
       "slot": "flash",
       "event": "Superior Prima Sukses declares Rp89.8 billion interim dividend",
       "headline": "Superior Prima Sukses (BLES) Declares Rp89.8 Billion Interim Dividend After 484% Net Profit Surge",
@@ -193,7 +229,21 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_13",
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Fast Food Indonesia reports losses and closes seven outlets",
+      "headline": "KFC Operator PT Fast Food Indonesia Tbk (FAST) Posts Rp 217 Billion Loss Through September, Closes 7 Outlets",
+      "blurb": null,
+      "tickers": [
+        "FAST.JK"
+      ],
+      "supporting_news_ids": [
+        34421
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_16",
       "slot": "flash",
       "event": "MNC Bank limits customer transactions amid liquidity management and platform migration",
       "headline": "PT Bank MNC Internasional Tbk (BABP) Limits Customer Transaction Services Amid Liquidity Management and Platform Migration",
@@ -204,10 +254,10 @@
       "supporting_news_ids": [
         34399
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_17",
       "slot": "flash",
       "event": "Esa Medika Mandiri wins five Health Ministry procurement packages",
       "headline": "Esa Medika Mandiri (EMMI) is appointed for five medical equipment packages with an approved bid value of Rp 810.13 billion",
@@ -219,10 +269,48 @@
         34393,
         34392
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "Harta Djaya Karya plans a coal acquisition funded by a rights issue",
+      "headline": "PT Harta Djaya Karya Tbk (MEJA) Targets 2 Million Tons of Coal Production in 2027 via 45% Acquisition of PT Trimata Coal Perkasa",
+      "blurb": null,
+      "tickers": [
+        "MEJA.JK"
+      ],
+      "supporting_news_ids": [
+        34412
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_15",
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "BRI reports consumer lending growth and a surge in vehicle loans",
+      "headline": "BRI reports 9.0% consumer loan growth, with vehicle loans up 302.8%",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34384
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "BRI reports BRImo transaction growth through September",
+      "headline": "PT Bank Rakyat Indonesia (Persero) Tbk (BRI) Reports BRImo Transaction Value Reaching Rp6,439.2 Trillion Through September 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34416
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_21",
       "slot": "flash",
       "event": "Adaro Andalan Indonesia shares hit the lower limit on interim dividend ex-date",
       "headline": "PT Adaro Andalan Indonesia Tbk (AADI) Shares Hit Auto Reject Bottom on Interim Dividend Ex-Date",
@@ -233,26 +321,25 @@
       "supporting_news_ids": [
         34389
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_16",
+      "id": "cur_22",
       "slot": "flash",
-      "event": "Unilever Indonesia declares Rp2.27 trillion interim dividend",
-      "headline": "Unilever Indonesia (UNVR) declares a Rp2.27 trillion interim dividend and plans a Rp20.5 trillion food business sale",
+      "event": "Unilever Indonesia announces Rp2.27 trillion interim dividend",
+      "headline": "Unilever Indonesia (UNVR) will distribute an interim dividend of Rp2.27 trillion for 2026.",
       "blurb": null,
       "tickers": [
         "UNVR.JK"
       ],
       "supporting_news_ids": [
-        34394,
         34382,
         34378
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: UNVR plans to sell its entire food business to McCormick Foods Indonesia for Rp20.5 trillion, with shareholder approval sought on 29 January 2027."
+      "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
     },
     {
-      "id": "cur_17",
+      "id": "cur_23",
       "slot": "flash",
       "event": "Abadi Lestari says its high shareholding concentration status does not affect operations",
       "headline": "PT Abadi Lestari Indonesia Tbk (RLCO) Says High Shareholding Concentration Status Has No Direct Impact on Operations",
@@ -263,36 +350,49 @@
       "supporting_news_ids": [
         34396
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-01-29",
-      "timing_label": "29 Jan 2027",
-      "title": "UNVR shareholders vote on Rp20.5 trillion food business sale",
-      "tickers": [
-        "UNVR.JK"
-      ],
-      "supporting_news_ids": [
-        34394,
-        34382,
-        34378
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2027-03-31",
-      "timing_label": "31 Mar 2027",
-      "title": "SMCB faces 12.5% minimum free-float deadline",
+      "sort_date": "2026-12-08",
+      "timing_label": "8 Dec",
+      "title": "SMCB to disclose delisting details with EGM announcement",
       "tickers": [
         "SMCB.JK"
       ],
       "supporting_news_ids": [
+        34409,
+        34413,
         34397,
         34388,
         34385
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-10",
+      "timing_label": "10 Dec",
+      "title": "BLES cum-dividend (regular market) for its Rp10.1 interim dividend",
+      "tickers": [
+        "BLES.JK"
+      ],
+      "supporting_news_ids": [
+        34383
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "UNVR cum-dividend (regular market) for its Rp60 interim dividend",
+      "tickers": [
+        "UNVR.JK"
+      ],
+      "supporting_news_ids": [
+        34382,
+        34378
       ]
     }
   ]
