@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-05",
   "window_start": "2026-12-04T13:50:00Z",
-  "window_end": "2026-12-05T09:58:30Z",
+  "window_end": "2026-12-05T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -12,31 +12,63 @@
       "IBFN.JK"
     ],
     "supporting_news_ids": [
+      34466,
       34449
     ],
-    "copy_decision": "kept: same articles"
+    "copy_decision": "kept: 1 new articles, no new fact"
   },
   "sections": {
-    "deals_control": [
+    "capital_raising_buybacks": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "Champion Pacific Indonesia plans a go-private transaction, delisting, and share buyback",
-        "headline": "IGAR plans to go private, delist and buy back shares for up to Rp186.79 billion",
-        "blurb": "Champion Pacific Indonesia will offer Rp1,200 per share for 155.66 million public shares, equal to 16.78% of paid-up shares, using internal funds. It says private ownership will give it more flexibility for efficiency, productivity and long-term development, and it has no plans to seek capital-market funding.",
+        "event": "MBMA announces private placement of up to 10% of shares",
+        "headline": "MBMA plans private placement of up to 10% of shares",
+        "blurb": "Merdeka Battery Materials plans to issue up to 10.8 billion new shares at a nominal Rp100 each. The exercise price will be at least 90% of the average closing price over 25 consecutive regular-market trading days before the listing application. About 25% of proceeds would fund working capital, and implementation may continue for two years after shareholder approval.",
+        "tickers": [
+          "MBMA.JK"
+        ],
+        "supporting_news_ids": [
+          34459
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "IGAR proposes Rp186.78 billion buyback for go-private and delisting plan",
+        "headline": "IGAR proposes Rp186.78 billion buyback for go-private and delisting plan",
+        "blurb": "Champion Pacific plans to buy back 155.66 million shares held by public shareholders at Rp1,200 each, equal to 16.78% of issued shares. Shareholder approval will be sought at an EGM on 9 December.",
         "tickers": [
           "IGAR.JK"
         ],
         "supporting_news_ids": [
+          34465,
           34458
         ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "rewritten: 1 new articles with a new fact: Shareholder approval for the go-private and delisting plan will be sought at an EGM on December 9, 2026."
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "BBKP completes 85% divestment of KB Bukopin Finance",
+        "headline": "BBKP completes 85% KB Bukopin Finance divestment for Rp339.97 billion",
+        "blurb": "Bank KB Indonesia transferred 135,529 shares to South Korea’s JB Woori Capital on 4 November, reducing its stake from 99.24% to 14.24%. Control of KB Bukopin Finance shifts to the buyer, while BBKP remains a minority shareholder.",
+        "tickers": [
+          "BBKP.JK"
+        ],
+        "supporting_news_ids": [
+          34468
+        ],
+        "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_03",
+      "id": "cur_05",
       "slot": "flash",
       "event": "Unilever Indonesia announces an interim dividend of Rp2.27 trillion",
       "headline": "PT Unilever Indonesia Tbk (UNVR) to Distribute Interim Dividend of Rp 2.27 Trillion",
@@ -50,7 +82,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_04",
+      "id": "cur_06",
       "slot": "flash",
       "event": "Solusi Bangun Indonesia files for voluntary delisting",
       "headline": "PT Solusi Bangun Indonesia Tbk (SMCB) Files Voluntary Delisting Following EDGE and BTPN",
@@ -67,21 +99,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Merdeka Battery Materials announces a second private placement",
-      "headline": "MBMA plans second private placement of up to 10.8 billion shares",
-      "blurb": null,
-      "tickers": [
-        "MBMA.JK"
-      ],
-      "supporting_news_ids": [
-        34459
-      ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_06",
+      "id": "cur_07",
       "slot": "flash",
       "event": "Abadi Nusantara Hijau Investama postpones its extraordinary shareholders meeting",
       "headline": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Postpones Extraordinary General Meeting to December 11, 2026",
@@ -95,7 +113,21 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "Asri Karya Lestari pursues diversification from defense ministry projects",
+      "headline": "PT Asri Karya Lestari Tbk (ASLI) Diversifies to Reduce Dependence on Defense Ministry Projects",
+      "blurb": null,
+      "tickers": [
+        "ASLI.JK"
+      ],
+      "supporting_news_ids": [
+        34463
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_09",
       "slot": "flash",
       "event": "Clipan Finance plans Rp151.41 billion interim dividend",
       "headline": "Clipan Finance Indonesia (CFIN.JK) plans an interim dividend of Rp151.41 billion for fiscal 2026",
@@ -108,10 +140,10 @@
         34455,
         34451
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The dividend represents a 98.5% payout ratio of nine-month net profit attributable to owners"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_08",
+      "id": "cur_10",
       "slot": "flash",
       "event": "Autopedia expands into non-automotive auctions with Bidwin",
       "headline": "PT Autopedia Sukses Lestari Tbk (ASLC) Expands into Non-Automotive Marketplace with Bidwin Electronics Auction Platform",
@@ -122,22 +154,75 @@
       "supporting_news_ids": [
         34460
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_09",
-      "slot": "flash",
-      "event": "Asri Karya Lestari pursues diversification from defense ministry projects",
-      "headline": "PT Asri Karya Lestari Tbk (ASLI) Diversifies to Reduce Dependence on Defense Ministry Projects",
-      "blurb": null,
-      "tickers": [
-        "ASLI.JK"
-      ],
-      "supporting_news_ids": [
-        34463
-      ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": []
+  "what_to_watch": [
+    {
+      "id": "wtw_01",
+      "sort_date": "2026-12-08",
+      "timing_label": "8 Dec",
+      "title": "SMCB public buyback details announced at extraordinary meeting",
+      "tickers": [
+        "BTPN.JK",
+        "EDGE.JK",
+        "SMCB.JK",
+        "SUPR.JK"
+      ],
+      "supporting_news_ids": [
+        34453
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-09",
+      "timing_label": "9 Dec",
+      "title": "IGAR shareholders vote on go-private and delisting",
+      "tickers": [
+        "IGAR.JK"
+      ],
+      "supporting_news_ids": [
+        34465,
+        34458
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "PACK shareholders vote on acquisitions and rights issue",
+      "tickers": [
+        "PACK.JK"
+      ],
+      "supporting_news_ids": [
+        34454
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "UNVR cum-dividend (regular market) for Rp60 interim dividend",
+      "tickers": [
+        "UNVR.JK"
+      ],
+      "supporting_news_ids": [
+        34456
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2026-12-14",
+      "timing_label": "14 Dec",
+      "title": "CFIN cum-dividend (regular market) for Rp38 interim dividend",
+      "tickers": [
+        "CFIN.JK"
+      ],
+      "supporting_news_ids": [
+        34462,
+        34455,
+        34451
+      ]
+    }
+  ]
 }
