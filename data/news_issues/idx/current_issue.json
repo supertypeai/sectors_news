@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-05",
   "window_start": "2026-12-04T13:50:00Z",
-  "window_end": "2026-12-05T05:58:26Z",
+  "window_end": "2026-12-05T09:58:30Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -17,23 +17,9 @@
     "copy_decision": "kept: same articles"
   },
   "sections": {
-    "capital_raising_buybacks": [
+    "deals_control": [
       {
         "id": "cur_02",
-        "slot": "story",
-        "event": "Merdeka Battery Materials announces a second private placement",
-        "headline": "MBMA plans second private placement of up to 10.8 billion shares",
-        "blurb": "Merdeka Battery Materials plans to allocate about 25% of the proceeds to working capital, with the rest for business development and group activities. The exercise price would be at least 90% of the average closing price over 25 consecutive regular-market trading days before the listing application, and implementation may run for two years from shareholder approval.",
-        "tickers": [
-          "MBMA.JK"
-        ],
-        "supporting_news_ids": [
-          34459
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_03",
         "slot": "story",
         "event": "Champion Pacific Indonesia plans a go-private transaction, delisting, and share buyback",
         "headline": "IGAR plans to go private, delist and buy back shares for up to Rp186.79 billion",
@@ -44,13 +30,13 @@
         "supporting_news_ids": [
           34458
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_04",
+      "id": "cur_03",
       "slot": "flash",
       "event": "Unilever Indonesia announces an interim dividend of Rp2.27 trillion",
       "headline": "PT Unilever Indonesia Tbk (UNVR) to Distribute Interim Dividend of Rp 2.27 Trillion",
@@ -61,39 +47,10 @@
       "supporting_news_ids": [
         34456
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Abadi Nusantara Hijau Investama postpones its extraordinary shareholders meeting",
-      "headline": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Postpones Extraordinary General Meeting to December 11, 2026",
-      "blurb": null,
-      "tickers": [
-        "PACK.JK"
-      ],
-      "supporting_news_ids": [
-        34454
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_06",
-      "slot": "flash",
-      "event": "Clipan Finance plans an interim dividend of Rp151.4 billion",
-      "headline": "Clipan Finance Indonesia (CFIN.JK) plans an interim dividend of Rp151.41 billion",
-      "blurb": null,
-      "tickers": [
-        "CFIN.JK"
-      ],
-      "supporting_news_ids": [
-        34455,
-        34451
-      ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: Payment is scheduled for 22 December 2026"
-    },
-    {
-      "id": "cur_07",
+      "id": "cur_04",
       "slot": "flash",
       "event": "Solusi Bangun Indonesia files for voluntary delisting",
       "headline": "PT Solusi Bangun Indonesia Tbk (SMCB) Files Voluntary Delisting Following EDGE and BTPN",
@@ -107,61 +64,80 @@
       "supporting_news_ids": [
         34453
       ],
-      "copy_decision": "new story"
-    }
-  ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2026-12-08",
-      "timing_label": "8 Dec",
-      "title": "SMCB to disclose public share buyback details at extraordinary meeting",
-      "tickers": [
-        "BTPN.JK",
-        "EDGE.JK",
-        "SMCB.JK",
-        "SUPR.JK"
-      ],
-      "supporting_news_ids": [
-        34453
-      ]
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "wtw_02",
-      "sort_date": "2026-12-11",
-      "timing_label": "11 Dec",
-      "title": "PACK shareholders vote on nickel acquisition, rights issue and DDL purchase",
+      "id": "cur_05",
+      "slot": "flash",
+      "event": "Merdeka Battery Materials announces a second private placement",
+      "headline": "MBMA plans second private placement of up to 10.8 billion shares",
+      "blurb": null,
+      "tickers": [
+        "MBMA.JK"
+      ],
+      "supporting_news_ids": [
+        34459
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_06",
+      "slot": "flash",
+      "event": "Abadi Nusantara Hijau Investama postpones its extraordinary shareholders meeting",
+      "headline": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Postpones Extraordinary General Meeting to December 11, 2026",
+      "blurb": null,
       "tickers": [
         "PACK.JK"
       ],
       "supporting_news_ids": [
         34454
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2026-12-11",
-      "timing_label": "11 Dec",
-      "title": "UNVR regular-market cum-dividend for its Rp 60 interim dividend",
-      "tickers": [
-        "UNVR.JK"
       ],
-      "supporting_news_ids": [
-        34456
-      ]
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "wtw_04",
-      "sort_date": "2026-12-14",
-      "timing_label": "14 Dec",
-      "title": "CFIN regular-market cum-dividend for its Rp38 interim dividend",
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "Clipan Finance plans Rp151.41 billion interim dividend",
+      "headline": "Clipan Finance Indonesia (CFIN.JK) plans an interim dividend of Rp151.41 billion for fiscal 2026",
+      "blurb": null,
       "tickers": [
         "CFIN.JK"
       ],
       "supporting_news_ids": [
+        34462,
         34455,
         34451
-      ]
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The dividend represents a 98.5% payout ratio of nine-month net profit attributable to owners"
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "Autopedia expands into non-automotive auctions with Bidwin",
+      "headline": "PT Autopedia Sukses Lestari Tbk (ASLC) Expands into Non-Automotive Marketplace with Bidwin Electronics Auction Platform",
+      "blurb": null,
+      "tickers": [
+        "ASLC.JK"
+      ],
+      "supporting_news_ids": [
+        34460
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_09",
+      "slot": "flash",
+      "event": "Asri Karya Lestari pursues diversification from defense ministry projects",
+      "headline": "PT Asri Karya Lestari Tbk (ASLI) Diversifies to Reduce Dependence on Defense Ministry Projects",
+      "blurb": null,
+      "tickers": [
+        "ASLI.JK"
+      ],
+      "supporting_news_ids": [
+        34463
+      ],
+      "copy_decision": "new story"
     }
-  ]
+  ],
+  "what_to_watch": []
 }
