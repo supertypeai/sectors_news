@@ -2,8 +2,8 @@
     {
         "source": "BusinessTimesSG",
         "date": "20261205",
-        "articles_found": 1,
-        "duration_minutes": 0.06819646638662864,
+        "articles_found": 2,
+        "duration_minutes": 0.03715326162831237,
         "requests": 4,
         "successful_requests": 4,
         "failed_requests": 0,
@@ -19,7 +19,7 @@
         "source": "StraitsTimes",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.0050115980518360935,
+        "duration_minutes": 0.00559090639774998,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -29,8 +29,8 @@
     {
         "source": "ChannelNewsAsiaSG",
         "date": "20261205",
-        "articles_found": 1,
-        "duration_minutes": 0.004711353103630245,
+        "articles_found": 3,
+        "duration_minutes": 0.004833474995878836,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -41,7 +41,7 @@
         "source": "SBRSG",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.20317643026355653,
+        "duration_minutes": 0.15232657311328998,
         "requests": 17,
         "successful_requests": 17,
         "failed_requests": 0,
@@ -70,7 +70,7 @@
         "source": "AsiaNews",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.03196048422250897,
+        "duration_minutes": 0.028453857746596138,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -83,7 +83,7 @@
         "source": "EdgeProp",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.042636862754200894,
+        "duration_minutes": 0.044669427901195984,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -97,7 +97,7 @@
         "source": "NextInsight",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.010872959283490975,
+        "duration_minutes": 0.010354422832218308,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -110,8 +110,8 @@
     {
         "source": "TheSmartInvestor",
         "date": "20261205",
-        "articles_found": 0,
-        "duration_minutes": 0.24983959769985328,
+        "articles_found": 2,
+        "duration_minutes": 0.26451467677640417,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -122,263 +122,40 @@
         "source": "TheEdgeSingapore",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 3.5911075081132973,
-        "requests": 24,
-        "successful_requests": 1,
-        "failed_requests": 23,
+        "duration_minutes": 0.01732516912743449,
+        "requests": 2,
+        "successful_requests": 2,
+        "failed_requests": 0,
         "http_statuses": [
             200,
-            504,
-            504,
-            502,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503,
-            503
+            200
         ],
-        "failures": [
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/us-stocks/us-stocks-extend-tech-driven-slide-payrolls-estimates-miss",
-                "status": 504,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 504"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/us-stocks/us-stocks-extend-tech-driven-slide-payrolls-estimates-miss",
-                "status": 504,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 504"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/regulatory-action/cantor-backed-bgc-alerts-singapore-police-over-unusual-trades",
-                "status": 502,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 502"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/regulatory-action/cantor-backed-bgc-alerts-singapore-police-over-unusual-trades",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/tech/nvidia-investors-ignore-huang-drama-earnings-booming",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/tech/nvidia-investors-ignore-huang-drama-earnings-booming",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/energy/indonesia-proposes-high-price-tag-green-power-singapore",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/energy/indonesia-proposes-high-price-tag-green-power-singapore",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/global-economy/global-growth-resilient-ai-risks-test-buffers-oecd-says",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/global-economy/global-growth-resilient-ai-risks-test-buffers-oecd-says",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/cryptocurrency/bitcoin-rout-deepens-ai-quantum-fears-shake-crypto",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/cryptocurrency/bitcoin-rout-deepens-ai-quantum-fears-shake-crypto",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/reits/former-eagle-hospitality-trust-ceo-fined-360000-breaching-disclosure-requirements-under",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/reits/former-eagle-hospitality-trust-ceo-fined-360000-breaching-disclosure-requirements-under",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/europe/europe-rewrites-merger-playbook-bid-rival-us-china",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/europe/europe-rewrites-merger-playbook-bid-rival-us-china",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/india/indias-central-bank-delivers-bigger-forecast-half-point-hike",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/india/indias-central-bank-delivers-bigger-forecast-half-point-hike",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/artificial-intelligence/openai-revenue-slowdown-report-fuels-global-ai-sell",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/artificial-intelligence/openai-revenue-slowdown-report-fuels-global-ai-sell",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/us-economy/trump-says-fed-chair-called-him-praise-strong-us-economy",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/news/us-economy/trump-says-fed-chair-called-him-praise-strong-us-economy",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/section/news/2",
-                "status": null,
-                "reason": "Timeout",
-                "message": "Failed to perform, curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-            }
-        ]
+        "failures": []
     },
     {
         "source": "TheEdgeReits",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 5.110252338065766,
+        "duration_minutes": 0.2109364745284741,
         "requests": 7,
-        "successful_requests": 1,
-        "failed_requests": 6,
+        "successful_requests": 7,
+        "failed_requests": 0,
         "http_statuses": [
             200,
-            502,
-            503,
-            503
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
         ],
-        "failures": [
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/editors-note",
-                "status": null,
-                "reason": "Timeout",
-                "message": "Failed to perform, curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/elite-uk-reit-sterling-case-income-98-yield-and-growth",
-                "status": 502,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 502"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/careit-delivers-stellar-first-year-report-card-living-sector-assets-gain",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/oue-reit-moves-close-value-gap-ceo-han-sees-exciting-inflexion-point",
-                "status": 503,
-                "reason": "HTTPStatusError",
-                "message": "Received status code 503"
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/lendlease-reit-focused-singapore-maintaining-prudent-gearing-and-growing",
-                "status": null,
-                "reason": "Timeout",
-                "message": "Failed to perform, curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-            },
-            {
-                "stage": "fetch",
-                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/digital-core-reit-recycles-capital-unlock-next-phase-growth",
-                "status": null,
-                "reason": "Timeout",
-                "message": "Failed to perform, curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-            }
-        ]
+        "failures": []
     },
     {
         "source": "SGXMarketUpdates",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.02181374669695894,
+        "duration_minutes": 0.01737281368114054,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -389,7 +166,7 @@
         "source": "SmallCapAsia",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.39788101371377704,
+        "duration_minutes": 0.4056717440796395,
         "requests": 22,
         "successful_requests": 22,
         "failed_requests": 0,
@@ -423,7 +200,7 @@
         "source": "ZaobaoSG",
         "date": "20261205",
         "articles_found": 0,
-        "duration_minutes": 0.013513886284393569,
+        "duration_minutes": 0.017241070070303975,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
