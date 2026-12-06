@@ -1,25 +1,68 @@
 {
   "issue_date": "2026-12-06",
   "window_start": "2026-12-05T13:50:00Z",
-  "window_end": "2026-12-06T01:48:34Z",
+  "window_end": "2026-12-06T05:58:41Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Unilever Indonesia approves Rp2.28 trillion interim dividend",
-    "headline": "UNVR approves Rp2.28 trillion interim dividend",
-    "blurb": "Unilever Indonesia will pay Rp60 per share, with the dividend drawn from part of net profit for the period ended 30 September. The regular- and negotiation-market cum date is 11 December, followed by the ex-date on 14 December. For the cash market, the cum and ex-dates are 15 and 16 December. Payment is scheduled for 29 December to holders on the 15 December record date.",
-    "tickers": [
-      "UNVR.JK"
-    ],
+    "event": "Indonesia Stock Exchange revises High Shareholding Concentration methodology",
+    "headline": "IDX revises HSC methodology, expanding list to 383 stocks",
+    "blurb": "The Indonesia Stock Exchange tightened screening criteria for stocks with High Shareholding Concentration, increasing the list from 83 to 383. Stocks on the list may be excluded from the Composite Stock Price Index calculation.",
+    "tickers": [],
     "supporting_news_ids": [
-      34469
+      34474
     ],
     "copy_decision": "new story"
   },
-  "sections": {},
+  "sections": {
+    "earnings_guidance": [
+      {
+        "id": "cur_02",
+        "slot": "story",
+        "event": "Bank Sinarmas reports lower Q3 2026 pre-tax profit",
+        "headline": "BSIM reports 14.92% drop in Q3 pre-tax profit to Rp320 billion",
+        "blurb": "Bank Sinarmas said interest expenses rose 22.14% year on year, compressing net interest margin. Net interest income fell 12.88% to Rp1.33 trillion from Rp1.53 trillion, while operating costs declined 5.09% to Rp2.41 trillion.",
+        "tickers": [
+          "BSIM.JK"
+        ],
+        "supporting_news_ids": [
+          34475
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Wijaya Karya reports new contracts and 2027 growth target",
+        "headline": "WIKA reports Rp15.6 trillion in new contracts, targets over 10% growth in 2027",
+        "blurb": "Wijaya Karya's contracts were up 51.4% year on year, led by construction support, infrastructure and building, and EPC, with state-owned enterprises and government as the main clients. The company targets completion of bank, bond and sukuk debt restructuring in the first quarter of 2027, while optimizing assets to reduce debt and strengthen liquidity.",
+        "tickers": [
+          "WIKA.JK"
+        ],
+        "supporting_news_ids": [
+          34472
+        ],
+        "copy_decision": "new story"
+      }
+    ]
+  },
   "flash": [
     {
-      "id": "cur_02",
+      "id": "cur_04",
+      "slot": "flash",
+      "event": "Unilever Indonesia approves Rp2.28 trillion interim dividend",
+      "headline": "UNVR approves Rp2.28 trillion interim dividend",
+      "blurb": null,
+      "tickers": [
+        "UNVR.JK"
+      ],
+      "supporting_news_ids": [
+        34469
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from lead"
+    },
+    {
+      "id": "cur_05",
       "slot": "flash",
       "event": "Clipan Finance Indonesia to distribute Rp151.41 billion interim dividend",
       "headline": "PT Clipan Finance Indonesia Tbk (CFIN) to Distribute Rp 151.41 Billion in Interim Cash Dividend This Month",
@@ -30,33 +73,8 @@
       "supporting_news_ids": [
         34470
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2026-12-11",
-      "timing_label": "11 Dec",
-      "title": "UNVR cum-dividend (regular market) for Rp60 interim dividend",
-      "tickers": [
-        "UNVR.JK"
-      ],
-      "supporting_news_ids": [
-        34469
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2026-12-14",
-      "timing_label": "14 Dec",
-      "title": "CFIN cum-dividend (regular market) for Rp38 interim dividend",
-      "tickers": [
-        "CFIN.JK"
-      ],
-      "supporting_news_ids": [
-        34470
-      ]
-    }
-  ]
+  "what_to_watch": []
 }
