@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-07",
   "window_start": "2026-12-06T13:50:00Z",
-  "window_end": "2026-12-07T01:48:01Z",
+  "window_end": "2026-12-07T05:58:20Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -19,7 +19,7 @@
     "supporting_news_ids": [
       34491
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "market_structure_policy": [
@@ -35,19 +35,35 @@
         "supporting_news_ids": [
           34489
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
-    "other": [
+    "capital_raising_buybacks": [
       {
         "id": "cur_03",
         "slot": "story",
-        "event": "Fitch places BUMA ratings on Rating Watch Negative over default risk",
-        "headline": "Fitch places BUMA's CCC-(idn) rating on Rating Watch Negative over default risk",
-        "blurb": "Fitch also put BUMA’s CC(idn) unsecured bond and sukuk ratings on watch negative. BUMA plans holder meetings to extend principal repayments, change coupons or yields and waive covenants before its Rp201 billion Series B bond matures on 28 December 2026.",
-        "tickers": [],
+        "event": "MBMA plans private placement of up to 10% of its paid-in capital",
+        "headline": "MBMA plans private placement of up to 10% of paid-in capital",
+        "blurb": "Merdeka Battery Materials would issue up to 10.8 billion new shares, with maximum dilution of 9.09%. About 25% of the proceeds would fund working capital and the rest business development, subject to a shareholder vote on 8 December.",
+        "tickers": [
+          "MBMA.JK"
+        ],
         "supporting_news_ids": [
-          34490
+          34495
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "BMAS realizes 89.55% of rights offered in its limited public offering",
+        "headline": "BMAS realizes 89.55% of rights in limited public offering",
+        "blurb": "Bank Kasikorn Indonesia exercised 2.57 billion of 2.87 billion rights available in its Limited Public Offering IV, leaving 300.37 million unrealized. Its shares increased to 20.68 billion from 18.10 billion as of 3 December.",
+        "tickers": [
+          "BMAS.JK"
+        ],
+        "supporting_news_ids": [
+          34500
         ],
         "copy_decision": "new story"
       }
@@ -55,7 +71,19 @@
   },
   "flash": [
     {
-      "id": "cur_04",
+      "id": "cur_05",
+      "slot": "flash",
+      "event": "Fitch places BUMA ratings on Rating Watch Negative over default risk",
+      "headline": "Fitch places BUMA's CCC-(idn) rating on Rating Watch Negative over default risk",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34490
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_06",
       "slot": "flash",
       "event": "AADI sets date to announce rupiah conversion rate for interim dividend",
       "headline": "PT Adaro Andalan Indonesia Tbk (AADI) to Announce Rupiah Conversion Rate for US$500 Million Interim Dividend",
@@ -66,10 +94,10 @@
       "supporting_news_ids": [
         34487
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_05",
+      "id": "cur_07",
       "slot": "flash",
       "event": "GGRM shares rise 10.40% amid foreign investor net buying",
       "headline": "Foreign Investors Drive PT Gudang Garam Tbk (GGRM) Shares Up 10.40% on Rp 30.85 Billion Net Buy",
@@ -80,18 +108,86 @@
       "supporting_news_ids": [
         34486
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "ARCI announces Rp 6 per-share interim dividend",
+      "headline": "PT Archi Indonesia Tbk (ARCI) Announces Interim Dividend of Rp 6 Per Share",
+      "blurb": null,
+      "tickers": [
+        "ARCI.JK"
+      ],
+      "supporting_news_ids": [
+        34493
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_09",
+      "slot": "flash",
+      "event": "FAST closes seven KFC outlets amid operating and financial updates",
+      "headline": "PT Fast Food Indonesia Tbk (FAST) Closes Seven KFC Outlets Through September 2026 as Part of Relocation Strategy",
+      "blurb": null,
+      "tickers": [
+        "FAST.JK"
+      ],
+      "supporting_news_ids": [
+        34497
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_10",
+      "slot": "flash",
+      "event": "BSBK plans Rp 50.18 billion interim dividend",
+      "headline": "PT Wulandari Bangun Laksana Tbk (BSBK) Plans Rp 50.18 Billion Interim Dividend",
+      "blurb": null,
+      "tickers": [
+        "BSBK.JK"
+      ],
+      "supporting_news_ids": [
+        34494
+      ],
       "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-28",
-      "timing_label": "28 Dec",
-      "title": "BUMA's IDR201 billion Obligasi I Seri B matures",
-      "tickers": [],
+      "sort_date": "2026-12-08",
+      "timing_label": "8 Dec",
+      "title": "MBMA shareholders vote on private placement of up to 10% of paid-in capital",
+      "tickers": [
+        "MBMA.JK"
+      ],
       "supporting_news_ids": [
-        34490
+        34495
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "ARCI cum-dividend (regular market) for its Rp 6 interim dividend",
+      "tickers": [
+        "ARCI.JK"
+      ],
+      "supporting_news_ids": [
+        34493
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-15",
+      "timing_label": "15 Dec",
+      "title": "BSBK cum-dividend (regular market) for its Rp 2 interim dividend",
+      "tickers": [
+        "BSBK.JK"
+      ],
+      "supporting_news_ids": [
+        34494
       ]
     }
   ]
