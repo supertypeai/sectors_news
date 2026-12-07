@@ -1,156 +1,373 @@
 {
-  "issue_date": "2026-12-06",
-  "window_start": "2026-12-05T13:50:00Z",
-  "window_end": "2026-12-06T13:50:00Z",
+  "issue_date": "2026-12-07",
+  "window_start": "2026-12-06T13:50:00Z",
+  "window_end": "2026-12-07T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Indonesia Stock Exchange revises High Shareholding Concentration methodology",
-    "headline": "IDX revises HSC methodology, expanding list to 383 stocks",
-    "blurb": "The Indonesia Stock Exchange tightened screening criteria for stocks with High Shareholding Concentration, increasing the list from 83 to 383. Stocks on the list may be excluded from the Composite Stock Price Index calculation.",
-    "tickers": [],
+    "event": "Rupiah hits a record low as foreign investors sell Indonesian stocks",
+    "headline": "Rupiah hits record low of Rp18,420 as foreign investors sell Rp130 trillion this year",
+    "blurb": "Mirae Asset Sekuritas recorded Rp828 billion of foreign net selling for the week. Barito Pacific (BRPT), Bumi Resources Minerals (BRMS) and Adaro Andalan Indonesia (AADI) were the most sold, at Rp720 billion, Rp634 billion and Rp238 billion, respectively. The JCI was down 37.43 percent year to date, despite gaining 1.35 percent over the week.",
+    "tickers": [
+      "BRPT.JK",
+      "BRMS.JK",
+      "AADI.JK",
+      "BBCA.JK",
+      "BBRI.JK",
+      "ASII.JK"
+    ],
     "supporting_news_ids": [
-      34474
+      34491
     ],
     "copy_decision": "kept: same articles"
   },
   "sections": {
-    "earnings_guidance": [
+    "market_structure_policy": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "Bank Sinarmas reports lower Q3 2026 pre-tax profit",
-        "headline": "BSIM reports 14.92% drop in Q3 pre-tax profit to Rp320 billion",
-        "blurb": "Bank Sinarmas said interest expenses rose 22.14% year on year, compressing net interest margin. Net interest income fell 12.88% to Rp1.33 trillion from Rp1.53 trillion, while operating costs declined 5.09% to Rp2.41 trillion.",
+        "event": "Indointernet completes voluntary delisting from the Indonesia Stock Exchange",
+        "headline": "EDGE completes voluntary delisting from IDX with 99.99% ownership concentrated",
+        "blurb": "Indointernet was effectively delisted on 1 December after its shares stopped trading on 10 February. Digital Edge (Hong Kong) Ltd acquired 7.11 million shares in the tender offer, and a 4 September crossing left 99.99% ownership concentrated among a few holders.",
         "tickers": [
-          "BSIM.JK"
+          "EDGE.JK"
         ],
         "supporting_news_ids": [
-          34475
+          34489
         ],
         "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_03",
         "slot": "story",
-        "event": "Wijaya Karya reports new contracts and 2027 growth target",
-        "headline": "WIKA reports Rp15.6 trillion in new contracts, targets over 10% growth in 2027",
-        "blurb": "Wijaya Karya's contracts were up 51.4% year on year, led by construction support, infrastructure and building, and EPC, with state-owned enterprises and government as the main clients. The company targets completion of bank, bond and sukuk debt restructuring in the first quarter of 2027, while optimizing assets to reduce debt and strengthen liquidity.",
+        "event": "OJK steps in to oversee Bank MNC liquidity",
+        "headline": "OJK steps in to oversee BABP liquidity",
+        "blurb": "Bank MNC is owned by Hary Tanoe. The article body was inaccessible, so no further details or financial figures could be verified.",
         "tickers": [
-          "WIKA.JK"
+          "BABP.JK"
         ],
         "supporting_news_ids": [
-          34472
+          34520
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "BRPT and BRMS fall after MSCI Global Standard removal",
+        "headline": "BRPT and BRMS fall after MSCI Global Standard removal, down 6.08% and 2.6%",
+        "blurb": "MSCI’s removal took effect on 1 December. Bumi Resources Minerals remains in MSCI Global Small Cap Indexes, while FTSE Russell’s removal of Barito Pacific from its Environmental Opportunities Index Series takes effect on 21 December and is expected to add selling pressure.",
+        "tickers": [
+          "BRPT.JK",
+          "BRMS.JK"
+        ],
+        "supporting_news_ids": [
+          34503
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "BRIS removed from IDX shariah and FTSE Russell indexes",
+        "headline": "BRIS exits five IDX shariah indexes and two FTSE indexes over HSC status",
+        "blurb": "Bank Syariah Indonesia was designated as having High Shareholding Concentration status by IDX, prompting the exclusions under IDX and FTSE Russell policies. Director Ade Cahyo Nugraha said the removals reflect the policy, not weaker fundamentals or business prospects.",
+        "tickers": [
+          "BRIS.JK"
+        ],
+        "supporting_news_ids": [
+          34506
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "MBMA plans a private placement of up to 10.79 billion shares",
+        "headline": "MBMA plans private placement of up to 10.79 billion shares",
+        "blurb": "Merdeka Battery Materials says the issue price would be no less than 90% of the 25-day average closing price. The proposed issue equals 10% of fully paid-up capital and could dilute existing shareholders by up to 9.09%; shareholders are scheduled to consider it at an extraordinary general meeting on 8 December.",
+        "tickers": [
+          "MBMA.JK"
+        ],
+        "supporting_news_ids": [
+          34505,
+          34495
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "MTEL responds to index-related share-price pressure with buyback",
+        "headline": "MTEL runs buyback of up to Rp500 billion amid index pressure",
+        "blurb": "Mitratel says the IDX assigned it HSC status on 12 October after finding certain shareholders controlled 95.58% of its shares as of 1 October. The IDX said the designation did not indicate a regulatory violation. The buyback, funded by internal cash, runs through 26 February 2027, following its removal from the MSCI Small Cap Index on 1 December.",
+        "tickers": [
+          "MTEL.JK"
+        ],
+        "supporting_news_ids": [
+          34507
+        ],
+        "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
+      },
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "ERAA completes Rp366.09 billion share buyback",
+        "headline": "ERAA completes Rp366.09 billion share buyback",
+        "blurb": "Erajaya bought back 674.38 million shares at an average price of Rp542.22 per share from 7 September to 4 December. The buyback lifted treasury stock to 1.25 billion shares, the company said.",
+        "tickers": [
+          "ERAA.JK"
+        ],
+        "supporting_news_ids": [
+          34530
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "BMAS realizes 89.55% of rights offered in its limited public offering",
+        "headline": "BMAS realizes 89.55% of rights in limited public offering",
+        "blurb": "Bank Kasikorn Indonesia exercised 2.57 billion of 2.87 billion rights available in its Limited Public Offering IV, leaving 300.37 million unrealized. Its shares increased to 20.68 billion from 18.10 billion as of 3 December.",
+        "tickers": [
+          "BMAS.JK"
+        ],
+        "supporting_news_ids": [
+          34500
         ],
         "copy_decision": "kept: same articles"
       }
     ],
-    "deals_control": [
+    "earnings_guidance": [
       {
-        "id": "cur_04",
+        "id": "cur_10",
         "slot": "story",
-        "event": "Danantara postpones merger of four listed BUMN Karya issuers",
-        "headline": "Danantara delays PTPP, ADHI, WIKA and WSKT mergers to 2027",
-        "blurb": "PP is set to merge with Adhi Karya, while Wijaya Karya is paired with Waskita Karya. Nindya Karya and Brantas Abipraya remain targeted for finalization by end-2026. All four listed companies’ shares remain suspended, and any lifting depends on resolving underlying issues and meeting IDX requirements, not on the merger.",
+        "event": "Danantara Investment Management projects Rp800 billion 2026 net profit",
+        "headline": "Danantara Investment Management projects Rp800 billion in 2026 net profit",
+        "blurb": "The projection is well below its Rp3.4 trillion budget plan, with CEO Rosan Roeslani citing capital-market pressure at a 24 November parliamentary meeting. Managing Director Ali Setiawan said net profit could have reached Rp2.8 trillion without market volatility, with 2.9% return on average equity versus a projected 0.85% and a 3.5% target.",
         "tickers": [
-          "PTPP.JK",
-          "ADHI.JK",
-          "WIKA.JK",
-          "WSKT.JK"
+          "GJTL.JK",
+          "MLBI.JK",
+          "STTP.JK"
         ],
         "supporting_news_ids": [
-          34480
+          34528
         ],
-        "copy_decision": "rewritten: moved from flash to story"
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_11",
+        "slot": "story",
+        "event": "Kiwoom cuts SIDO target price to Rp370 and maintains Hold",
+        "headline": "Kiwoom cuts SIDO target price to Rp370 and maintains Hold",
+        "blurb": "Kiwoom Sekuritas Indonesia lowered its 12-month target from Rp394. Sido Muncul's January-September revenue fell 8.4% year-on-year to Rp2.5 trillion and net profit dropped 24.4% to Rp619 billion, as four months of Tolak Angin inventory normalization cut herbal revenue 26%.",
+        "tickers": [
+          "SIDO.JK"
+        ],
+        "supporting_news_ids": [
+          34522
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_12",
+        "slot": "story",
+        "event": "BUMA resumes Tabang mining operations and recovers production",
+        "headline": "DOID's BUMA resumes Tabang mining, output reaches 76% of pre-halt level",
+        "blurb": "The Bayan Group site restarted in October after a Q3 halt over customer-side issues. By November, Indonesian overburden removal had risen 59% from September, and BUMA is discussing operational normalization plans with Bayan for 2027.",
+        "tickers": [
+          "DOID.JK"
+        ],
+        "supporting_news_ids": [
+          34529
+        ],
+        "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
+      "id": "cur_13",
       "slot": "flash",
-      "event": "Unilever Indonesia approves FY2026 interim dividend",
-      "headline": "Unilever Indonesia (UNVR) sold its Foods business for Rp20.5 trillion and declared an interim dividend of Rp60 per share.",
+      "event": "TPIA prepares US$600 million in 2027 capital expenditure",
+      "headline": "PT Chandra Asri Pacific Tbk (TPIA) Prepares US$600 Million Capex for 2027, Analysts Weigh Performance Prospects",
       "blurb": null,
       "tickers": [
-        "UNVR.JK"
+        "TPIA.JK"
       ],
       "supporting_news_ids": [
-        34479,
-        34469
+        34524
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The regular-market cum-dividend date is December 11, 2026, and payment is scheduled for December 29, 2026."
+      "copy_decision": "new story"
     },
     {
-      "id": "cur_06",
+      "id": "cur_14",
       "slot": "flash",
-      "event": "Clipan Finance Indonesia to distribute Rp151.41 billion interim dividend",
-      "headline": "PT Clipan Finance Indonesia Tbk (CFIN) to Distribute Rp 151.41 Billion in Interim Cash Dividend This Month",
+      "event": "AADI sets conversion rate for its US$500 million interim dividend",
+      "headline": "Adaro Andalan Indonesia (AADI) sets a US$500 million interim dividend totaling Rp9,208,501,585,879",
       "blurb": null,
       "tickers": [
-        "CFIN.JK"
+        "AADI.JK"
       ],
       "supporting_news_ids": [
-        34470
+        34527,
+        34523,
+        34487
+      ],
+      "copy_decision": "rewritten: 2 new articles with a new fact: The dividend equals Rp1,182.74 per eligible share using a Rp18,417 exchange rate."
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Fitch places BUMA ratings on negative watch over distressed debt exchange",
+      "headline": "Fitch puts BUMA’s CCC-(idn) rating on negative watch over potential debt exchange",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34490
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "GGRM shares rise 10.40% amid foreign investor net buying",
+      "headline": "Foreign Investors Drive PT Gudang Garam Tbk (GGRM) Shares Up 10.40% on Rp 30.85 Billion Net Buy",
+      "blurb": null,
+      "tickers": [
+        "GGRM.JK"
+      ],
+      "supporting_news_ids": [
+        34486
       ],
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_17",
       "slot": "flash",
-      "event": "BSBK announces a Rp50.18 billion interim dividend",
-      "headline": "PT Wulandari Bangun Laksana Tbk (BSBK) to Pay Rp 50.18 Billion Interim Dividend from Fiscal Year 2026",
+      "event": "Archi Indonesia declares a Rp151.41 billion interim dividend",
+      "headline": "Archi Indonesia (ARCI.JK) plans an interim dividend of Rp151.41 billion for fiscal year 2026",
+      "blurb": null,
+      "tickers": [
+        "ARCI.JK"
+      ],
+      "supporting_news_ids": [
+        34501,
+        34508,
+        34493
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "NOBU plans Rp50 billion share buyback",
+      "headline": "PT Bank Nationalnobu Tbk (NOBU) Prepares Rp 50 Billion Share Buyback Through March 2027",
+      "blurb": null,
+      "tickers": [
+        "NOBU.JK"
+      ],
+      "supporting_news_ids": [
+        34532
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "FAST closes seven KFC outlets amid operating and financial updates",
+      "headline": "PT Fast Food Indonesia Tbk (FAST) Closes Seven KFC Outlets Through September 2026 as Part of Relocation Strategy",
+      "blurb": null,
+      "tickers": [
+        "FAST.JK"
+      ],
+      "supporting_news_ids": [
+        34497
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "BSBK plans Rp 50.18 billion interim dividend",
+      "headline": "PT Wulandari Bangun Laksana Tbk (BSBK) Plans Rp 50.18 Billion Interim Dividend",
       "blurb": null,
       "tickers": [
         "BSBK.JK"
       ],
       "supporting_news_ids": [
-        34478
+        34494
       ],
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_08",
+      "id": "cur_21",
       "slot": "flash",
-      "event": "Arwin Rasyid raises his DGNS stake to 5%",
-      "headline": "Arwin Rasyid Buys 55.01 Million DGNS Shares, Raises Stake in PT Diagnos Laboratorium Utama Tbk to 5%",
+      "event": "IDX investigates concentrated trading in BSML shares",
+      "headline": "IDX Investigates 21 Investors Controlling 85% of PT Bintang Samudera Mandiri Lines Tbk (BSML) Trading",
       "blurb": null,
       "tickers": [
-        "DGNS.JK"
+        "BSML.JK"
       ],
       "supporting_news_ids": [
-        34482
+        34502
       ],
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_09",
+      "id": "cur_22",
       "slot": "flash",
-      "event": "Trimegah Sumber Mas raises its direct stake in UVCR to 23.05%",
-      "headline": "PT Trimegah Sumber Mas Buys 43.3 Million Shares of PT Trimegah Karya Pratama Tbk (UVCR) Worth Rp8.66 Billion, Raising Stake to 23.05%",
+      "event": "IDX advances capital-market reforms",
+      "headline": "Indonesia Stock Exchange Opens Up on Capital Market Reform Efforts to Restore Investor Trust",
       "blurb": null,
-      "tickers": [
-        "UVCR.JK"
-      ],
+      "tickers": [],
       "supporting_news_ids": [
-        34481
-      ],
-      "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_10",
-      "slot": "flash",
-      "event": "Autopedia Sukses Lestari introduces Bidwin auction platform",
-      "headline": "ASLC Leverages Bidwin to Expand into Non-Automotive Business",
-      "blurb": null,
-      "tickers": [
-        "ASLC.JK"
-      ],
-      "supporting_news_ids": [
-        34484
+        34531
       ],
       "copy_decision": "new story"
     }
   ],
-  "what_to_watch": []
+  "what_to_watch": [
+    {
+      "id": "wtw_01",
+      "sort_date": "2026-12-08",
+      "timing_label": "8 Dec",
+      "title": "MBMA shareholders vote on private placement of up to 10.79 billion shares",
+      "tickers": [
+        "MBMA.JK"
+      ],
+      "supporting_news_ids": [
+        34505,
+        34495
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-11",
+      "timing_label": "11 Dec",
+      "title": "ARCI cum-dividend (regular market) for its Rp6 interim dividend",
+      "tickers": [
+        "ARCI.JK"
+      ],
+      "supporting_news_ids": [
+        34501,
+        34508,
+        34493
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-15",
+      "timing_label": "15 Dec",
+      "title": "BSBK cum-dividend (regular market) for its Rp2 interim dividend",
+      "tickers": [
+        "BSBK.JK"
+      ],
+      "supporting_news_ids": [
+        34494
+      ]
+    }
+  ]
 }
