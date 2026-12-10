@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-10",
   "window_start": "2026-12-09T13:50:00Z",
-  "window_end": "2026-12-10T06:04:55Z",
+  "window_end": "2026-12-10T09:58:22Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -21,26 +21,43 @@
     "copy_decision": "kept: same articles"
   },
   "sections": {
-    "capital_raising_buybacks": [
+    "macro_flows": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "BREN's renewed Rp2 trillion share buyback",
-        "headline": "BREN launches renewed buyback of up to Rp2 trillion",
-        "blurb": "Barito Renewables’ new program runs from 10 December to 28 February 2027, with a maximum price of Rp4,200 per share. It will use internal cash and be executed through BNI Sekuritas on the Indonesia Stock Exchange. The company ended its previous Rp1 trillion program on 9 December, ahead of schedule.",
+        "event": "Indonesia's trading value falls amid MSCI concerns and a record-low rupiah",
+        "headline": "Indonesia trading value falls 35% to around Rp6 trillion amid MSCI concerns",
+        "blurb": "Sell-side research firms attribute weak turnover to low investor confidence. MSCI warned in October that Indonesia could be reclassified as a Standalone Market, with a decision due by 30 June 2027. The rupiah hit a record low of around Rp18,419 per US dollar, while foreign investors recorded US$5.7 billion in net outflows year to date.",
+        "tickers": [
+          "DSSA.JK"
+        ],
+        "supporting_news_ids": [
+          34718
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "BREN ends its earlier buyback and launches a new Rp2 trillion buyback program",
+        "headline": "BREN launches Rp2 trillion buyback after ending earlier program",
+        "blurb": "BREN shares were down 72.27% year to date as of 9 December. The program runs through 28 February 2027, with a maximum price of Rp4,200 per share, and will use internal cash with execution through BNI Sekuritas.",
         "tickers": [
           "BREN.JK"
         ],
         "supporting_news_ids": [
+          34723,
           34712,
           34708,
           34691,
           34696
         ],
-        "copy_decision": "rewritten: 2 new articles with a new fact: The new buyback runs from 10 December 2026 to 28 February 2027, with a maximum price of Rp4,200 per share."
+        "copy_decision": "rewritten: 1 new articles with a new fact: BREN shares were down 72.27% year to date as of December 9, 2026."
       },
       {
-        "id": "cur_03",
+        "id": "cur_04",
         "slot": "story",
         "event": "Danantara injects capital into Garuda and mandates company transformation",
         "headline": "Danantara injects Rp23.7 trillion into GIAA and mandates transformation",
@@ -54,7 +71,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_04",
+        "id": "cur_05",
         "slot": "story",
         "event": "BIKE plans Rp1.1 trillion affiliated standby loan",
         "headline": "BIKE plans Rp1.1 trillion standby loan from controlling shareholder",
@@ -68,23 +85,25 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_05",
+        "id": "cur_06",
         "slot": "story",
-        "event": "ADCP defaults on bond principal payment as Pefindo maintains negative CreditWatch",
-        "headline": "ADCP defaults on Rp15.7 billion bond principal as Pefindo keeps negative CreditWatch",
-        "blurb": "Pefindo affirmed its idCCC rating for Adhi Commuter Properti and its outstanding Obligasi II. Obligasi III Series A is fully guaranteed by CGIF, which Pefindo expects to pay the Trustee within 15 business days after receiving a claim.",
+        "event": "ADCP defaults on a bond payment as ADHI provides subsidiary funding",
+        "headline": "ADCP misses Rp15.7 billion bond principal as ADHI signs Rp723 billion loan",
+        "blurb": "Adhi Karya signed a Rp723 billion shareholder loan agreement with Danantara Asset Management on 7 December to fund Adhi Commuter Properti, with maturity in December 2027. The proceeds are for settling obligations and continuing projects. Pefindo affirmed ADCP’s idCCC rating with CreditWatch negative and maintained Obligasi III’s idAAA(cg) guarantee rating.",
         "tickers": [
-          "ADCP.JK"
+          "ADCP.JK",
+          "ADHI.JK"
         ],
         "supporting_news_ids": [
+          34709,
           34703
         ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "rewritten: 1 new articles with a new fact: ADHI signed a Rp723 billion shareholder loan agreement with Danantara on December 7, 2026, to fund ADCP."
       }
     ],
     "other": [
       {
-        "id": "cur_06",
+        "id": "cur_07",
         "slot": "story",
         "event": "CATIB battery plant inauguration and integrated battery project groundbreaking",
         "headline": "Prabowo inaugurates CATIB plant and breaks ground on USD5.7 billion battery project",
@@ -98,7 +117,7 @@
     ],
     "earnings_guidance": [
       {
-        "id": "cur_07",
+        "id": "cur_08",
         "slot": "story",
         "event": "BUMI reports nine-month 2026 earnings recovery",
         "headline": "BUMI reports nine-month earnings recovery, net profit up 191% to US$175 million",
@@ -112,7 +131,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_08",
+        "id": "cur_09",
         "slot": "story",
         "event": "KLBF targets long-term double-digit ASEAN export growth",
         "headline": "KLBF targets long-term double-digit export growth in ASEAN",
@@ -126,7 +145,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_09",
+        "id": "cur_10",
         "slot": "story",
         "event": "CGS International cuts TBIG target price to Rp1,400",
         "headline": "CGS International cuts TBIG target price to Rp1,400",
@@ -140,7 +159,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_10",
+        "id": "cur_11",
         "slot": "story",
         "event": "Garuda reports nine-month results and discusses its 2027 profit outlook",
         "headline": "GIAA posts US$179.3 million nine-month loss, leaves 2027 profit uncertain",
@@ -151,13 +170,31 @@
         "supporting_news_ids": [
           34706
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_11",
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "GEMS approves its second interim dividend for fiscal year 2026",
+      "headline": "Golden Energy Mines (GEMS.JK) approved a second interim dividend of US$100 million for fiscal 2026",
+      "blurb": null,
+      "tickers": [
+        "GEMS.JK",
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34724,
+        34713,
+        34692,
+        34697
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The two fiscal 2026 interim dividends total about Rp5.43 trillion."
+    },
+    {
+      "id": "cur_13",
       "slot": "flash",
       "event": "ADMF reports nine-month 2026 net profit",
       "headline": "Adira Finance (ADMF) Posts Rp1.7 Trillion Net Profit in Q3 2026 on Higher Revenue",
@@ -168,25 +205,39 @@
       "supporting_news_ids": [
         34704
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_14",
       "slot": "flash",
-      "event": "ADHI provides a Rp723 billion shareholder loan for ADCP",
-      "headline": "PT Adhi Karya Tbk (ADHI) Receives Rp 723 Billion Shareholder Loan Facility from Danantara Asset Management",
+      "event": "Tugu Insurance reports nine-month profit growth",
+      "headline": "Tugu Insurance Posts 17.4% Profit Growth in First Nine Months of 2026, Strengthens Sustainable Business Foundation",
       "blurb": null,
       "tickers": [
-        "ADHI.JK",
-        "ADCP.JK"
+        "TUGU.JK"
       ],
       "supporting_news_ids": [
-        34709
+        34726
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_13",
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Sinar Terang Mandiri reports a 170.4% increase in operating cash flow",
+      "headline": "PT Sinar Terang Mandiri Tbk (MINE.JK) raises operating cash flow 170.4% to Rp 730.15 billion",
+      "blurb": null,
+      "tickers": [
+        "MINE.JK"
+      ],
+      "supporting_news_ids": [
+        34719,
+        34722
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_16",
       "slot": "flash",
       "event": "OJK reports 2026 fine revenue and raises revenue projection",
       "headline": "OJK reports Rp2.73 trillion in 2026 fines, lifts revenue projection to Rp12 trillion",
@@ -199,27 +250,24 @@
       "supporting_news_ids": [
         34668
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_17",
       "slot": "flash",
-      "event": "GEMS approves its second interim dividend",
-      "headline": "Golden Energy Mines (GEMS.JK) approves a second interim dividend of Rp1.84 trillion",
+      "event": "Haji Isam acquires a 30.25% stake in Bayan Resources",
+      "headline": "Haji Isam Gains Spotlight After Acquiring 30.25% Stake in PT Bayan Resources Tbk (BYAN) and Expanding Jhonlin Group Businesses",
       "blurb": null,
       "tickers": [
-        "GEMS.JK",
-        "DSSA.JK"
+        "BYAN.JK"
       ],
       "supporting_news_ids": [
-        34713,
-        34692,
-        34697
+        34721
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: GEMS's two FY2026 interim dividends total US$300 million, or about Rp5.43 trillion."
+      "copy_decision": "new story"
     },
     {
-      "id": "cur_15",
+      "id": "cur_18",
       "slot": "flash",
       "event": "ADRO announces conversion rate for its 2026 interim dividend",
       "headline": "PT Alamtri Resources Indonesia Tbk (ADRO) to Announce Interim Dividend Conversion Rate on December 10, 2026",
@@ -233,7 +281,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_16",
+      "id": "cur_19",
       "slot": "flash",
       "event": "MDKA signs a Tujuh Bukit underground mine early works agreement",
       "headline": "PT Merdeka Copper Gold Tbk (MDKA) Signs US$359.8 Million Early Works Agreement with PT JCHX Mining Construction Indonesia for Tujuh Bukit Underground Mine Development",
@@ -244,10 +292,24 @@
       "supporting_news_ids": [
         34710
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "TOWR subsidiary Protelindo plans an interim dividend",
+      "headline": "TOWR Subsidiary Protelindo to Pay Rp 110 Billion Interim Dividend",
+      "blurb": null,
+      "tickers": [
+        "TOWR.JK"
+      ],
+      "supporting_news_ids": [
+        34720
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_17",
+      "id": "cur_21",
       "slot": "flash",
       "event": "PKPK plans 1:10 stock split",
       "headline": "Paragon Karya Perkasa (PKPK) plans a 1:10 stock split",
@@ -262,7 +324,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_18",
+      "id": "cur_22",
       "slot": "flash",
       "event": "FORE inaugurates its donut central kitchen for expansion",
       "headline": "PT Fore Kopi Indonesia Tbk (FORE) Inaugurates Fore Donut Central Kitchen in BSD City to Support National Expansion",
@@ -273,24 +335,10 @@
       "supporting_news_ids": [
         34705
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_19",
-      "slot": "flash",
-      "event": "TUGU outlines its 2027 growth strategy",
-      "headline": "Tugu Insurance (TUGU) Plans 2027 Growth Strategy Centered on Strengthening Energy Insurance",
-      "blurb": null,
-      "tickers": [
-        "TUGU.JK"
-      ],
-      "supporting_news_ids": [
-        34670
-      ],
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_20",
+      "id": "cur_23",
       "slot": "flash",
       "event": "ARKO reports nine-month 2026 net profit growth",
       "headline": "El Nino Boosts PT Arkora Hydro Tbk (ARKO) as Solar Expansion Lifts Net Profit 18.7%",
@@ -304,7 +352,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_21",
+      "id": "cur_24",
       "slot": "flash",
       "event": "BLES announces its 2026 interim dividend",
       "headline": "PT Superior Prima Sukses Tbk (BLES) Announces Interim Dividend for Fiscal Year 2026",
@@ -318,7 +366,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_22",
+      "id": "cur_25",
       "slot": "flash",
       "event": "IDEA plans an energy and mining transformation through a rights issue",
       "headline": "PT Idea Indonesia Akademi Tbk (IDEA) Plans Expansion into Mining and Energy Business After Acquisition by PT Nawasena Nugra Investama",
@@ -329,10 +377,36 @@
       "supporting_news_ids": [
         34707
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_26",
+      "slot": "flash",
+      "event": "OJK tightens capital-market oversight and enforcement",
+      "headline": "OJK Tightens Capital Market Oversight, Fines Violators Rp 2.56 Trillion",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34725
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_23",
+      "id": "cur_27",
+      "slot": "flash",
+      "event": "TUGU outlines its 2027 growth strategy",
+      "headline": "Tugu Insurance (TUGU) Plans 2027 Growth Strategy Centered on Strengthening Energy Insurance",
+      "blurb": null,
+      "tickers": [
+        "TUGU.JK"
+      ],
+      "supporting_news_ids": [
+        34670
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_28",
       "slot": "flash",
       "event": "BELL launches its Dynamic Urban collection",
       "headline": "Trisula Textile Industries (BELL) Expands Retail Market Share Through Consistent New Product Launches",
@@ -343,25 +417,12 @@
       "supporting_news_ids": [
         34711
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-11",
-      "timing_label": "11 Dec",
-      "title": "PKPK shareholders vote on proposed 1:10 stock split",
-      "tickers": [
-        "PKPK.JK"
-      ],
-      "supporting_news_ids": [
-        34700,
-        34667
-      ]
-    },
-    {
-      "id": "wtw_02",
       "sort_date": "2026-12-11",
       "timing_label": "11 Dec",
       "title": "BIKE shareholders vote on up to Rp1.1 trillion affiliated standby loan",
@@ -373,7 +434,7 @@
       ]
     },
     {
-      "id": "wtw_03",
+      "id": "wtw_02",
       "sort_date": "2026-12-17",
       "timing_label": "17 Dec",
       "title": "GEMS cum-dividend (regular market) for its Rp1.84 trillion interim dividend",
@@ -382,9 +443,46 @@
         "GEMS.JK"
       ],
       "supporting_news_ids": [
+        34724,
         34713,
         34692,
         34697
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-21",
+      "timing_label": "21 Dec",
+      "title": "S&P Dow Jones Indices start removing similar high-concentration stocks",
+      "tickers": [
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34718
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-05-31",
+      "timing_label": "May 2027",
+      "title": "TBIG's Rp6.5 trillion bond matures",
+      "tickers": [
+        "TBIG.JK"
+      ],
+      "supporting_news_ids": [
+        34702
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2027-06-30",
+      "timing_label": "By 30 Jun 2027",
+      "title": "MSCI deadline for decision on Indonesia's market classification",
+      "tickers": [
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34718
       ]
     }
   ]
