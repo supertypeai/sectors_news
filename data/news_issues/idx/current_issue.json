@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-12",
   "window_start": "2026-12-11T13:50:00Z",
-  "window_end": "2026-12-12T05:58:52Z",
+  "window_end": "2026-12-12T09:58:32Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -14,26 +14,12 @@
     "supporting_news_ids": [
       34849
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "earnings_guidance": [
       {
         "id": "cur_02",
-        "slot": "story",
-        "event": "Intraco Penta reports nine-month results and outlines a 2027 recovery outlook",
-        "headline": "INTA reports 11% nine-month revenue drop, ties 2027 recovery to RKAB approvals",
-        "blurb": "Intraco Penta also recorded a net loss of Rp52.8 billion as delayed RKAB approvals in 2026 led mining companies to hold back heavy-equipment investment. Director Willianto Febriansa said 2027 prospects span mining, plantations and government projects, but depend on consistent policy and timely approvals; the company has not set 2027 targets.",
-        "tickers": [
-          "INTA.JK"
-        ],
-        "supporting_news_ids": [
-          34848
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_03",
         "slot": "story",
         "event": "Semen Indonesia reports nine-month 2026 results",
         "headline": "SMGR reports nine-month 2026 net profit of Rp532 billion, up 363.1%",
@@ -45,12 +31,55 @@
           34841
         ],
         "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Intraco Penta reports nine-month results and outlines a 2027 recovery outlook",
+        "headline": "INTA reports 11% nine-month revenue drop, ties 2027 recovery to RKAB approvals",
+        "blurb": "Intraco Penta also recorded a net loss of Rp52.8 billion as delayed RKAB approvals in 2026 led mining companies to hold back heavy-equipment investment. Director Willianto Febriansa said 2027 prospects span mining, plantations and government projects, but depend on consistent policy and timely approvals; the company has not set 2027 targets.",
+        "tickers": [
+          "INTA.JK"
+        ],
+        "supporting_news_ids": [
+          34848
+        ],
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
       "id": "cur_04",
+      "slot": "flash",
+      "event": "Golden Energy Mines announces a US$100 million second interim dividend",
+      "headline": "PT Golden Energy Mines Tbk (GEMS) Announces Second Interim Dividend of US$100 Million for Fiscal Year 2026",
+      "blurb": null,
+      "tickers": [
+        "GEMS.JK",
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        34850
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_05",
+      "slot": "flash",
+      "event": "Barito Renewables completes initial drilling at its Hamiding geothermal site",
+      "headline": "PT Barito Renewables Energy Tbk (BREN) Discusses Geothermal Expansion Plans and 15% Free Float Rule",
+      "blurb": null,
+      "tickers": [
+        "BREN.JK"
+      ],
+      "supporting_news_ids": [
+        34845
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_06",
       "slot": "flash",
       "event": "MedcoEnergi signs long-term gas supply agreements with Pertamina and PLN",
       "headline": "MEDC signs agreements to supply 120 TBTU of gas to Pertamina and PLN",
@@ -61,10 +90,10 @@
       "supporting_news_ids": [
         34844
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from lead"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_05",
+      "id": "cur_07",
       "slot": "flash",
       "event": "Aspirasi Hidup Indonesia announces a share buyback plan",
       "headline": "PT Aspirasi Hidup Indonesia Tbk (ACES), Owner of Azko Stores, Announces Share Buyback Plan of Up to Rp 200 Billion",
@@ -75,10 +104,24 @@
       "supporting_news_ids": [
         34847
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "Korea Investment and KISI forecast a large Central Omega Resources dividend",
+      "headline": "Nickel Player PT Central Omega Resources Tbk (DKFT) Eyes Large Dividend with Yield Near 10%",
+      "blurb": null,
+      "tickers": [
+        "DKFT.JK"
+      ],
+      "supporting_news_ids": [
+        34797
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
       "event": "Forbes reports 2026 wealth decline among Indonesia’s 50 richest",
       "headline": "Wealth of Indonesia's 50 Richest Falls by Rp2,304 Trillion in 2026 on Market Pressure and Rupiah Weakness",
@@ -94,20 +137,6 @@
         34840
       ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_07",
-      "slot": "flash",
-      "event": "Barito Renewables completes initial drilling at its Hamiding geothermal site",
-      "headline": "PT Barito Renewables Energy Tbk (BREN) Discusses Geothermal Expansion Plans and 15% Free Float Rule",
-      "blurb": null,
-      "tickers": [
-        "BREN.JK"
-      ],
-      "supporting_news_ids": [
-        34845
-      ],
-      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
@@ -125,6 +154,19 @@
     },
     {
       "id": "wtw_02",
+      "sort_date": "2026-12-17",
+      "timing_label": "17 Dec",
+      "title": "GEMS cum-dividend (regular market) for Rp 312.46 per share",
+      "tickers": [
+        "DSSA.JK",
+        "GEMS.JK"
+      ],
+      "supporting_news_ids": [
+        34850
+      ]
+    },
+    {
+      "id": "wtw_03",
       "sort_date": "2028-03-31",
       "timing_label": "By Mar 2028",
       "title": "BREN's 15% free-float compliance deadline",
