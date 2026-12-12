@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-12",
   "window_start": "2026-12-11T13:50:00Z",
-  "window_end": "2026-12-12T09:58:32Z",
+  "window_end": "2026-12-12T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -46,11 +46,28 @@
         ],
         "copy_decision": "kept: same articles"
       }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Danantara Asset Management provides a shareholder loan to Adhi Karya",
+        "headline": "Danantara provides ADHI with Rp173 billion shareholder loan",
+        "blurb": "The funds are routed through Adhi Karya to subsidiary Adhi Commuter Properti to settle obligations and sustain projects. LRT City customers opting for refunds are due Rp153 billion by 14 January 2027, with payment no later than 14 February 2027. Loan conversion could dilute public investors.",
+        "tickers": [
+          "ADHI.JK",
+          "ADCP.JK"
+        ],
+        "supporting_news_ids": [
+          34854
+        ],
+        "copy_decision": "new story"
+      }
     ]
   },
   "flash": [
     {
-      "id": "cur_04",
+      "id": "cur_05",
       "slot": "flash",
       "event": "Golden Energy Mines announces a US$100 million second interim dividend",
       "headline": "PT Golden Energy Mines Tbk (GEMS) Announces Second Interim Dividend of US$100 Million for Fiscal Year 2026",
@@ -61,20 +78,6 @@
       ],
       "supporting_news_ids": [
         34850
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Barito Renewables completes initial drilling at its Hamiding geothermal site",
-      "headline": "PT Barito Renewables Energy Tbk (BREN) Discusses Geothermal Expansion Plans and 15% Free Float Rule",
-      "blurb": null,
-      "tickers": [
-        "BREN.JK"
-      ],
-      "supporting_news_ids": [
-        34845
       ],
       "copy_decision": "kept: same articles"
     },
@@ -95,48 +98,72 @@
     {
       "id": "cur_07",
       "slot": "flash",
-      "event": "Aspirasi Hidup Indonesia announces a share buyback plan",
-      "headline": "PT Aspirasi Hidup Indonesia Tbk (ACES), Owner of Azko Stores, Announces Share Buyback Plan of Up to Rp 200 Billion",
+      "event": "Barito Renewables completes initial drilling at its Hamiding geothermal site",
+      "headline": "PT Barito Renewables Energy Tbk (BREN) Discusses Geothermal Expansion Plans and 15% Free Float Rule",
       "blurb": null,
       "tickers": [
-        "ACES.JK"
+        "BREN.JK"
       ],
       "supporting_news_ids": [
-        34847
+        34845
       ],
       "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_08",
       "slot": "flash",
-      "event": "Korea Investment and KISI forecast a large Central Omega Resources dividend",
-      "headline": "Nickel Player PT Central Omega Resources Tbk (DKFT) Eyes Large Dividend with Yield Near 10%",
+      "event": "Aspirasi Hidup Indonesia announces and schedules a Rp200 billion share buyback",
+      "headline": "Aspirasi Hidup Indonesia (ACES) plans a share buyback of up to Rp 200 billion",
       "blurb": null,
       "tickers": [
-        "DKFT.JK"
+        "ACES.JK"
       ],
       "supporting_news_ids": [
-        34797
+        34856,
+        34847
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: 1 new articles with a new fact: The buyback is scheduled to run from 14 December 2026 to 12 March 2027."
     },
     {
       "id": "cur_09",
       "slot": "flash",
-      "event": "Forbes reports 2026 wealth decline among Indonesia’s 50 richest",
-      "headline": "Wealth of Indonesia's 50 Richest Falls by Rp2,304 Trillion in 2026 on Market Pressure and Rupiah Weakness",
+      "event": "Falmaco Pte Ltd divests its stake in Falmaco Industri",
+      "headline": "Falmaco Pte Ltd Divests 22.33% Stake in Falmaco Industri (FLMC) Amid Worsening Performance",
       "blurb": null,
       "tickers": [
-        "BBCA.JK",
-        "DSSA.JK",
-        "BREN.JK",
-        "BYAN.JK",
-        "BSSR.JK"
+        "FLMC.JK"
       ],
       "supporting_news_ids": [
+        34855
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_10",
+      "slot": "flash",
+      "event": "Mustika Ratu prepares a beauty and wellness strategy for 2027",
+      "headline": "PT Mustika Ratu Tbk (MRAT) Prepares New Strategy to Target Beauty and Wellness Market in 2027",
+      "blurb": null,
+      "tickers": [
+        "MRAT.JK"
+      ],
+      "supporting_news_ids": [
+        34853
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_11",
+      "slot": "flash",
+      "event": "Forbes reports 2026 wealth decline among Indonesia’s 50 richest",
+      "headline": "Forbes' 50 richest Indonesians saw their combined wealth fall 42% to US$178 billion in 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        34858,
         34840
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 1 new articles with a new fact: The combined wealth of the 50 richest Indonesians fell 42% to US$178 billion from US$306 billion."
     }
   ],
   "what_to_watch": [
@@ -149,6 +176,7 @@
         "ACES.JK"
       ],
       "supporting_news_ids": [
+        34856,
         34847
       ]
     },
