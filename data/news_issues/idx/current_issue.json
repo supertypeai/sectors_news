@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-13",
   "window_start": "2026-12-12T13:50:00Z",
-  "window_end": "2026-12-13T09:57:56Z",
+  "window_end": "2026-12-13T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -45,9 +45,26 @@
     "copy_decision": "kept: same articles"
   },
   "sections": {
-    "capital_raising_buybacks": [
+    "earnings_guidance": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "JP Morgan cut its target price for Bank Rakyat Indonesia",
+        "headline": "JP Morgan cuts BBRI target price after downgrading its rating",
+        "blurb": "The broker cited net interest margin compression, large exposure to low-yield corporate credit, weakening PNM performance and thin Pegadaian margins as gold prices declined. It expects a 25 bps BI Rate hike in December to intensify competition for deposits.",
+        "tickers": [
+          "BBRI.JK",
+          "BBCA.JK"
+        ],
+        "supporting_news_ids": [
+          34868
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_03",
         "slot": "story",
         "event": "Soho Global Health extended its BNI loan facility drawdown period",
         "headline": "SOHO extends BNI facility availability for up to Rp750 billion",
@@ -58,13 +75,73 @@
         "supporting_news_ids": [
           34866
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_03",
+      "id": "cur_04",
+      "slot": "flash",
+      "event": "BBCA and BNGA shareholders were set to receive interim dividend payments",
+      "headline": "Bank Central Asia (BBCA) and Bank CIMB Niaga (BNGA) Shareholders to Receive Interim Dividends This Week",
+      "blurb": null,
+      "tickers": [
+        "BBCA.JK",
+        "BNGA.JK"
+      ],
+      "supporting_news_ids": [
+        34867
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_05",
+      "slot": "flash",
+      "event": "Telkom strengthened controls and hired experts amid the ongoing SEC investigation",
+      "headline": "PT Telkom Indonesia Tbk (TLKM) Strengthens Internal Controls and Hires Accounting Experts Amid Ongoing SEC Investigation",
+      "blurb": null,
+      "tickers": [
+        "TLKM.JK"
+      ],
+      "supporting_news_ids": [
+        34869
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_06",
+      "slot": "flash",
+      "event": "Eight stocks scheduled interim dividend cum dates for December 14–18, 2026",
+      "headline": "Eight Stocks to Enter Cum Dividend Dates on December 14-18, 2026, with One Offering a Double-Digit Yield",
+      "blurb": null,
+      "tickers": [
+        "CFIN.JK",
+        "ARCI.JK",
+        "SKRN.JK",
+        "BSBK.JK"
+      ],
+      "supporting_news_ids": [
+        34865
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "RANS disclosed Rp14 billion government campaign deals with KKP and the Culture Ministry",
+      "headline": "PT RANS Entertainment Indonesia Tbk (RANS) Details Rp 14 Billion Government Campaign Deals with KKP and Ministry of Culture",
+      "blurb": null,
+      "tickers": [
+        "RANS.JK"
+      ],
+      "supporting_news_ids": [
+        34870
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_08",
       "slot": "flash",
       "event": "Rupiah briefly touches Rp18,400 per US dollar as BI and Finance Ministry respond",
       "headline": "Bank Indonesia Governor and Finance Minister Explain Rupiah's Brief Touch of Rp18,400 per US Dollar",
@@ -79,6 +156,51 @@
   "what_to_watch": [
     {
       "id": "wtw_01",
+      "sort_date": "2026-12-15",
+      "timing_label": "15 Dec",
+      "title": "ARCI cum-dividend (regular market) for its Rp6 dividend",
+      "tickers": [
+        "ARCI.JK",
+        "BSBK.JK",
+        "CFIN.JK",
+        "SKRN.JK"
+      ],
+      "supporting_news_ids": [
+        34865
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-15",
+      "timing_label": "15 Dec",
+      "title": "SKRN cum-dividend (regular market) for its Rp6 dividend",
+      "tickers": [
+        "ARCI.JK",
+        "BSBK.JK",
+        "CFIN.JK",
+        "SKRN.JK"
+      ],
+      "supporting_news_ids": [
+        34865
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-15",
+      "timing_label": "15 Dec",
+      "title": "BSBK cum-dividend (regular market) for its Rp2 dividend",
+      "tickers": [
+        "ARCI.JK",
+        "BSBK.JK",
+        "CFIN.JK",
+        "SKRN.JK"
+      ],
+      "supporting_news_ids": [
+        34865
+      ]
+    },
+    {
+      "id": "wtw_04",
       "sort_date": "2026-12-18",
       "timing_label": "18 Dec",
       "title": "MarketVector index changes take effect, including Indonesian stock removals",
@@ -118,7 +240,7 @@
       ]
     },
     {
-      "id": "wtw_02",
+      "id": "wtw_05",
       "sort_date": "2026-12-21",
       "timing_label": "21 Dec",
       "title": "S&P DJI removes Indonesian securities under its High Shareholding Concentration framework",
