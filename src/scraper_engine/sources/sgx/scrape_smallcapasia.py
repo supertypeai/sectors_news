@@ -69,9 +69,10 @@ class SmallCapAsia(Scraper):
         self,
         article_items: list,
         target_date: str,
-    ) -> tuple[list, bool]:
+    ) -> tuple[list, bool, int]:
         parsed_articles = []
         reached_older_date = False
+        incomplete_count = 0
 
         target_datetime = datetime.strptime(
             target_date,
@@ -83,8 +84,10 @@ class SmallCapAsia(Scraper):
                 ".elementor-widget-theme-post-title a[href]"
             )
 
+            # The date sits as plain text in the post-info heading, there is no
+            # <time> tag any more
             date_tag = article_item.select_one(
-                ".elementor-widget-post-info time"
+                ".elementor-widget-post-info .elementor-heading-title"
             )
 
             title = title_tag.get_text(" ", strip=True) if title_tag else None
@@ -96,7 +99,8 @@ class SmallCapAsia(Scraper):
             )
 
             if not title or not article_url or not published_at:
-                LOGGER.warning("[SmallCapAsia] Incomplete listing card; skipping")
+                LOGGER.debug("[SmallCapAsia] Incomplete listing card, skipping")
+                incomplete_count += 1
                 continue
 
             if published_at < target_datetime:
@@ -120,7 +124,7 @@ class SmallCapAsia(Scraper):
 
             time.sleep(0.3)
 
-        return parsed_articles, reached_older_date
+        return parsed_articles, reached_older_date, incomplete_count
 
     def extract_news_pages(self, num_pages: int | None, date: str) -> list:
         page_number = 1
@@ -139,7 +143,27 @@ class SmallCapAsia(Scraper):
                 )
                 break
 
-            articles, reached_older_date = self.parse_articles(article_items, date)
+            articles, reached_older_date, incomplete_count = self.parse_articles(
+                article_items,
+                date,
+            )
+
+            # A page where no card parses means the layout changed. Without a
+            # date the older-date stop never fires, so it would page to the end
+            if incomplete_count == len(article_items):
+                LOGGER.warning(
+                    "[SmallCapAsia] Page %d: all %d cards incomplete, layout may have changed, stopping.",
+                    page_number,
+                    incomplete_count,
+                )
+                break
+
+            if incomplete_count:
+                LOGGER.warning(
+                    "[SmallCapAsia] Page %d: %d incomplete cards skipped",
+                    page_number,
+                    incomplete_count,
+                )
 
             self.articles.extend(articles)
 
