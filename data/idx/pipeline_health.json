@@ -3,7 +3,7 @@
         "source": "ICNScraper",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.030250960790241758,
+        "duration_minutes": 0.04613145731079082,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -16,7 +16,7 @@
         "source": "GapkiScraper",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.04195702263774971,
+        "duration_minutes": 0.04913992743628721,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -29,7 +29,7 @@
         "source": "MinerbaScraper",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.0024739741037289303,
+        "duration_minutes": 0.002992481350277861,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -42,7 +42,7 @@
         "source": "IdnMinerScraper",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.007928301657860478,
+        "duration_minutes": 0.01072078594006598,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -54,8 +54,8 @@
     {
         "source": "IDNFinancialScraper",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.006199032906442881,
+        "articles_found": 8,
+        "duration_minutes": 0.005461609270423651,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -67,12 +67,39 @@
     {
         "source": "BisnisMarket",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 1.9463249656682213,
-        "requests": 4,
-        "successful_requests": 2,
-        "failed_requests": 2,
+        "articles_found": 13,
+        "duration_minutes": 5.069307125173509,
+        "requests": 31,
+        "successful_requests": 17,
+        "failed_requests": 14,
         "http_statuses": [
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            403,
+            200,
+            200,
+            403,
+            200,
+            200,
+            403,
+            200,
+            403,
+            200,
+            200,
+            403,
+            200,
             403,
             200,
             403,
@@ -88,7 +115,91 @@
             },
             {
                 "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/192/2029596/ipo-hari-ini-1512-andalan-artha-anda-raup-dana-segar-rp31676-miliar",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/235/2029589/harga-buyback-emas-antam-ubs-galeri-24-di-pegadaian-hari-ini-selasa-15-desember-2026",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/235/2029587/harga-emas-antam-di-pegadaian-hari-ini-selasa-15-desember-2026",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/235/2029588/harga-emas-antam-ubs-dan-galeri-24-di-pegadaian-hari-ini-selasa-15-desember-2026",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/192/2029576/anabatic-technologies-atic-siapkan-capex-rp500-miliar-untuk-2027",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/192/2029574/laba-petrosea-ptro-melonjak-997-jadi-rp345-triliun-per-kuartal-iii2026",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/93/2029581/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-senin-14-desember-2026",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/235/2029579/harga-emas-perhiasan-hari-ini-selasa-15-desember-2026-melonjak-naik",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/7/2029473/berburu-saham-konglomerasi-bbca-indf-cs-di-tengah-koreksi-valuasi",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://market.bisnis.com/read/20261215/7/2029517/saham-konglomerat-bbca-brpt-dkk-diskon-di-2027-peluang-atau-value-trap",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
                 "url": "https://www.bisnis.com/index?categoryId=5&type=indeks&page=1",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://finansial.bisnis.com/read/20261215/90/2029567/rupslb-bank-grup-salim-bank-ina-bina-setujui-private-placement-350-juta-saham",
+                "status": 403,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 403"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://www.bisnis.com/index?categoryId=5&type=indeks&page=2",
                 "status": 403,
                 "reason": "HTTPStatusError",
                 "message": "Received status code 403"
@@ -98,12 +209,20 @@
     {
         "source": "BloombergTechnoz",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.014042787346988916,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 8,
+        "duration_minutes": 0.12290140149804453,
+        "requests": 9,
+        "successful_requests": 9,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
             200
         ],
         "failures": []
@@ -111,22 +230,53 @@
     {
         "source": "InvestorID",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.42121767754045625,
-        "requests": 2,
-        "successful_requests": 2,
-        "failed_requests": 0,
+        "articles_found": 6,
+        "duration_minutes": 1.8841467256036897,
+        "requests": 18,
+        "successful_requests": 16,
+        "failed_requests": 2,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            401,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
             200,
             200
         ],
-        "failures": []
+        "failures": [
+            {
+                "stage": "fetch",
+                "url": "https://investor.id/market/465768/wall-street-babak-belur-ai-dan-the-fed-membebani",
+                "status": 409,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 409"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://investor.id/market/465768/wall-street-babak-belur-ai-dan-the-fed-membebani",
+                "status": 401,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 401"
+            }
+        ]
     },
     {
         "source": "AbafScraper",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.005760421433175604,
+        "duration_minutes": 0.006711352507894238,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -139,12 +289,17 @@
     {
         "source": "JakartaGlobe",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.10308443250445028,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 3,
+        "duration_minutes": 0.25616445299237967,
+        "requests": 6,
+        "successful_requests": 6,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
             200
         ],
         "failures": []
@@ -153,21 +308,26 @@
         "source": "AntaraNews",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.013842762354761362,
-        "requests": 2,
-        "successful_requests": 2,
-        "failed_requests": 0,
-        "http_statuses": [
-            200,
-            200
-        ],
-        "failures": []
+        "duration_minutes": 0.25240774794171256,
+        "requests": 1,
+        "successful_requests": 0,
+        "failed_requests": 1,
+        "http_statuses": [],
+        "failures": [
+            {
+                "stage": "fetch",
+                "url": "https://www.antaranews.com/ekonomi/bursa/1",
+                "status": null,
+                "reason": "ConnectionError",
+                "message": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /ekonomi/bursa/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+            }
+        ]
     },
     {
         "source": "AsianTelecom",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.0144265859387815,
+        "duration_minutes": 0.017807109638427694,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -181,7 +341,7 @@
         "source": "JakartaPost",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.025168970242763558,
+        "duration_minutes": 0.02865164654018978,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -194,12 +354,26 @@
     {
         "source": "KontanInvestasi",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.2862512974844625,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 13,
+        "duration_minutes": 1.8027134369903555,
+        "requests": 15,
+        "successful_requests": 15,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
             200
         ],
         "failures": []
@@ -207,12 +381,18 @@
     {
         "source": "EmitenNews",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.09855701162790259,
-        "requests": 2,
-        "successful_requests": 2,
+        "articles_found": 6,
+        "duration_minutes": 0.22049858622873822,
+        "requests": 8,
+        "successful_requests": 8,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
             200,
             200
         ],
@@ -222,7 +402,7 @@
         "source": "BCANews",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.012345296408360204,
+        "duration_minutes": 0.01456282204017043,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -234,12 +414,17 @@
     {
         "source": "CNBCMarket",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.005094496005525192,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 5,
+        "duration_minutes": 0.02654946274124086,
+        "requests": 6,
+        "successful_requests": 6,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
+            200,
             200
         ],
         "failures": []
@@ -247,12 +432,16 @@
     {
         "source": "CNNEkonomi",
         "date": "20261215",
-        "articles_found": 1,
-        "duration_minutes": 0.025734098348766565,
-        "requests": 3,
-        "successful_requests": 3,
+        "articles_found": 5,
+        "duration_minutes": 0.08356314844762286,
+        "requests": 7,
+        "successful_requests": 7,
         "failed_requests": 0,
         "http_statuses": [
+            200,
+            200,
+            200,
+            200,
             200,
             200,
             200
@@ -263,13 +452,14 @@
         "source": "KompasMoney",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.25697087892331183,
-        "requests": 2,
-        "successful_requests": 1,
-        "failed_requests": 1,
+        "duration_minutes": 0.19325360835840305,
+        "requests": 3,
+        "successful_requests": 0,
+        "failed_requests": 3,
         "http_statuses": [
             202,
-            200
+            202,
+            401
         ],
         "failures": [
             {
@@ -278,6 +468,20 @@
                 "status": 202,
                 "reason": "HTTPStatusError",
                 "message": "Received status code 202"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://money.kompas.com/sitemap-news-money.xml",
+                "status": 202,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 202"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://money.kompas.com/sitemap-news-money.xml",
+                "status": 401,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 401"
             }
         ]
     },
@@ -285,7 +489,7 @@
         "source": "FinanceDetik",
         "date": "20261215",
         "articles_found": 0,
-        "duration_minutes": 0.03312533185817301,
+        "duration_minutes": 0.053882784924159446,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -297,12 +501,13 @@
     {
         "source": "KontanKeuangan",
         "date": "20261215",
-        "articles_found": 0,
-        "duration_minutes": 0.004578861640766263,
-        "requests": 1,
-        "successful_requests": 1,
+        "articles_found": 3,
+        "duration_minutes": 0.07256470426606636,
+        "requests": 2,
+        "successful_requests": 2,
         "failed_requests": 0,
         "http_statuses": [
+            200,
             200
         ],
         "failures": []
