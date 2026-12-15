@@ -207,11 +207,17 @@ The scraper status indicates which news/data sources are currently functional an
 
 The pipelines run as [Dagu](https://dagu.sh) workflows defined in `.dagu/workflows/`:
 
-- `idx-news-pipeline.yaml` and `sgx-news-pipeline.yaml` scrape, process and submit articles six times a day
-- `idx-news-resume.yaml` and `sgx-news-resume.yaml` are manual, for resuming processing after a crash
-- `idx-news-issue.yaml` and `sgx-news-issue.yaml` build the news issues
+| Workflow | Cron (UTC) | Local time |
+|---|---|---|
+| `idx-news-pipeline.yaml` | `15 1,5,9,13,17,21 * * *` | 08:15, 12:15, 16:15, 20:15, 00:15, 04:15 WIB, daily |
+| `sgx-news-pipeline.yaml` | `10 0,4,9,13,17,21 * * *` | 08:10, 12:10, 17:10, 21:10, 01:10, 05:10 SGT, daily |
+| `idx-news-issue.yaml` | `45 1 * * *` and `55 5,9,13 * * *` | 08:45, 12:55, 16:55, 20:55 WIB, daily |
+| `sgx-news-issue.yaml` | `25 9 * * 5` | 17:25 SGT, Fridays |
+| `idx-news-resume.yaml`, `sgx-news-resume.yaml` | manual | run by hand to resume processing after a crash |
 
-Each workflow file holds its own cron schedule. See `.dagu/README.md` for how the schedules line up with market hours.
+The pipelines scrape, process and submit articles. The issue workflows build the news issues.
+The hours are not an even every 4 hours because each market gets one scrape just before its
+pre-open and one just after its close. See `.dagu/README.md` for the details.
 
 ## Maintenance Scripts
 
