@@ -1,25 +1,141 @@
 {
   "issue_date": "2026-12-15",
   "window_start": "2026-12-14T13:50:00Z",
-  "window_end": "2026-12-15T01:48:33Z",
+  "window_end": "2026-12-15T05:58:58Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "PANI shares slide after index and margin-list removals",
-    "headline": "PANI shares fall 33.77% after IHSG and margin-list removals",
-    "blurb": "Pantai Indah Kapuk Dua closed at Rp2,510 on 14 December after falling each session from 2 December, and was down 80% year to date, prompting BEI to request an explanation. Management cited its exclusion from the IHSG calculation, effective 13 November, after its high shareholdings concentration classification. PANI was also removed from securities eligible for margin transactions and short selling under a 26 November BEI announcement, limiting access to margin financing and adding short-term price pressure.",
+    "event": "IHSG plunges as rupiah reaches a record low",
+    "headline": "IHSG falls 2.5% as rupiah hits record low of Rp18,438/US$",
+    "blurb": "The index stood at 5,029 by 10:20 AM WIB on 15 December, with the rupiah at a record low and rising odds of a BI Rate hike after a hawkish Federal Reserve stance weighing on sentiment. Energy, primary consumer and raw-material stocks fell 3%, 2.99% and 2.89%, while decliners outnumbered gainers 677 to 50. BRI Danareksa Sekuritas said IHSG broke below trendline support, with further supports at 4,990 and 4,856.",
     "tickers": [
-      "PANI.JK"
+      "BBCA.JK",
+      "BBRI.JK",
+      "AMMN.JK",
+      "TPIA.JK"
     ],
     "supporting_news_ids": [
-      34942
+      34955
     ],
     "copy_decision": "new story"
   },
   "sections": {
-    "earnings_guidance": [
+    "market_structure_policy": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "PANI shares fall after index and margin-list removals",
+        "headline": "PANI falls 33.77% in a month after index and margin-list removals",
+        "blurb": "Pantai Indah Kapuk Dua closed at Rp2,510 on 14 December, down 80% year to date. Management said its high shareholdings concentration classification led to its exclusion from the IHSG calculation effective 13 November, while BEI removed its shares from margin and short-selling eligibility under a 26 November announcement.",
+        "tickers": [
+          "PANI.JK"
+        ],
+        "supporting_news_ids": [
+          34942
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Stricter IDX free-float rules prompt issuer delisting plans",
+        "headline": "SMCB proposes Rp960-a-share buyback in free-float-related delisting plan",
+        "blurb": "Solusi Bangun Indonesia has proposed buying public shareholders’ shares at Rp960 each, with its IDX delisting estimated for 28 December 2027. Its free-float targets are 12.5% by 31 March 2027 and 15% by 31 March 2028.",
+        "tickers": [
+          "BTPN.JK",
+          "SMCB.JK"
+        ],
+        "supporting_news_ids": [
+          34947
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "IDX scrutinizes ANJT over below-minimum public shareholding",
+        "headline": "IDX scrutinizes ANJT over 1.61% public shareholding",
+        "blurb": "As of 30 November, First Resources held 95.92% of Austindo Nusantara Jaya and affiliate Ciliandra Perkasa held 2.47%, leaving public shareholding at about 1.61% against the 15% minimum. Management has made no final decision on corporate actions and is evaluating three scenarios based on market conditions, while considering its post-tender-offer divestment obligation.",
+        "tickers": [
+          "ANJT.JK"
+        ],
+        "supporting_news_ids": [
+          34953
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "PACK plans acquisitions funded by Rp8.19 trillion rights issue",
+        "headline": "PACK plans acquisitions backed by Rp8.19 trillion rights issue",
+        "blurb": "PACK also plans to acquire 100% of Bumanik for about Rp1.4 trillion, alongside its US$324 million plan to buy 100% of Denway Development from Hanking (Indonesia) Mining. The planned rights issue will also repay perpetual securities debt to Eco Energi Perkasa and fund working capital, with independent-shareholder approval sought on 16 December.",
+        "tickers": [
+          "PACK.JK"
+        ],
+        "supporting_news_ids": [
+          34959
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "other": [
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "PTPP signs Rp4.19 trillion household gas network contract",
+        "headline": "PTPP signs Rp4.19 trillion household gas network contract",
+        "blurb": "PP will build the networks under a joint operation scheme after the Directorate General of Oil and Gas awarded the project. Signed on 27 November, it covers 8.28 million meters of pipelines and 520,745 household connections across regencies in Bogor, Tangerang, Bekasi and Cirebon.",
+        "tickers": [
+          "PTPP.JK"
+        ],
+        "supporting_news_ids": [
+          34966,
+          34954,
+          34958
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "ANDA lists on IDX and shares hit auto rejection upper limit",
+        "headline": "ANDA lists on IDX as shares hit upper price limit, up 34.39%",
+        "blurb": "Andalan Artha Primanusa raised Rp316.76 billion by issuing 1.68 billion new shares at Rp189, equal to 25.10% of its capital, after the IPO was oversubscribed 130.48 times. It also issued warrants exercisable at Rp695 per share from 1 June 2027 to 1 December 2028.",
+        "tickers": [
+          "ANDA.JK"
+        ],
+        "supporting_news_ids": [
+          34967,
+          34960,
+          34968,
+          34957,
+          34946
+        ],
+        "copy_decision": "rewritten: 4 new articles with a new fact: ANDA shares rose 34.39% from the Rp189 IPO price to the Auto Rejection Top limit."
+      },
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "BINA schedules private placement of up to 350 million shares",
+        "headline": "BINA schedules private placement of up to 350 million shares",
+        "blurb": "Bank Ina Perdana’s new shares would equal 5.69% of fully paid-up capital, with proceeds for lending and minimum core capital requirements. Bakti Nusa Bangsa and/or Bakti Nusa Jayasentosa, or their affiliates controlled by Anthoni Salim and his son Axton, will subscribe. Implementation is scheduled for 21 December, with results due by 23 December.",
+        "tickers": [
+          "BINA.JK"
+        ],
+        "supporting_news_ids": [
+          34964
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "earnings_guidance": [
+      {
+        "id": "cur_09",
         "slot": "story",
         "event": "MDKA analyst ratings and target prices",
         "headline": "MDKA analysts set targets up to Rp3,400 as ratings range from wait-and-see to buy",
@@ -30,10 +146,24 @@
         "supporting_news_ids": [
           34911
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "Pilarmas issues buy recommendation and Rp3,250 target for MDKA",
+        "headline": "Pilarmas issues buy call on MDKA with Rp3,250 target",
+        "blurb": "Pilarmas cites MDKA’s nine-month 2026 net profit of about US$157 million, which turned positive year on year, and a 32.8% gross margin in Q3. Its outlook includes Pani Gold Mine production targets of 85,000–100,000 ounces in 2026 and 165,000–180,000 ounces in 2027.",
+        "tickers": [
+          "MDKA.JK"
+        ],
+        "supporting_news_ids": [
+          34962
+        ],
         "copy_decision": "new story"
       },
       {
-        "id": "cur_03",
+        "id": "cur_11",
         "slot": "story",
         "event": "PTRO reports nine-month 2026 earnings surge",
         "headline": "PTRO reports 928.53% nine-month net profit surge to US$190.47 million",
@@ -46,42 +176,13 @@
           34941,
           34952
         ],
-        "copy_decision": "new story"
-      }
-    ],
-    "capital_raising_buybacks": [
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "ANDA begins trading after its IPO",
-        "headline": "ANDA begins trading after raising Rp316.76 billion in IPO",
-        "blurb": "Andalan Artha Primanusa offered 1.68 billion new shares at Rp189 each, and the IPO was oversubscribed 130.48 times by 339,180 investors. It will use 35% of net proceeds to repay debts to HDFA and BMRI, with the remainder for working capital.",
-        "tickers": [],
-        "supporting_news_ids": [
-          34946
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "BTPN and SMCB prepare voluntary delistings amid IDX free-float rules",
-      "headline": "Indonesia Stock Exchange Faces Potential Delisting Wave in 2027 as Stricter Free Float Rules Push Issuers Toward Going Private",
-      "blurb": null,
-      "tickers": [
-        "BTPN.JK",
-        "SMCB.JK"
-      ],
-      "supporting_news_ids": [
-        34947
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_06",
+      "id": "cur_12",
       "slot": "flash",
       "event": "ALII discloses Rp415.84 billion in overdue receivables",
       "headline": "PT Ancara Logistics Indonesia Tbk (ALII) Discloses Rp415.84 Billion in Overdue Receivables",
@@ -92,10 +193,10 @@
       "supporting_news_ids": [
         34951
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_13",
       "slot": "flash",
       "event": "ACES begins Rp200 billion share buyback",
       "headline": "PT Aspirasi Hidup Indonesia Tbk (ACES.JK) begins a share buyback of up to Rp200 billion",
@@ -107,38 +208,25 @@
         34948,
         34910
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_08",
+      "id": "cur_14",
       "slot": "flash",
-      "event": "IDX scrutinizes ANJT over low public shareholding",
-      "headline": "IDX Scrutinizes PT Austindo Nusantara Jaya Tbk (ANJT) as Controller Holds Over 95% of Shares",
-      "blurb": null,
-      "tickers": [
-        "ANJT.JK"
-      ],
-      "supporting_news_ids": [
-        34953
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_09",
-      "slot": "flash",
-      "event": "RDTX announces interim cash dividend",
-      "headline": "PT Roda Vivatex Tbk (RDTX) Announces Interim Cash Dividend of Rp61.82 Billion",
+      "event": "RDTX announces Rp61.82 billion interim dividend",
+      "headline": "Roda Vivatex (RDTX) approves Rp61.82 billion interim dividend for 2026",
       "blurb": null,
       "tickers": [
         "RDTX.JK"
       ],
       "supporting_news_ids": [
+        34961,
         34912
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: 1 new articles with a new fact: The cum-dividend and ex-dividend dates in the regular and negotiation markets are 22 December and 23 December 2026."
     },
     {
-      "id": "cur_10",
+      "id": "cur_15",
       "slot": "flash",
       "event": "CFIN reaches ex-date for interim dividend",
       "headline": "PT Clipan Finance Indonesia Tbk (CFIN) Enters Ex-Date for Rp 38 Per Share Interim Dividend with 10.27% Yield",
@@ -149,10 +237,10 @@
       "supporting_news_ids": [
         34944
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_16",
       "slot": "flash",
       "event": "FUTR postpones extraordinary shareholders meeting",
       "headline": "PT Futura Energi Global Tbk (FUTR) Postpones Extraordinary General Meeting to December 23",
@@ -164,20 +252,48 @@
       "supporting_news_ids": [
         34949
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_17",
+      "slot": "flash",
+      "event": "BUDI plans Rp40 billion share buyback",
+      "headline": "Budi Starch & Sweetener (BUDI) to Buy Back Rp40 Billion of Shares via Kay Hian Sekuritas",
+      "blurb": null,
+      "tickers": [
+        "BUDI.JK"
+      ],
+      "supporting_news_ids": [
+        34963
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "TAXI signs five-year vehicle rental contract",
+      "headline": "Express Transindo Utama (TAXI) Secures 5-Year Vehicle Rental Contract with Asia Vehicle Rental Indonesia",
+      "blurb": null,
+      "tickers": [
+        "TAXI.JK"
+      ],
+      "supporting_news_ids": [
+        34965
+      ],
       "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-22",
-      "timing_label": "22 Dec",
-      "title": "RDTX cum-dividend (regular market) for its Rp11.5 interim dividend",
+      "sort_date": "2026-12-16",
+      "timing_label": "16 Dec",
+      "title": "PACK independent shareholders vote on acquisitions funded by Rp8.19 trillion rights issue",
       "tickers": [
-        "RDTX.JK"
+        "PACK.JK"
       ],
       "supporting_news_ids": [
-        34912
+        34959
       ]
     },
     {
