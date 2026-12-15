@@ -8,7 +8,7 @@ A news scraping and classification pipeline focused on IDX (Indonesia) and SGX (
 - LLM-powered summarization, tagging, and sector classification
 - Article scoring and filtering before database submission
 - JSON and CSV outputs
-- Automated GitHub Actions workflows for scheduled runs
+- Scheduled runs on Dagu
 
 ## Project Structure
 
@@ -179,6 +179,7 @@ The scraper status indicates which news/data sources are currently functional an
 | 10 | [SGX Market Updates](https://www.sgx.com/research-education/market-updates)   | Active | - |
 | 11 | [SmallCapAsia](https://www.smallcapasia.com/market/singapore/)                | Active | - |
 | 12 | [The Edge Singapore REITs Report](https://www.theedgesingapore.com/edgecollective/REITs-Report) | Active | - |
+| 13 | [Lianhe Zaobao Business (English)](https://www.zaobao.com.sg/en/business)     | Active | Singapore finance stories only, world stories are skipped |
 
 ## Data Outputs
 
@@ -202,18 +203,15 @@ The scraper status indicates which news/data sources are currently functional an
 }
 ```
 
-## GitHub Actions
+## Scheduled Runs
 
-Two scheduled workflows are defined:
+The pipelines run as [Dagu](https://dagu.sh) workflows defined in `.dagu/workflows/`:
 
-- `pipeline_idx.yaml`
-  - Schedule: `30 4 * * *` (11:30 UTC+7, daily)
-  - Runs IDX scraping, preprocessing, and submission
-- `pipeline_sgx.yaml`
-  - Schedule: `0 3 * * *` (10:00 UTC+7, daily)
-  - Runs SGX scraping, preprocessing, and submission
+- `idx-news-pipeline.yaml` and `sgx-news-pipeline.yaml` scrape, process and submit articles six times a day
+- `idx-news-resume.yaml` and `sgx-news-resume.yaml` are manual, for resuming processing after a crash
+- `idx-news-issue.yaml` and `sgx-news-issue.yaml` build the news issues
 
-Both workflows install dependencies with `uv`, run the pipeline, and commit results back to the repo.
+Each workflow file holds its own cron schedule. See `.dagu/README.md` for how the schedules line up with market hours.
 
 ## Maintenance Scripts
 
