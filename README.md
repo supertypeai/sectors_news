@@ -14,9 +14,6 @@ A news scraping and classification pipeline focused on IDX (Indonesia) and SGX (
 
 ```text
 sectors_news/
-├── .github/workflows/
-│   ├── pipeline_idx.yaml
-│   └── pipeline_sgx.yaml
 ├── data/
 │   ├── idx/
 │   └── sgx/
