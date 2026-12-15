@@ -13,7 +13,11 @@ LOGGER = logging.getLogger(__name__)
 
 class ZaobaoSG(Scraper):
     BASE_URL = "https://www.zaobao.com.sg"
-    SINGAPORE_FINANCE_URL = f"{BASE_URL}/finance/singapore"
+    # The English edition carries translations of the Chinese Singapore
+    # finance desk, so the text reaches the pipeline without translation
+    BUSINESS_URL = f"{BASE_URL}/en/business"
+    # The business page also lists world stories, only Singapore ones are kept
+    SINGAPORE_PATH_PREFIX = "/en/finance/singapore/"
     SINGAPORE_TIMEZONE = ZoneInfo("Asia/Singapore")
     STREAM_PREFIX = "streamController.enqueue("
 
@@ -61,7 +65,7 @@ class ZaobaoSG(Scraper):
             payload = (
                 (loader_data or {})
                 .get("loaderData", {})
-                .get("section", {})
+                .get("en-section", {})
                 .get("payload", {})
             )
 
@@ -86,8 +90,15 @@ class ZaobaoSG(Scraper):
             if not title or not href or not time_unix:
                 continue
 
-            source = f"{self.BASE_URL}{href}" if href.startswith("/") else href
-            article_datetime = datetime.fromtimestamp(time_unix, tz=self.SINGAPORE_TIMEZONE)
+            if not href.startswith(self.SINGAPORE_PATH_PREFIX):
+                continue
+
+            source = f"{self.BASE_URL}{href}"
+            # The English payload sends the timestamp as a string
+            article_datetime = datetime.fromtimestamp(
+                int(time_unix),
+                tz=self.SINGAPORE_TIMEZONE,
+            )
 
             if article_datetime < target_datetime:
                 continue
@@ -110,7 +121,7 @@ class ZaobaoSG(Scraper):
             tzinfo=self.SINGAPORE_TIMEZONE,
         )
 
-        article_list = self.fetch_article_list(self.SINGAPORE_FINANCE_URL)
+        article_list = self.fetch_article_list(self.BUSINESS_URL)
         articles = self.parse_articles(article_list, target_datetime)
         self.articles.extend(articles)
 
@@ -121,7 +132,7 @@ class ZaobaoSG(Scraper):
 def main():
     scraper = ZaobaoSG()
 
-    parser = argparse.ArgumentParser(description="Script for scraping data from Zaobao Singapore finance")
+    parser = argparse.ArgumentParser(description="Script for scraping data from Zaobao English business")
     parser.add_argument("date", type=str)
     parser.add_argument("filename", type=str, nargs="?", default="zaobao")
     parser.add_argument("--pages", type=int, default=None, help="Unused, the section has no pagination")
