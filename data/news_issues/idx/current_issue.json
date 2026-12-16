@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-16",
   "window_start": "2026-12-15T13:50:00Z",
-  "window_end": "2026-12-16T01:48:12Z",
+  "window_end": "2026-12-16T05:57:47Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -14,12 +14,72 @@
     "supporting_news_ids": [
       35050
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
-    "capital_raising_buybacks": [
+    "earnings_guidance": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "MIKA cuts revenue-growth guidance as analysts revise recommendations and target prices",
+        "headline": "MIKA cuts revenue-growth guidance to 7%-9% as UBS lowers target to Rp1,470",
+        "blurb": "Mitra Keluarga’s nine-month revenue rose 7.2% year on year to Rp4.27 trillion, while net profit increased 6.7% to Rp1.09 trillion. OCBC Sekuritas Indonesia maintained its buy rating and Rp1,800 target price.",
+        "tickers": [
+          "MIKA.JK"
+        ],
+        "supporting_news_ids": [
+          35066
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Petrosea reports strong January–September 2026 results",
+        "headline": "PTRO reports nine-month profit up 997.4% to US$192.78 million",
+        "blurb": "Petrosea’s result included Rp1.51 trillion from its July sale of 99.99% of Kemilau Mulia Sakti and its subsidiary to SINI. Mirae Asset and Kiwoom cited 2027 coal production caps as a risk and recommended a wait-and-see stance.",
+        "tickers": [
+          "PTRO.JK",
+          "SINI.JK"
+        ],
+        "supporting_news_ids": [
+          35053
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Diagnos Laboratorium Utama targets double-digit growth in 2027",
+        "headline": "DGNS targets double-digit growth in 2027",
+        "blurb": "Diagnos Laboratorium Utama's nine-month revenue rose 11.2% to Rp132.40 billion, while its net loss widened to Rp4.46 billion from Rp2.65 billion. Management cited outlet expansion from 35 to 42, hiring and higher interest expense as pressures, with an average 24-month payback for the investment cycle.",
+        "tickers": [
+          "DGNS.JK"
+        ],
+        "supporting_news_ids": [
+          35055
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "Bata targets 17% revenue growth in 2027",
+        "headline": "BATA targets 17% revenue growth in 2027",
+        "blurb": "Bata reported a net loss of Rp61.33 billion, wider than Rp51.98 billion a year earlier, and negative equity of Rp193.19 billion as of 30 September. Third-quarter revenue rose 11%, though sales through September fell around 1%.",
+        "tickers": [
+          "BATA.JK"
+        ],
+        "supporting_news_ids": [
+          35065,
+          35054
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: Net loss widened to Rp61.33 billion and equity was negative Rp193.19 billion as of September 30, 2026."
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_06",
         "slot": "story",
         "event": "Bakrie & Brothers plans private placement to fund waste-to-energy projects",
         "headline": "BNBR plans private placement of up to 26.33 billion shares for waste-to-energy",
@@ -31,35 +91,25 @@
           35056,
           35011
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
-    "earnings_guidance": [
+    "market_structure_policy": [
       {
-        "id": "cur_03",
+        "id": "cur_07",
         "slot": "story",
-        "event": "Diagnos Laboratorium Utama targets double-digit growth in 2027",
-        "headline": "DGNS targets double-digit growth in 2027",
-        "blurb": "Diagnos Laboratorium Utama's nine-month revenue rose 11.2% to Rp132.40 billion, while its net loss widened to Rp4.46 billion from Rp2.65 billion. Management cited outlet expansion from 35 to 42, hiring and higher interest expense as pressures, with an average 24-month payback for the investment cycle.",
+        "event": "OJK sanctions individuals over LUCY, RONY, and POLL stock manipulation",
+        "headline": "OJK sanctions individuals over alleged LUCY, RONY, POLL manipulation, orders Rp1.16bn",
+        "blurb": "OJK attributed coordinated trades across 15 accounts to Margaretha Lily Maramis and R. Srihardjo Widjoseno. It revoked Maramis’s broker representative license, barred both for 10 years from capital-market, derivatives and carbon-exchange activities, and ordered 15 securities firms to close the accounts.",
         "tickers": [
-          "DGNS.JK"
+          "LUCY.JK",
+          "RONY.JK",
+          "POLL.JK"
         ],
         "supporting_news_ids": [
-          35055
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "Sepatu Bata targets 17% revenue growth in 2027",
-        "headline": "BATA targets 17% revenue growth in 2027",
-        "blurb": "Sepatu Bata says third-quarter revenue rose 11%, but sales through September 2026 fell about 1%. It plans to align pricing with product value, strengthen retail operations and optimize its FA2A channel. Supply localization after the Purwakarta factory closure has helped lift gross margin to 43% from 38% as of September 2026.",
-        "tickers": [
-          "BATA.JK"
-        ],
-        "supporting_news_ids": [
-          35054
+          35067,
+          35060,
+          35069
         ],
         "copy_decision": "new story"
       }
@@ -67,7 +117,7 @@
   },
   "flash": [
     {
-      "id": "cur_05",
+      "id": "cur_08",
       "slot": "flash",
       "event": "BCA reports January–November 2026 net profit",
       "headline": "PT Bank Central Asia Tbk (BBCA) Posts Rp 54.74 Trillion Net Profit Through November 2026, Up 3.95% YoY",
@@ -78,25 +128,26 @@
       "supporting_news_ids": [
         35058
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
-      "event": "Petrosea reports January–September 2026 results",
-      "headline": "Analysts Recommend Wait-and-See on PT Petrosea Tbk (PTRO) After Strong January-September 2026 Performance",
+      "event": "Bakrie Telecom cuts employees amid financial restructuring",
+      "headline": "PT Bakrie Telecom Tbk (BTEL) Cuts 371 Employees in 2025 Amid Financial Restructuring",
       "blurb": null,
       "tickers": [
-        "PTRO.JK",
-        "SINI.JK"
+        "BTEL.JK",
+        "IBST.JK",
+        "SUPR.JK"
       ],
       "supporting_news_ids": [
-        35053
+        35059
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_07",
+      "id": "cur_10",
       "slot": "flash",
       "event": "Sarana Menara Nusantara sets interim dividend cum date",
       "headline": "PT Sarana Menara Nusantara Tbk (TOWR) Sets Final Cum Date for Rp 449.75 Billion Interim Dividend as Shares Trade at Discounted Valuations",
@@ -107,10 +158,10 @@
       "supporting_news_ids": [
         35046
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_08",
+      "id": "cur_11",
       "slot": "flash",
       "event": "Garuda Indonesia adds seasonal capacity for Christmas and New Year travel",
       "headline": "PT Garuda Indonesia Tbk (GIAA) Adds 2.2 Million Seats for Christmas and New Year Season",
@@ -121,10 +172,24 @@
       "supporting_news_ids": [
         35010
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "BSA Logistics acquires tugboats and barges",
+      "headline": "PT BSA Logistics Indonesia Tbk (WBSA) Acquires Two Sets of Tugboats and Barges for Rp 44 Billion",
+      "blurb": null,
+      "tickers": [
+        "WBSA.JK"
+      ],
+      "supporting_news_ids": [
+        35063
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_09",
+      "id": "cur_13",
       "slot": "flash",
       "event": "Prodia Widyahusada will conduct a 1:5 stock split",
       "headline": "PT Prodia Widyahusada Tbk (PRDA) to Conduct 1:5 Stock Split, New Nominal Value Trading Starts December 18, 2026",
@@ -135,10 +200,10 @@
       "supporting_news_ids": [
         35052
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_14",
       "slot": "flash",
       "event": "HELI plans private placement and acquisition of Putra Elang Angkasaraya",
       "headline": "PT Jaya Trishindo Tbk (HELI) Plans Private Placement and Acquisition of PT Putra Elang Angkasaraya to Expand Helicopter Services",
@@ -148,6 +213,20 @@
       ],
       "supporting_news_ids": [
         35049
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "Bata plans six new store openings in 2027",
+      "headline": "PT Sepatu Bata Tbk (BATA) Plans to Open Six New Stores in 2027 with Localization Strategy",
+      "blurb": null,
+      "tickers": [
+        "BATA.JK"
+      ],
+      "supporting_news_ids": [
+        35064
       ],
       "copy_decision": "new story"
     }
