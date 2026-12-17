@@ -1,17 +1,16 @@
 {
   "issue_date": "2026-12-17",
   "window_start": "2026-12-16T13:50:00Z",
-  "window_end": "2026-12-17T01:47:36Z",
+  "window_end": "2026-12-17T05:58:08Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Fitch downgrades BUMA after bondholders reject debt restructuring",
-    "headline": "Fitch cuts BUMA rating to CC(idn) after bondholders reject restructuring",
-    "blurb": "Fitch lowered Bukit Makmur Mandiri Utama's National Long-Term Rating from CCC-(idn) after bondholders and sukukholders rejected proposals on 9 and 10 December that included maturity extensions and coupon cuts. It also cut the company's unsecured rupiah bonds and sukuk to C(idn) from CC(idn), and removed the Rating Watch Negative. Fitch estimates BUMA had about US$54 million in cash on 11 December against roughly US$200 million of debt due within 12 months. Fitch says a default or distressed debt exchange is likely within 12 months.",
+    "event": "European Parliament approves ratification of Indonesia-EU agreements",
+    "headline": "European Parliament approves Indonesia-EU agreements, IPA wins 528 votes",
+    "blurb": "The IEU-CEPA passed with 471 votes in favor, 91 against and 80 abstentions, while the Investment Protection Agreement received 528 votes in favor, 75 against and 40 abstentions. Indonesia completed domestic ratification and submitted a diplomatic note to the European Commission on 15 December. Both agreements are set to enter provisional application on 1 January 2027.",
     "tickers": [],
     "supporting_news_ids": [
-      35147,
-      35131
+      35158
     ],
     "copy_decision": "new story"
   },
@@ -29,13 +28,43 @@
         "supporting_news_ids": [
           35134
         ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "earnings_guidance": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "BTN reports January-November 2026 net profit growth",
+        "headline": "BBTN reports 7% net profit growth to Rp3.1 trillion through November",
+        "blurb": "For January-November, higher non-interest operating income and lower provisioning costs amid improving credit quality supported the result. Consolidated loans and financing rose 14.1% year on year to Rp440.9 trillion.",
+        "tickers": [
+          "BBTN.JK"
+        ],
+        "supporting_news_ids": [
+          35171
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Famon Awal Bros Sedaya reports higher revenue and lower profit",
+        "headline": "PRAY revenue rises 26.40% to Rp2.21 trillion as profit falls",
+        "blurb": "Famon Awal Bros Sedaya’s three largest revenue contributors were inpatient medical support (Rp823.92 billion), outpatient medical support (Rp590.52 billion) and inpatient services (Rp529.04 billion). Other net expenses rose to Rp110.6 billion from Rp76.2 billion, while basic earnings per share fell to Rp8.54 from Rp11.69.",
+        "tickers": [
+          "PRAY.JK"
+        ],
+        "supporting_news_ids": [
+          35167
+        ],
         "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_03",
+      "id": "cur_05",
       "slot": "flash",
       "event": "Golden Energy Mines sets the cum date for its second interim dividend",
       "headline": "PT Golden Energy Mines Tbk (GEMS) Sets Final Cum Date for Second Interim Dividend of Rp 312.46 per Share",
@@ -47,10 +76,10 @@
       "supporting_news_ids": [
         35143
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_04",
+      "id": "cur_06",
       "slot": "flash",
       "event": "Alamtri Resources pays its Rp6.43 trillion interim dividend",
       "headline": "PT Alamtri Resources Indonesia Tbk (ADRO) Pays Rp 6.43 Trillion Interim Dividend Flowing to Conglomerate Family Holding Companies",
@@ -61,24 +90,66 @@
       "supporting_news_ids": [
         35145
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "Fitch downgrades BUMA after bondholders reject debt restructuring",
+      "headline": "Fitch cuts BUMA rating to CC(idn) after bondholders reject restructuring",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35147,
+        35131
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from lead"
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "Bank Mandiri directors and commissioners buy BMRI shares",
+      "headline": "Bank Mandiri Directors and Commissioners Buy BMRI Shares as Foreign Investors Record Net Sell",
+      "blurb": null,
+      "tickers": [
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35170
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_05",
+      "id": "cur_09",
       "slot": "flash",
-      "event": "Petrosea plans a rights issue to fund project needs",
-      "headline": "PT Petrosea Tbk (PTRO) Plans Rights Issue of 168.1 Million Shares, 96% of Proceeds for Project Needs",
+      "event": "Petrosea prepares a rights issue of 168.1 million shares",
+      "headline": "Petrosea (PTRO) plans a rights issue of up to 168.1 million shares",
       "blurb": null,
       "tickers": [
         "PTRO.JK"
       ],
       "supporting_news_ids": [
+        35155,
         35133
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: KJP will exercise all its HMETD and act as standby buyer, potentially increasing its stake to 45.93%."
+    },
+    {
+      "id": "cur_10",
+      "slot": "flash",
+      "event": "CDH Investments subscribes to new shares in Erablue",
+      "headline": "Chinese Fund CDH Investments Injects Capital into Aguan Family's Erablue Retail Business",
+      "blurb": null,
+      "tickers": [
+        "ERAA.JK"
+      ],
+      "supporting_news_ids": [
+        35157
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_06",
+      "id": "cur_11",
       "slot": "flash",
       "event": "BIKE signs a Rp5 trillion loan from controlling shareholder PMJ",
       "headline": "Bhineka Inovasi Ketahanan Energi (BIKE.JK) signs a Rp5 trillion shareholder loan for a nickel mine and Bali resort",
@@ -90,50 +161,84 @@
         35150,
         35135
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_12",
       "slot": "flash",
-      "event": "Bank Amar plans to distribute an interim dividend",
-      "headline": "PT Bank Amar Indonesia Tbk (AMAR) to Distribute Rp41.07 Billion Interim Dividend, Yielding 1.41 Percent",
+      "event": "Bank Amar plans an interim dividend of Rp41.07 billion",
+      "headline": "PT Bank Amar Indonesia Tbk (AMAR) plans to distribute an interim dividend of Rp41,071,175,135 for fiscal year 2026.",
       "blurb": null,
       "tickers": [
         "AMAR.JK"
       ],
       "supporting_news_ids": [
+        35164,
         35149
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The cum dates are 28 December 2026 for regular and negotiated markets and 30 December for the cash market."
+    },
+    {
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "Platinum Wahab Nusantara tender offer attracts only one investor",
+      "headline": "Mandatory Tender Offer for Platinum Wahab Nusantara Tbk (TGUK) Draws Only One Investor",
+      "blurb": null,
+      "tickers": [
+        "TGUK.JK"
+      ],
+      "supporting_news_ids": [
+        35156
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_08",
+      "id": "cur_14",
       "slot": "flash",
-      "event": "Champ Resto plans a limited public offering of new shares",
-      "headline": "PT Champ Resto Indonesia Tbk (ENAK) Plans Limited Public Offering to Raise Capital",
+      "event": "Champ Resto plans a private placement of up to 10% of its shares",
+      "headline": "Champ Resto Indonesia (ENAK) plans a private placement of up to 216,666,680 shares",
       "blurb": null,
       "tickers": [
         "ENAK.JK"
       ],
       "supporting_news_ids": [
+        35163,
         35136
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_09",
+      "id": "cur_15",
       "slot": "flash",
-      "event": "Bank Indonesia raises the BI Rate to 6.25%",
-      "headline": "BI Rate Rises 25 Basis Points to 6.25% as Bank Indonesia Prioritizes Rupiah Stability and 2027 Inflation Target",
+      "event": "Ratu Prabu Energi plans a US$5.44 million cash call",
+      "headline": "PT Ratu Prabu Energi Tbk Plans US$5.44 Million Cash Call to Support Cepu Block Operations",
       "blurb": null,
-      "tickers": [],
+      "tickers": [
+        "ARTI.JK"
+      ],
       "supporting_news_ids": [
-        35152
+        35154
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_10",
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "Bank Indonesia raises the BI Rate to 6.25% and prompts market reactions",
+      "headline": "Bank Indonesia raises BI Rate by 25 basis points to 6.25%",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35168,
+        35161,
+        35159,
+        35160,
+        35152
+      ],
+      "copy_decision": "rewritten: 4 new articles with a new fact: On 17 December, the rupiah opened 0.17% weaker at Rp18,425/US$ despite the hike."
+    },
+    {
+      "id": "cur_17",
       "slot": "flash",
       "event": "Garuda CEO states aim to transform the airline into an investable company",
       "headline": "Garuda Indonesia CEO Thomas Oentoro Aims to Transform the Airline into an Investable Company",
@@ -144,12 +249,48 @@
       "supporting_news_ids": [
         35132
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
+      "sort_date": "2026-12-28",
+      "timing_label": "28 Dec",
+      "title": "AMAR cum-dividend (regular market) for its Rp2.28 interim dividend",
+      "tickers": [
+        "AMAR.JK"
+      ],
+      "supporting_news_ids": [
+        35164,
+        35149
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-28",
+      "timing_label": "28 Dec",
+      "title": "DOID’s BUMA has Rp 201 billion of bonds due",
+      "tickers": [
+        "DOID.JK"
+      ],
+      "supporting_news_ids": [
+        35147,
+        35131
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2027-01-01",
+      "timing_label": "1 Jan 2027",
+      "title": "Indonesia-EU agreements enter provisional application",
+      "tickers": [],
+      "supporting_news_ids": [
+        35158
+      ]
+    },
+    {
+      "id": "wtw_04",
       "sort_date": "2027-01-25",
       "timing_label": "25 Jan 2027",
       "title": "ENAK shareholders vote on issue of up to 10% new shares",
@@ -157,11 +298,12 @@
         "ENAK.JK"
       ],
       "supporting_news_ids": [
+        35163,
         35136
       ]
     },
     {
-      "id": "wtw_02",
+      "id": "wtw_05",
       "sort_date": "2027-03-16",
       "timing_label": "16 Mar 2027",
       "title": "PTRO rights trading and exercise period opens, through 22 Mar",
@@ -169,6 +311,7 @@
         "PTRO.JK"
       ],
       "supporting_news_ids": [
+        35155,
         35133
       ]
     }
