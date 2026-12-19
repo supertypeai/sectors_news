@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-19",
   "window_start": "2026-12-18T13:50:00Z",
-  "window_end": "2026-12-19T01:48:21Z",
+  "window_end": "2026-12-19T05:58:55Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -12,7 +12,7 @@
     "supporting_news_ids": [
       35333
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "market_structure_policy": [
@@ -26,26 +26,72 @@
         "supporting_news_ids": [
           35344
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_03",
         "slot": "story",
-        "event": "OJK freezes Supra Sekuritas and sanctions linked individuals",
-        "headline": "OJK freezes Supra Sekuritas for two years, sanctions three individuals",
-        "blurb": "The action followed violations in DSSA share transactions during 2024-2026, including foreign-client order services and internal-control weaknesses. Rudy and Maria Retnowulan lost licenses and received 10- and five-year capital-markets bans. Acting director Binawati Junaedi received a six-month WPEE suspension, while OJK continues examining the transactions and possible involvement of others.",
+        "event": "OJK freezes Supra Sekuritas' broker-dealer license for two years",
+        "headline": "OJK freezes Supra Sekuritas' broker-dealer license for two years over DSSA trades",
+        "blurb": "Supra Sekuritas handled Rp60.6 trillion of DSSA share transactions over the past 12 months. OJK revoked two individuals’ licenses and imposed bans of 10 and five years, while suspending a third’s license for six months; its examination of the transactions and possible involvement of others continues.",
         "tickers": [
           "DSSA.JK"
         ],
         "supporting_news_ids": [
+          35346,
           35332
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: Supra Sekuritas handled Rp60.6 trillion of DSSA share transactions over the past 12 months."
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "United Tractors buys receivables from Acset Indonusa",
+        "headline": "UNTR buys ACST receivables for Rp1.21 trillion",
+        "blurb": "Acset sold the receivables at a slight discount to their Rp1.23 trillion face value under an agreement signed 16 December. It said the faster proceeds will boost liquidity and fund obligations and operational needs.",
+        "tickers": [
+          "UNTR.JK",
+          "ACST.JK"
+        ],
+        "supporting_news_ids": [
+          35349
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "Telkom transfers three hotels to Hotel Indonesia Natour",
+        "headline": "TLKM transfers three hotels to HIN for Rp394.67 billion",
+        "blurb": "Telkom’s indirect subsidiaries transferred two Mercure hotels for Rp338 billion and The Silk Boutique Hotel for Rp56.67 billion, with cash payment from Hotel Indonesia Natour. The parties signed conditional asset purchase agreements on 15 December as part of state-owned enterprise hotel consolidation.",
+        "tickers": [
+          "TLKM.JK"
+        ],
+        "supporting_news_ids": [
+          35340
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "Suzuyo plans to acquire a 34% stake in Grahaprima Suksesmandiri",
+        "headline": "Suzuyo plans to acquire 34% of GTRA for around Rp340 billion",
+        "blurb": "Grahaprima said the agreements, signed on 17 December, comprise a Rp249.15 billion purchase from existing shareholders and a Rp90.93 billion subscription for new shares, subject to closing conditions. Ronny Senjaya will retain control, and Grahaprima plans to use the new capital to repay debt and strengthen its financial structure.",
+        "tickers": [
+          "GTRA.JK"
+        ],
+        "supporting_news_ids": [
+          35353
         ],
         "copy_decision": "new story"
       }
     ],
     "other": [
       {
-        "id": "cur_04",
+        "id": "cur_07",
         "slot": "story",
         "event": "IDX probes Bumi Resources' rising debt",
         "headline": "IDX probes BUMI debt as liabilities rise 31% to US$1.74 billion",
@@ -57,73 +103,108 @@
         "supporting_news_ids": [
           35338
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_05",
+        "id": "cur_08",
         "slot": "story",
         "event": "BUMA Australia extends its Goonyella Riverside mining contract",
-        "headline": "DOID extends Goonyella Riverside mining contract for AUD 107 million",
-        "blurb": "BUMA Australia, a DOID subsidiary, secured the extension from BHP Mitsubishi Alliance for mining services at the Goonyella Riverside mine. The contract now runs through June 2028, extending its previous September 2027 end date.",
+        "headline": "DOID extends Goonyella Riverside contract by about AUD 107 million",
+        "blurb": "BUMA Australia provides mining services for BHP Mitsubishi Alliance at the Queensland mine, with the extension moving the scheduled end from September 2027 to June 2028. It recorded its highest quarterly overburden removal volume since 2022 in Q3 2026, up 25% year on year. DOID expects the extension to contribute positively to its operational and financial performance.",
         "tickers": [
           "DOID.JK"
         ],
         "supporting_news_ids": [
+          35352,
           35342
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: BUMA Australia recorded its highest quarterly overburden removal volume since 2022 in Q3 2026, up 25% year on year."
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "DMS Propertindo plans a rights issue",
+        "headline": "KOTA plans Rp5.12 trillion rights issue at Rp52 per share",
+        "blurb": "DMS Propertindo plans to issue 98.60 billion new shares, with holders entitled to 935 rights for every 100 shares held on 12 January 2027. Main shareholder DMS Investama has agreed to exercise its 24.01 billion rights and act as standby buyer for up to 74.59 billion remaining shares. Shareholders who do not participate could face dilution of up to 90.34%.",
+        "tickers": [
+          "KOTA.JK"
+        ],
+        "supporting_news_ids": [
+          35351
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "Arkora Hydro plans a rights issue",
+        "headline": "ARKO plans rights issue of 450 million shares",
+        "blurb": "Arkora Hydro estimates proceeds of up to Rp519.75 billion, assuming an exercise price of Rp1,155 per share, its 18 December closing price. The final price and use of proceeds for corporate needs and project development will be set out in the prospectus, with shareholder approval sought at an extraordinary general meeting on 27 January 2027.",
+        "tickers": [
+          "ARKO.JK"
+        ],
+        "supporting_news_ids": [
+          35350
         ],
         "copy_decision": "new story"
       }
     ],
-    "deals_control": [
+    "earnings_guidance": [
       {
-        "id": "cur_06",
+        "id": "cur_11",
         "slot": "story",
-        "event": "Telkom transfers three hotels to Hotel Indonesia Natour",
-        "headline": "TLKM transfers three hotels to HIN for Rp394.67 billion",
-        "blurb": "Telkom’s indirect subsidiaries transferred two Mercure hotels for Rp338 billion and The Silk Boutique Hotel for Rp56.67 billion, with cash payment from Hotel Indonesia Natour. The parties signed conditional asset purchase agreements on 15 December as part of state-owned enterprise hotel consolidation.",
+        "event": "Stockbit Sekuritas projects final dividends for BMRI and BBRI",
+        "headline": "Stockbit Sekuritas projects BMRI final dividend at Rp282 and BBRI at Rp206 per share",
+        "blurb": "Stockbit Sekuritas bases its estimates on earnings growth with a lower payout ratio. Bank Rakyat Indonesia’s interim dividend is Rp140 per share, while Bank Mandiri’s interim total is Rp195. Both have cum dates on 30 December and payment on 15 January 2027.",
         "tickers": [
-          "TLKM.JK"
+          "BMRI.JK",
+          "BBRI.JK",
+          "BBCA.JK",
+          "BBNI.JK"
         ],
         "supporting_news_ids": [
-          35340
+          35330
         ],
         "copy_decision": "new story"
+      },
+      {
+        "id": "cur_12",
+        "slot": "story",
+        "event": "Bank SMBC Indonesia reports higher net profit through September 2026",
+        "headline": "BTPN reports Rp1.99 trillion net profit through September, up 35%",
+        "blurb": "Bank SMBC Indonesia said total lending reached Rp187.1 trillion, with non-pension lending up 13% year on year. Profit growth was driven by higher net interest income, lower credit costs and gains from divesting its pension loan portfolio.",
+        "tickers": [
+          "BTPN.JK"
+        ],
+        "supporting_news_ids": [
+          35334
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_07",
+      "id": "cur_13",
       "slot": "flash",
-      "event": "Mandiri and BRI announce fiscal 2026 interim dividends",
-      "headline": "BRI (BBRI) and Bank Mandiri (BMRI) set 2026 interim dividends totaling approximately Rp39.29 trillion",
+      "event": "BMRI and BBRI announce 2026 interim dividends",
+      "headline": "Bank Mandiri (BMRI) and Bank Rakyat Indonesia (BBRI) set 2026 interim dividends totaling about Rp39.29 trillion",
       "blurb": null,
       "tickers": [
         "BMRI.JK",
         "BBRI.JK"
       ],
       "supporting_news_ids": [
+        35347,
         35345,
         35336
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: 1 new articles with a new fact: BRI's interim dividend is Rp140 per share, or about Rp21.09 trillion."
     },
     {
-      "id": "cur_08",
-      "slot": "flash",
-      "event": "SMBC Indonesia reports higher net profit through September 2026",
-      "headline": "PT Bank SMBC Indonesia Tbk (BTPN) Posts Rp 1.99 Trillion Net Profit Through September 2026, Up 35 Percent",
-      "blurb": null,
-      "tickers": [
-        "BTPN.JK"
-      ],
-      "supporting_news_ids": [
-        35334
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_09",
+      "id": "cur_14",
       "slot": "flash",
       "event": "Saratoga approves an additional 2025 final dividend",
       "headline": "PT Saratoga Investama Sedaya Tbk (SRTG) Declares Additional Final Dividend of Rp 147.47 per Share for 2025",
@@ -134,10 +215,10 @@
       "supporting_news_ids": [
         35331
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_15",
       "slot": "flash",
       "event": "Jasa Armada Indonesia announces a fiscal 2026 interim dividend",
       "headline": "PT Jasa Armada Indonesia Tbk (IPCM) Announces Interim Dividend of Rp 23.25 Billion for Fiscal Year 2026",
@@ -148,10 +229,10 @@
       "supporting_news_ids": [
         35335
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_16",
       "slot": "flash",
       "event": "Pratama Investama Kurnia increases its stake in Pratama Widya",
       "headline": "Pratama Investama Kurnia Buy Shares of Pratama Widya",
@@ -162,10 +243,10 @@
       "supporting_news_ids": [
         35317
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_17",
       "slot": "flash",
       "event": "Mohamad As'Ad increases his stake in OBM Drilchem",
       "headline": "Mohamad As'Ad Buys Shares of OBM Drilchem",
@@ -176,18 +257,74 @@
       "supporting_news_ids": [
         35337
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_18",
+      "slot": "flash",
+      "event": "Telkom discloses internal review findings and governance changes",
+      "headline": "Economist Backs PT Telkom Indonesia Tbk (TLKM) Governance Overhaul as Company Strengthens Controls and Disclosure",
+      "blurb": null,
+      "tickers": [
+        "TLKM.JK"
+      ],
+      "supporting_news_ids": [
+        35348
+      ],
       "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BBRI cum-dividend (regular market) for its Rp 140 interim dividend",
+      "tickers": [
+        "BBCA.JK",
+        "BBNI.JK",
+        "BBRI.JK",
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35330
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BMRI cum-dividend (regular market) for its Rp 129 interim dividend",
+      "tickers": [
+        "BBCA.JK",
+        "BBNI.JK",
+        "BBRI.JK",
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35330
+      ]
+    },
+    {
+      "id": "wtw_03",
       "sort_date": "2027-01-01",
       "timing_label": "1 Jan 2027",
       "title": "Indonesia-EU CEPA takes effect, granting zero-duty access across 90.4% of tariff lines",
       "tickers": [],
       "supporting_news_ids": [
         35333
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-01-27",
+      "timing_label": "27 Jan 2027",
+      "title": "ARKO shareholders vote on its rights issue",
+      "tickers": [
+        "ARKO.JK"
+      ],
+      "supporting_news_ids": [
+        35350
       ]
     }
   ]
