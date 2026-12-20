@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-20",
   "window_start": "2026-12-19T13:50:00Z",
-  "window_end": "2026-12-20T05:57:10Z",
+  "window_end": "2026-12-20T09:57:29Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -14,12 +14,86 @@
     "supporting_news_ids": [
       35369
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
-    "market_structure_policy": [
+    "other": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "BMRI and BBRI announce interim dividends",
+        "headline": "BMRI and BBRI announce interim dividends of Rp129 and Rp140 per share",
+        "blurb": "Bank Mandiri is paying two interim dividends for the first time since 2000. Both payouts are scheduled for January 2027 and are based on financial statements as of 30 September 2026.",
+        "tickers": [
+          "BMRI.JK",
+          "BBRI.JK",
+          "LPIN.JK",
+          "RDTX.JK",
+          "GDST.JK",
+          "IPCM.JK",
+          "AMAR.JK",
+          "BBCA.JK"
+        ],
+        "supporting_news_ids": [
+          35379,
+          35365
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Garuda Indonesia addresses its free-float shortfall ahead of IDX deadlines",
+        "headline": "GIAA addresses 7.8% free-float shortfall ahead of IDX deadlines",
+        "blurb": "Garuda Indonesia is discussing compliance with the IDX and OJK and studying options with shareholders. It plans to issue up to 248.71 billion Series E shares at Rp58 to Rp63 each to raise public ownership and restore direct majority ownership of GMFI. The IDX minimum is 12.5% by March 2027, rising to 15% by March 2028.",
+        "tickers": [
+          "GIAA.JK"
+        ],
+        "supporting_news_ids": [
+          35378
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "COCO restructures its planned acquisition of Momogi owner Sari Murni Abadi",
+        "headline": "COCO shifts Rp1.15 trillion plan to gain indirect control of Momogi owner",
+        "blurb": "Wahana Interfood will subscribe for new Class A preference shares representing about 99.99% of Metaside, which holds 99.99% of Sari Murni Abadi. It signed a conditional subscription agreement on 18 December, with shareholder approval due on 27 January 2027 and completion by 30 September 2027.",
+        "tickers": [
+          "COCO.JK"
+        ],
+        "supporting_news_ids": [
+          35375
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "macro_flows": [
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "Bank Indonesia raises its benchmark rate to 6.25%, prompting property-sector reactions",
+        "headline": "Bank Indonesia raises benchmark rate to 6.25%, prompting property-sector reassessment",
+        "blurb": "Pakuwon cut its full-year marketing-sales target from Rp1.5 trillion to Rp1.2 trillion. The 25-basis-point increase, announced after the 15–16 December Board of Governors Meeting, is expected to pressure property issuers through costlier mortgage (KPR) financing, while analysts favored PWON and CTRA.",
+        "tickers": [
+          "PWON.JK",
+          "SMRA.JK",
+          "CTRA.JK",
+          "BSDE.JK"
+        ],
+        "supporting_news_ids": [
+          35367,
+          35368
+        ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_06",
         "slot": "story",
         "event": "BEI completes its final 2026 consultation with MSCI",
         "headline": "BEI completes final 2026 MSCI consultation ahead of 21 December rebalancing",
@@ -42,33 +116,49 @@
         "supporting_news_ids": [
           35370
         ],
-        "copy_decision": "new story"
-      }
-    ],
-    "macro_flows": [
-      {
-        "id": "cur_03",
-        "slot": "story",
-        "event": "Bank Indonesia raises its benchmark rate to 6.25%, prompting property-sector reactions",
-        "headline": "Bank Indonesia raises benchmark rate to 6.25%, prompting property-sector reassessment",
-        "blurb": "Pakuwon cut its full-year marketing-sales target from Rp1.5 trillion to Rp1.2 trillion. The 25-basis-point increase, announced after the 15–16 December Board of Governors Meeting, is expected to pressure property issuers through costlier mortgage (KPR) financing, while analysts favored PWON and CTRA.",
-        "tickers": [
-          "PWON.JK",
-          "SMRA.JK",
-          "CTRA.JK",
-          "BSDE.JK"
-        ],
-        "supporting_news_ids": [
-          35367,
-          35368
-        ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_04",
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "RGAS receives Rp106.02 billion in gas-network purchase orders",
+      "headline": "PT Kian Santang Muliatama Tbk (RGAS) Secures Rp106.02 Billion in Gas Network Orders from KSO PP-ALS-WIKA",
+      "blurb": null,
+      "tickers": [
+        "RGAS.JK"
+      ],
+      "supporting_news_ids": [
+        35377
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "Eight Indonesian stocks enter late-December cum-dividend dates",
+      "headline": "Multi Prima Sejahtera (LPIN) offers the highest reported dividend yield among eight late-December schedules at 11.4%",
+      "blurb": null,
+      "tickers": [
+        "RDTX.JK",
+        "SRTG.JK",
+        "AMAR.JK",
+        "GDST.JK",
+        "LPIN.JK",
+        "BBRI.JK",
+        "BMRI.JK",
+        "IPCM.JK"
+      ],
+      "supporting_news_ids": [
+        35372,
+        35374
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_09",
       "slot": "flash",
       "event": "Foreign investors reversed course and net bought BUMI shares during December 14–18, 2026",
       "headline": "Foreign Investors Turn to Net Buy on PT Bumi Resources Tbk (BUMI) Shares",
@@ -80,6 +170,30 @@
         35366
       ],
       "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_10",
+      "slot": "flash",
+      "event": "Bank Indonesia prepares rupiah-support measures and reserve requirement cuts",
+      "headline": "Rupiah Under Pressure, Bank Indonesia Prepares Incentives and Injects Rp 180 Trillion in Liquidity",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35373
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_11",
+      "slot": "flash",
+      "event": "QRIS transactions reach 2.8 billion by October 2026",
+      "headline": "QRIS Transactions Reach 2.8 Billion as BCA, BTN, and BNI Expand Digital Services and Safeguard System Reliability",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35380
+      ],
+      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
@@ -105,6 +219,68 @@
       ],
       "supporting_news_ids": [
         35370
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BMRI cum-dividend (regular market) for its Rp129 interim dividend",
+      "tickers": [
+        "AMAR.JK",
+        "BBRI.JK",
+        "BMRI.JK",
+        "GDST.JK",
+        "IPCM.JK",
+        "LPIN.JK",
+        "RDTX.JK",
+        "SRTG.JK"
+      ],
+      "supporting_news_ids": [
+        35372,
+        35374
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BBRI cum-dividend (regular market) for its Rp140 interim dividend",
+      "tickers": [
+        "AMAR.JK",
+        "BBRI.JK",
+        "BMRI.JK",
+        "GDST.JK",
+        "IPCM.JK",
+        "LPIN.JK",
+        "RDTX.JK",
+        "SRTG.JK"
+      ],
+      "supporting_news_ids": [
+        35372,
+        35374
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-01-27",
+      "timing_label": "27 Jan 2027",
+      "title": "COCO shareholders vote on its revised Metaside subscription",
+      "tickers": [
+        "COCO.JK"
+      ],
+      "supporting_news_ids": [
+        35375
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2027-03-31",
+      "timing_label": "Mar 2027",
+      "title": "BI begins cross-currency repo instrument",
+      "tickers": [],
+      "supporting_news_ids": [
+        35373
       ]
     }
   ]
