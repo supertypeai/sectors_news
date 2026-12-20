@@ -1,79 +1,41 @@
 {
   "issue_date": "2026-12-20",
   "window_start": "2026-12-19T13:50:00Z",
-  "window_end": "2026-12-20T09:57:29Z",
+  "window_end": "2026-12-20T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "DEWA secures Rp36.7 trillion contract and targets 20 million tons of coal production",
-    "headline": "DEWA secures Rp36.7 trillion contract, targets 20 million tons of coal by 2027",
-    "blurb": null,
-    "tickers": [
-      "DEWA.JK"
-    ],
+    "event": "Rupiah weakness prompted Bank Indonesia to prepare liquidity measures",
+    "headline": "Bank Indonesia prepares up to Rp180 trillion in liquidity as rupiah weakens",
+    "blurb": "The rupiah has weakened 10.3 percent year to date and traded at Rp18,413 on 18 December. Bank Indonesia is gradually lowering the reserve requirement ratio by 200 basis points, expected to release up to Rp180 trillion into the banking system. Its hedging incentive cuts premiums by up to 50 percent for 12-month tenors and has supported around USD15.7 billion in transactions since June. BI plans to implement a cross-currency repo instrument starting March 2027.",
+    "tickers": [],
     "supporting_news_ids": [
-      35369
+      35373
     ],
-    "copy_decision": "kept: same articles"
+    "copy_decision": "rewritten: moved from flash to lead"
   },
   "sections": {
-    "other": [
+    "capital_raising_buybacks": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "BMRI and BBRI announce interim dividends",
-        "headline": "BMRI and BBRI announce interim dividends of Rp129 and Rp140 per share",
-        "blurb": "Bank Mandiri is paying two interim dividends for the first time since 2000. Both payouts are scheduled for January 2027 and are based on financial statements as of 30 September 2026.",
+        "event": "Garuda Indonesia planned a rights issue to raise its public free float",
+        "headline": "GIAA plans rights issue of up to 248.71 billion shares to raise public float",
+        "blurb": "Shareholders approved the issue on 6 November. Garuda Indonesia plans to issue up to 248.71 billion new shares at Rp58 to Rp63 each. The offer is also intended to increase public ownership, while the company’s primary aim is to restore its direct majority ownership of GMFI.",
         "tickers": [
-          "BMRI.JK",
-          "BBRI.JK",
-          "LPIN.JK",
-          "RDTX.JK",
-          "GDST.JK",
-          "IPCM.JK",
-          "AMAR.JK",
-          "BBCA.JK"
+          "GIAA.JK",
+          "GMFI.JK"
         ],
         "supporting_news_ids": [
-          35379,
-          35365
-        ],
-        "copy_decision": "new story"
-      }
-    ],
-    "deals_control": [
-      {
-        "id": "cur_03",
-        "slot": "story",
-        "event": "Garuda Indonesia addresses its free-float shortfall ahead of IDX deadlines",
-        "headline": "GIAA addresses 7.8% free-float shortfall ahead of IDX deadlines",
-        "blurb": "Garuda Indonesia is discussing compliance with the IDX and OJK and studying options with shareholders. It plans to issue up to 248.71 billion Series E shares at Rp58 to Rp63 each to raise public ownership and restore direct majority ownership of GMFI. The IDX minimum is 12.5% by March 2027, rising to 15% by March 2028.",
-        "tickers": [
-          "GIAA.JK"
-        ],
-        "supporting_news_ids": [
+          35384,
           35378
         ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "COCO restructures its planned acquisition of Momogi owner Sari Murni Abadi",
-        "headline": "COCO shifts Rp1.15 trillion plan to gain indirect control of Momogi owner",
-        "blurb": "Wahana Interfood will subscribe for new Class A preference shares representing about 99.99% of Metaside, which holds 99.99% of Sari Murni Abadi. It signed a conditional subscription agreement on 18 December, with shareholder approval due on 27 January 2027 and completion by 30 September 2027.",
-        "tickers": [
-          "COCO.JK"
-        ],
-        "supporting_news_ids": [
-          35375
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "rewritten: 1 new articles with a new fact: Shareholders approved the rights issue on 6 November 2026."
       }
     ],
     "macro_flows": [
       {
-        "id": "cur_05",
+        "id": "cur_03",
         "slot": "story",
         "event": "Bank Indonesia raises its benchmark rate to 6.25%, prompting property-sector reactions",
         "headline": "Bank Indonesia raises benchmark rate to 6.25%, prompting property-sector reassessment",
@@ -87,6 +49,38 @@
         "supporting_news_ids": [
           35367,
           35368
+        ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "other": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "DEWA secured a Rp36.7 trillion contract and set a 2027 coal production target",
+        "headline": "DEWA secures Rp36.7 trillion contract, targets 20 million tons of coal by 2027",
+        "blurb": null,
+        "tickers": [
+          "DEWA.JK"
+        ],
+        "supporting_news_ids": [
+          35369
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "COCO restructures its planned acquisition of Momogi owner Sari Murni Abadi",
+        "headline": "COCO shifts Rp1.15 trillion plan to gain indirect control of Momogi owner",
+        "blurb": "Wahana Interfood will subscribe for new Class A preference shares representing about 99.99% of Metaside, which holds 99.99% of Sari Murni Abadi. It signed a conditional subscription agreement on 18 December, with shareholder approval due on 27 January 2027 and completion by 30 September 2027.",
+        "tickers": [
+          "COCO.JK"
+        ],
+        "supporting_news_ids": [
+          35375
         ],
         "copy_decision": "kept: same articles"
       }
@@ -118,11 +112,27 @@
         ],
         "copy_decision": "kept: same articles"
       }
+    ],
+    "earnings_guidance": [
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "VKTR reported nine-month 2026 financial results",
+        "headline": "VKTR reports 9M26 revenue of Rp1.06 trillion",
+        "blurb": "Revenue rose 49% year on year from Rp717 billion, while net profit increased about 44% to Rp11.9 billion from Rp8.2 billion. Automotive parts manufacturing contributed Rp880 billion, up 41%, and electric vehicle sales generated Rp186 billion, up 91%.",
+        "tickers": [
+          "VKTR.JK"
+        ],
+        "supporting_news_ids": [
+          35385
+        ],
+        "copy_decision": "new story"
+      }
     ]
   },
   "flash": [
     {
-      "id": "cur_07",
+      "id": "cur_08",
       "slot": "flash",
       "event": "RGAS receives Rp106.02 billion in gas-network purchase orders",
       "headline": "PT Kian Santang Muliatama Tbk (RGAS) Secures Rp106.02 Billion in Gas Network Orders from KSO PP-ALS-WIKA",
@@ -133,29 +143,7 @@
       "supporting_news_ids": [
         35377
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_08",
-      "slot": "flash",
-      "event": "Eight Indonesian stocks enter late-December cum-dividend dates",
-      "headline": "Multi Prima Sejahtera (LPIN) offers the highest reported dividend yield among eight late-December schedules at 11.4%",
-      "blurb": null,
-      "tickers": [
-        "RDTX.JK",
-        "SRTG.JK",
-        "AMAR.JK",
-        "GDST.JK",
-        "LPIN.JK",
-        "BBRI.JK",
-        "BMRI.JK",
-        "IPCM.JK"
-      ],
-      "supporting_news_ids": [
-        35372,
-        35374
-      ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_09",
@@ -174,17 +162,33 @@
     {
       "id": "cur_10",
       "slot": "flash",
-      "event": "Bank Indonesia prepares rupiah-support measures and reserve requirement cuts",
-      "headline": "Rupiah Under Pressure, Bank Indonesia Prepares Incentives and Injects Rp 180 Trillion in Liquidity",
+      "event": "AKRA controlling shareholder accumulated Rp13.15 billion of AKRA shares",
+      "headline": "PT Arthakencana Rayatama Accumulates Rp13.15 Billion of PT AKR Corporindo Tbk (AKRA) Shares in One Week",
       "blurb": null,
-      "tickers": [],
+      "tickers": [
+        "AKRA.JK"
+      ],
       "supporting_news_ids": [
-        35373
+        35382
       ],
       "copy_decision": "new story"
     },
     {
       "id": "cur_11",
+      "slot": "flash",
+      "event": "GSMF scheduled Phase II of its rights-free capital increase",
+      "headline": "PT Equity Development Investment Tbk (GSMF) Launches Phase II of Preemptive Rights-Free Capital Increase (PMTHMETD)",
+      "blurb": null,
+      "tickers": [
+        "GSMF.JK"
+      ],
+      "supporting_news_ids": [
+        35383
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_12",
       "slot": "flash",
       "event": "QRIS transactions reach 2.8 billion by October 2026",
       "headline": "QRIS Transactions Reach 2.8 Billion as BCA, BTN, and BNI Expand Digital Services and Safeguard System Reliability",
@@ -193,7 +197,7 @@
       "supporting_news_ids": [
         35380
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
