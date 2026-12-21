@@ -1,18 +1,18 @@
 {
   "issue_date": "2026-12-21",
   "window_start": "2026-12-20T13:50:00Z",
-  "window_end": "2026-12-21T09:58:25Z",
+  "window_end": "2026-12-21T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Indonesia secures trade agreements with the United States and European Union",
-    "headline": "Indonesia secures two trade agreements with US and EU",
-    "blurb": "Indonesia signed the US trade protocol on 15 December, and the European Parliament approved IEU-CEPA and the Investment Protection Agreement on 16 December. IEU-CEPA would remove import duties on 90.4% of Indonesian tariff lines from its first day. The government targets provisional application from 1 January 2027, replacing the GSP scheme that ends on 31 December. It projects 2027 exports to the EU will be about 30% higher than without IEU-CEPA.",
+    "event": "Indonesia and the European Union complete IEU-CEPA and IPA ratification",
+    "headline": "Indonesia and EU complete IEU-CEPA and IPA ratification in six weeks",
+    "blurb": "Indonesia completed its side by issuing Presidential Regulations 122 and 123 of 2026, while the European Parliament approved both agreements during its 14–17 December session. The EU will immediately cut tariffs to zero on 90.4% of Indonesian tariff lines, rising gradually to 98.4%, while Indonesia will remove tariffs on 78.7% of EU lines. Both agreements are scheduled to take effect on 1 January 2027.",
     "tickers": [],
     "supporting_news_ids": [
-      35418
+      35458
     ],
-    "copy_decision": "kept: same articles"
+    "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
   },
   "sections": {
     "other": [
@@ -30,10 +30,24 @@
           35408,
           35398
         ],
-        "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
+        "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_03",
+        "slot": "story",
+        "event": "Merdeka Gold Resources begins construction of Pani’s gold processing facility",
+        "headline": "EMAS starts Pani gold facility construction under Rp1.72 trillion contracts",
+        "blurb": "Merdeka Gold Resources appointed MCC15 and CNTIM through controlled company Pani Industri Nusantara for civil, structural, mechanical and piping work. The agreements took effect on 16 December, with an estimated value equal to 26.59% of EMAS’s total equity.",
+        "tickers": [
+          "EMAS.JK"
+        ],
+        "supporting_news_ids": [
+          35456
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
         "slot": "story",
         "event": "DOID secures Rp1.26 trillion Australian mining services contract",
         "headline": "DOID secures Australian mining services contract worth Rp1.26 trillion",
@@ -44,26 +58,57 @@
         "supporting_news_ids": [
           35421
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "deals_control": [
       {
-        "id": "cur_04",
+        "id": "cur_05",
         "slot": "story",
-        "event": "Abadi Nusantara gains approval for a rights issue and subsidiary acquisitions",
-        "headline": "PACK gains approval for USD463 million rights issue and subsidiary acquisitions",
-        "blurb": "The issue would comprise up to 100 billion shares, with net proceeds for loan repayment, Denway shares and working capital. Subsidiaries are approved to acquire 100% of Bukit Makmur Istindo Nikeltama for USD79 million and 10,000 Denway shares for USD324 million. Eco Energi Perkasa will absorb up to USD418 million of untaken shares, while non-participating shareholders face estimated dilution of about 74.6%.",
+        "event": "United Tractors takes over Acset Indonusa receivables",
+        "headline": "UNTR takes over ACST receivables for Rp1.22 trillion",
+        "blurb": "The receivables had a principal value of Rp1.24 trillion, and United Tractors agreed to pay Rp1.22 trillion in an affiliated transaction signed on 16 December. Corporate Secretary Ari Setiyawan said the move is intended to improve Acset Indonusa’s liquidity and support its obligations and operations.",
+        "tickers": [
+          "UNTR.JK",
+          "ACST.JK"
+        ],
+        "supporting_news_ids": [
+          35454
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "Bank Woori Saudara sells its pension loan portfolio to Bank Jateng",
+        "headline": "SDRA sells Rp3.9 trillion pension loan portfolio to Bank Jateng",
+        "blurb": "Completed on 16 December, the transfer was equal to 35.04% of Woori Saudara's total equity as of September 2026.",
+        "tickers": [
+          "SDRA.JK",
+          "BTPN.JK"
+        ],
+        "supporting_news_ids": [
+          35459
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "Abadi Nusantara receives approval for rights issue and acquisitions",
+        "headline": "PACK receives approval for Rp8.18 trillion rights issue and acquisitions",
+        "blurb": "The offer sets an exercise price of Rp150 per share and covers up to 54.52 billion new shares. Proceeds will fund loan repayment, acquisitions and working capital, while PACK subsidiaries are approved to buy Bukit Makmur Istindo Nikeltama for USD79 million and 10,000 Denway Development shares for USD324 million. The tentative cum-rights date is 17 February 2027, with rights trading and exercise scheduled for 23 February to 1 March.",
         "tickers": [
           "PACK.JK"
         ],
         "supporting_news_ids": [
+          35449,
           35399
         ],
-        "copy_decision": "kept: same articles"
+        "copy_decision": "rewritten: 1 new articles with a new fact: The rights issue sets an exercise price of Rp150 per share."
       },
       {
-        "id": "cur_05",
+        "id": "cur_08",
         "slot": "story",
         "event": "ENRG shareholder Dinamika Wala Pradana divests 250 million shares via reverse repo",
         "headline": "ENRG shareholder releases 250 million shares via reverse repo",
@@ -75,69 +120,71 @@
           35423,
           35412
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: ENRG shares rose 2.63% to Rp585 per share last weekend."
-      },
-      {
-        "id": "cur_06",
-        "slot": "story",
-        "event": "Suzuyo enters Grahaprima through a share acquisition and capital injection",
-        "headline": "Suzuyo agrees to take 34% of GTRA in a Rp340 billion deal",
-        "blurb": "Suzuyo signed conditional agreements to buy 27.4% from Adika Eka Putra and Trimulti Adianta Perkasa for Rp249.15 billion and subscribe for 10% through a Rp90.93 billion private placement, at Rp480 per share. Once completed, the transactions would give it a combined 34% stake in Grahaprima, with placement proceeds earmarked mainly for debt repayment.",
-        "tickers": [
-          "GTRA.JK"
-        ],
-        "supporting_news_ids": [
-          35400
-        ],
         "copy_decision": "kept: same articles"
       }
     ],
-    "capital_raising_buybacks": [
-      {
-        "id": "cur_07",
-        "slot": "story",
-        "event": "Cakra Buana Resources gains approval for a rights issue of up to 48 billion shares",
-        "headline": "CBRE wins approval for rights issue of up to 48 billion shares",
-        "blurb": "Cakra Buana Resources’ proposed shares have a nominal value of Rp25 each. Proceeds are intended to convert Rp858.59 billion in promissory-note payables owed to Garuda Nusantara Mineral, Hilong Shipping Holding, Yafin Tandiono Tan and Saga Investama Sedaya, with the remainder for working capital. The debt conversion is expected to reduce liabilities and increase equity.",
-        "tickers": [
-          "CBRE.JK"
-        ],
-        "supporting_news_ids": [
-          35401
-        ],
-        "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_08",
-        "slot": "story",
-        "event": "RAIN plans an IPO raising up to Rp175.5 billion",
-        "headline": "RAIN plans IPO to raise up to Rp175.5 billion",
-        "blurb": "Asuransi Rama Satria Wibawa plans to offer up to 750 million new shares, equal to 25% of post-IPO capital, at Rp187-Rp234 each, with CIMB Niaga Sekuritas as underwriter. It will allocate 68.05% of net proceeds to working capital. Bookbuilding runs 21-23 December, with listing expected on 12 January 2027.",
-        "tickers": [],
-        "supporting_news_ids": [
-          35425,
-          35414,
-          35410
-        ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: RAIN will allocate 68.05% of net IPO proceeds to working capital."
-      },
+    "market_structure_policy": [
       {
         "id": "cur_09",
         "slot": "story",
-        "event": "WANG begins IPO book building at Rp350–Rp380 per share",
-        "headline": "WANG begins IPO bookbuilding at Rp350–Rp380 per share",
-        "blurb": "Macbramindo is offering up to 285 million new shares, or 25.11% of post-IPO capital, to raise approximately Rp99.75 billion to Rp108.30 billion, plus up to 142.5 million free warrants at one per two shares. The public offering is scheduled for 4–7 January 2027, with listing on 11 January.",
-        "tickers": [],
+        "event": "Indonesia plans to raise nickel ore royalty rates to 14%-19%",
+        "headline": "Indonesia plans to raise nickel ore royalties to 14%-19%",
+        "blurb": "The planned increase from 10% could pressure margins at smelters reliant on third-party ore, while integrated miners Aneka Tambang, Vale Indonesia and Trimegah Bangun Persada are seen as more resilient. Indo Premier recommends buying INCO with a Rp 7,300 target and MBMA at Rp 745, while Mirae has accumulative buy calls on ANTM and INCO, with staged targets up to Rp 3,650 and Rp 4,700, respectively.",
+        "tickers": [
+          "ANTM.JK",
+          "INCO.JK",
+          "NCKL.JK",
+          "MBMA.JK",
+          "HRUM.JK"
+        ],
         "supporting_news_ids": [
-          35427,
-          35430
+          35396
         ],
         "copy_decision": "new story"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "FTSE Russell, S&P DJI, and MarketVector adjust Indonesian stock indexes",
+        "headline": "FTSE Russell, S&P DJI and MarketVector adjust Indonesian indexes, FTSE drops 14",
+        "blurb": "FTSE Russell removed 14 stocks for high shareholding concentration, while S&P DJI exclusions took effect on 21 December. MarketVector also dropped six stocks from the MVIS Indonesia Index and cut weights for five gold miners. BRI Danareksa Sekuritas said selling pressure and volatility could rise short-term, especially in TKIM.",
+        "tickers": [
+          "BREN.JK",
+          "PANI.JK",
+          "CDIA.JK",
+          "EMTK.JK",
+          "TKIM.JK",
+          "COIN.JK",
+          "AMMN.JK",
+          "BRMS.JK",
+          "EMAS.JK",
+          "ARCI.JK",
+          "PSAB.JK",
+          "BRIS.JK",
+          "MTEL.JK",
+          "TBIG.JK",
+          "MAPI.JK",
+          "MAYA.JK",
+          "IMAS.JK",
+          "MLBI.JK",
+          "SAME.JK",
+          "CLEO.JK",
+          "SSMS.JK",
+          "STAA.JK",
+          "TMAS.JK",
+          "TSPC.JK"
+        ],
+        "supporting_news_ids": [
+          35432,
+          35409,
+          35402
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_10",
+        "id": "cur_11",
         "slot": "story",
         "event": "BMRI reports November 2026 bank-only net profit of Rp51.14 trillion",
         "headline": "BMRI reports November bank-only net profit of Rp51.14 trillion",
@@ -151,10 +198,38 @@
         "supporting_news_ids": [
           35431
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_12",
+        "slot": "story",
+        "event": "Bank Mandiri projects Rp62.1 trillion consolidated profit for 2027",
+        "headline": "BMRI projects Rp62.1 trillion consolidated profit for 2027",
+        "blurb": "At a 10 December meeting with BP BUMN and Danantara, Dony Oskaria urged Bank Mandiri to keep innovating and avoid complacency. Its 2027 plan targets third-party funds growth above credit growth, with projected profit up 7.06% from the end-2026 forecast.",
+        "tickers": [
+          "BMRI.JK"
+        ],
+        "supporting_news_ids": [
+          35457
+        ],
         "copy_decision": "new story"
       },
       {
-        "id": "cur_11",
+        "id": "cur_13",
+        "slot": "story",
+        "event": "Binaartha and Phillip Sekuritas maintain Buy recommendations on PGAS",
+        "headline": "Binaartha, Phillip maintain PGAS Buy calls with 12-month targets of Rp1,929 and Rp1,950",
+        "blurb": "Perusahaan Gas Negara reported nine-month 2026 net profit attributable to owners of US$293 million, up 23.2% year on year, while gross margin rose to 18.9% from 17.2%. Binaartha forecasts 2026 net profit of US$354 million, while Phillip projects US$334 million.",
+        "tickers": [
+          "PGAS.JK"
+        ],
+        "supporting_news_ids": [
+          35428
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_14",
         "slot": "story",
         "event": "RAIN reports first-half 2026 net profit growth",
         "headline": "RAIN reports 61.5% first-half net profit growth",
@@ -163,66 +238,58 @@
         "supporting_news_ids": [
           35424
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_15",
+        "slot": "story",
+        "event": "Cakra Buana Resources gains approval for a rights issue of up to 48 billion shares",
+        "headline": "CBRE wins approval for rights issue of up to 48 billion shares",
+        "blurb": "Cakra Buana Resources’ proposed shares have a nominal value of Rp25 each. Proceeds are intended to convert Rp858.59 billion in promissory-note payables owed to Garuda Nusantara Mineral, Hilong Shipping Holding, Yafin Tandiono Tan and Saga Investama Sedaya, with the remainder for working capital. The debt conversion is expected to reduce liabilities and increase equity.",
+        "tickers": [
+          "CBRE.JK"
+        ],
+        "supporting_news_ids": [
+          35401
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_16",
+        "slot": "story",
+        "event": "Asuransi Rama Satria Wibawa plans its IPO",
+        "headline": "Asuransi Rama Satria Wibawa plans IPO to raise up to Rp175.5 billion",
+        "blurb": "Asuransi Rama Satria Wibawa plans to offer up to 750 million new shares at Rp187 to Rp234 each, equal to 25% of post-IPO paid-up capital. It will allocate 18% of proceeds to its guarantee fund to meet POJK No. 26/2025 requirements. Bookbuilding runs from 21 to 23 December, with the public offering scheduled for 6 to 8 January 2027 and listing expected on 12 January.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35450,
+          35425,
+          35414,
+          35410
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: RAIN will allocate 18% of IPO proceeds to its guarantee fund to meet POJK No. 26/2025 requirements."
+      },
+      {
+        "id": "cur_17",
+        "slot": "story",
+        "event": "Macbramindo Harum Abadi launches its IPO process",
+        "headline": "WANG launches IPO process for up to Rp108.3 billion",
+        "blurb": "Macbramindo plans to allocate 77.96%, or Rp80.53 billion, of proceeds to working capital. It offers up to 285 million shares at Rp350 to Rp380 each, equal to 25.11% of post-IPO capital. Bookbuilding runs 21 to 28 December, with listing scheduled for 11 January 2027.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35446,
+          35427,
+          35430
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: WANG plans to allocate 77.96% of IPO proceeds, or Rp80.53 billion, to working capital."
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_12",
-      "slot": "flash",
-      "event": "RGAS receives Rp106.02 billion gas-network procurement orders",
-      "headline": "PT Kian Santang Muliatama Tbk (RGAS) Secures Rp 106.02 Billion Gas Network Procurement Order from KSO PP ALS-WIKA",
-      "blurb": null,
-      "tickers": [
-        "RGAS.JK"
-      ],
-      "supporting_news_ids": [
-        35426
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_13",
-      "slot": "flash",
-      "event": "FTSE Russell, S&P DJI and MarketVector adjust Indonesian index constituents",
-      "headline": "FTSE Russell and S&P DJI remove 14 Indonesian stocks over high shareholding concentration",
-      "blurb": null,
-      "tickers": [
-        "BREN.JK",
-        "PANI.JK",
-        "CDIA.JK",
-        "EMTK.JK",
-        "TKIM.JK",
-        "COIN.JK",
-        "AMMN.JK",
-        "BRMS.JK",
-        "EMAS.JK",
-        "ARCI.JK",
-        "PSAB.JK",
-        "BRIS.JK",
-        "MTEL.JK",
-        "TBIG.JK",
-        "MAPI.JK",
-        "MAYA.JK",
-        "IMAS.JK",
-        "MLBI.JK",
-        "SAME.JK",
-        "CLEO.JK",
-        "SSMS.JK",
-        "STAA.JK",
-        "TMAS.JK",
-        "TSPC.JK"
-      ],
-      "supporting_news_ids": [
-        35432,
-        35409,
-        35402
-      ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: MarketVector reduced the weights of AMMN, BRMS, EMAS, ARCI and PSAB without removing them."
-    },
-    {
-      "id": "cur_14",
+      "id": "cur_18",
       "slot": "flash",
       "event": "Trimegah Bangun Persada announces its 2026 interim dividend",
       "headline": "PT Trimegah Bangun Persada Tbk (NCKL) Shares Stay Weak Despite Cheap Valuation and Interim Dividend",
@@ -236,21 +303,77 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_15",
+      "id": "cur_19",
       "slot": "flash",
-      "event": "PGAS reports nine-month 2026 results",
-      "headline": "PGAS' Three-Pillar Strategy Seen Supporting Performance Amid Supply Pressure; Brokers Issue Buy Recommendations",
+      "event": "Waskita Karya wins a Rp899.74 billion school construction contract",
+      "headline": "PT Waskita Karya Tbk (WSKT) Wins Rp 899.74 Billion People's School Project in South Sulawesi",
+      "blurb": null,
+      "tickers": [
+        "WSKT.JK"
+      ],
+      "supporting_news_ids": [
+        35448
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "WIFI prepares Rp19.15 trillion investment through 2028",
+      "headline": "PT Solusi Sinergi Digital Tbk (WIFI) Prepares Rp 19 Trillion Investment as Analyst Sees 145% Share Price Upside",
+      "blurb": null,
+      "tickers": [
+        "WIFI.JK"
+      ],
+      "supporting_news_ids": [
+        35422
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_21",
+      "slot": "flash",
+      "event": "Suzuyo enters Grahaprima through a share acquisition and capital injection",
+      "headline": "Suzuyo agrees to take 34% of GTRA in a Rp340 billion deal",
+      "blurb": null,
+      "tickers": [
+        "GTRA.JK"
+      ],
+      "supporting_news_ids": [
+        35400
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_22",
+      "slot": "flash",
+      "event": "RGAS receives Rp106.02 billion gas-network procurement orders",
+      "headline": "PT Kian Santang Muliatama Tbk (RGAS) Secures Rp 106.02 Billion Gas Network Procurement Order from KSO PP ALS-WIKA",
+      "blurb": null,
+      "tickers": [
+        "RGAS.JK"
+      ],
+      "supporting_news_ids": [
+        35426
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_23",
+      "slot": "flash",
+      "event": "KISI Sekuritas maintains a Buy rating on PGAS",
+      "headline": "PGAS Faces Spread Pressure and 43% Capex Absorption, KISI Sekuritas Maintains Buy with Rp 1,950 Fair Value",
       "blurb": null,
       "tickers": [
         "PGAS.JK"
       ],
       "supporting_news_ids": [
-        35428
+        35452
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_16",
+      "id": "cur_24",
       "slot": "flash",
       "event": "VKTR reports nine-month 2026 financial results",
       "headline": "VKTR Teknologi Mobilitas (VKTR) reports Rp1.06 trillion in 9M26 revenue and Rp11.9 billion in consolidated net profit",
@@ -266,7 +389,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_17",
+      "id": "cur_25",
       "slot": "flash",
       "event": "COIN shares plunge 92.99% from their start-of-year price",
       "headline": "PT Indokripto Koin Semesta Tbk (COIN) Shares Plunge 92.99%, with Arsari Nusa Investama Among Shareholders",
@@ -280,36 +403,23 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_18",
+      "id": "cur_26",
       "slot": "flash",
-      "event": "WIFI prepares Rp19.15 trillion investment through 2028",
-      "headline": "PT Solusi Sinergi Digital Tbk (WIFI) Prepares Rp 19 Trillion Investment as Analyst Sees 145% Share Price Upside",
-      "blurb": null,
-      "tickers": [
-        "WIFI.JK"
-      ],
-      "supporting_news_ids": [
-        35422
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_19",
-      "slot": "flash",
-      "event": "COCO plans indirect acquisition of Momogi maker Sari Murni Abadi",
-      "headline": "Wahana Interfood Nusantara (COCO) plans an around Rp1.15 trillion acquisition of Momogi maker Sari Murni Abadi through Metaside",
+      "event": "Wahana Interfood plans an indirect acquisition of Sari Murni",
+      "headline": "Wahana Interfood Nusantara (COCO.JK) plans an around Rp1.15 trillion acquisition of indirect control of up to 99.99% of Sari Murni Abadi",
       "blurb": null,
       "tickers": [
         "COCO.JK"
       ],
       "supporting_news_ids": [
+        35455,
         35419,
         35416
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 1 new articles with a new fact: COCO's rights issue raised Rp1.28 trillion, with about 90.37% of gross proceeds allocated to the acquisition."
     },
     {
-      "id": "cur_20",
+      "id": "cur_27",
       "slot": "flash",
       "event": "Multi Prima Sejahtera announces its 2026 interim dividend",
       "headline": "PT Multi Prima Sejahtera Tbk (LPIN) Announces Rp 68 Per Share Interim Dividend, Drawing Investor Interest",
@@ -323,7 +433,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_21",
+      "id": "cur_28",
       "slot": "flash",
       "event": "Asuransi Digital Bersama reports premium and profit growth through November 2026",
       "headline": "PT Asuransi Digital Bersama Tbk (YOII) Maintains Premium and Profit Growth Ahead of Year-End",
@@ -337,7 +447,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_22",
+      "id": "cur_29",
       "slot": "flash",
       "event": "HELI plans an affiliate-absorbed Rp15.24 billion private placement",
       "headline": "PT Jaya Trishindo Tbk (HELI) to Hold Rp15.24 Billion Private Placement Fully Absorbed by Affiliate PT Alta Internasional Indonesia",
@@ -348,10 +458,10 @@
       "supporting_news_ids": [
         35429
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_23",
+      "id": "cur_30",
       "slot": "flash",
       "event": "Bank Indonesia raises BI-Rate to 6.25%",
       "headline": "Bank Indonesia raised the BI-Rate by 25 basis points to 6.25%",
@@ -363,21 +473,70 @@
         35405
       ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_24",
-      "slot": "flash",
-      "event": "Telkom clarifies the scope and impact of its legacy SEC investigation",
-      "headline": "Telkom Indonesia (TLKM) Confirms SEC Investigation Is a Long-Running Case, Not a New Disclosure",
-      "blurb": null,
-      "tickers": [
-        "TLKM.JK"
-      ],
-      "supporting_news_ids": [
-        35411
-      ],
-      "copy_decision": "new story"
     }
   ],
-  "what_to_watch": []
+  "what_to_watch": [
+    {
+      "id": "wtw_01",
+      "sort_date": "2026-12-28",
+      "timing_label": "28 Dec",
+      "title": "LPIN cum-dividend (regular market) for its Rp68 interim dividend",
+      "tickers": [
+        "LPIN.JK"
+      ],
+      "supporting_news_ids": [
+        35390
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2027-01-01",
+      "timing_label": "1 Jan 2027",
+      "title": "Indonesia-EU CEPA and IPA take effect",
+      "tickers": [],
+      "supporting_news_ids": [
+        35458
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2027-01-06",
+      "timing_label": "6 Jan 2027",
+      "title": "Asuransi Rama opens its IPO to public investors",
+      "tickers": [],
+      "supporting_news_ids": [
+        35450,
+        35425,
+        35414,
+        35410
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-01-27",
+      "timing_label": "27 Jan 2027",
+      "title": "COCO shareholders vote on its Rp1.15 trillion Sari Murni acquisition",
+      "tickers": [
+        "COCO.JK"
+      ],
+      "supporting_news_ids": [
+        35455,
+        35419,
+        35416
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2027-02-17",
+      "timing_label": "17 Feb 2027",
+      "title": "PACK reaches tentative cum-HMETD date for its rights issue",
+      "tickers": [
+        "PACK.JK"
+      ],
+      "supporting_news_ids": [
+        35449,
+        35399
+      ]
+    }
+  ]
 }
