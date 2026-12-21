@@ -1,29 +1,87 @@
 {
   "issue_date": "2026-12-21",
   "window_start": "2026-12-20T13:50:00Z",
-  "window_end": "2026-12-21T01:48:33Z",
+  "window_end": "2026-12-21T05:58:23Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Indonesia plans to raise nickel ore royalty rates to 14%-19%",
-    "headline": "Indonesia plans to raise nickel ore royalties to 14%-19%",
-    "blurb": "The proposed increase from 10% could pressure margins at smelters reliant on third-party ore, analysts at Indo Premier Sekuritas and Mirae Asset Sekuritas say. They see integrated miners Aneka Tambang, Vale Indonesia and Trimegah Bangun Persada as more resilient, while Merdeka Battery Materials and Harum Energy face ore-supply, cost and smelter-utilization risks. Indo Premier recommends buying Vale Indonesia and Merdeka Battery Materials, with targets of Rp 7,300 and Rp 745, respectively; Mirae has accumulative-buy calls on Aneka Tambang and Vale Indonesia.",
-    "tickers": [
-      "ANTM.JK",
-      "INCO.JK",
-      "NCKL.JK",
-      "MBMA.JK",
-      "HRUM.JK"
-    ],
+    "event": "Indonesia secures trade agreements with the United States and European Union",
+    "headline": "Indonesia secures two trade agreements with US and EU",
+    "blurb": "Indonesia signed the US trade protocol on 15 December, and the European Parliament approved IEU-CEPA and the Investment Protection Agreement on 16 December. IEU-CEPA would remove import duties on 90.4% of Indonesian tariff lines from its first day. The government targets provisional application from 1 January 2027, replacing the GSP scheme that ends on 31 December. It projects 2027 exports to the EU will be about 30% higher than without IEU-CEPA.",
+    "tickers": [],
     "supporting_news_ids": [
-      35396
+      35418
     ],
     "copy_decision": "new story"
   },
   "sections": {
-    "deals_control": [
+    "other": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "BMRI and BBRI announce FY2026 interim dividends",
+        "headline": "BMRI and BBRI announce around Rp33.1 trillion in FY2026 interim dividends",
+        "blurb": "Bank Mandiri’s cumulative FY2026 interim dividend is Rp195 per share, up 95% from Rp100 per share in 2025. Bank Mandiri will pay Rp129 per share, or Rp12 trillion, and Bank Rakyat Indonesia Rp140 per share, or Rp21 trillion; both payments are scheduled for 15 January 2027, with a 30 December cum-dividend date.",
+        "tickers": [
+          "BMRI.JK",
+          "BBRI.JK"
+        ],
+        "supporting_news_ids": [
+          35415,
+          35408,
+          35398
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Indonesia plans higher nickel ore royalty rates",
+        "headline": "Indonesia plans nickel ore royalty rise to 14%-19%",
+        "blurb": "The planned rate would rise from 10%, and Indo Premier and Mirae analysts say it could pressure margins at smelters reliant on third-party ore while integrated miners are more resilient. IPOT projects the 2027 global nickel surplus will shrink to about 70,000 tons from 299,000 tons in 2025.",
+        "tickers": [
+          "ANTM.JK",
+          "INCO.JK",
+          "NCKL.JK",
+          "MBMA.JK",
+          "HRUM.JK"
+        ],
+        "supporting_news_ids": [
+          35396
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Global index providers adjust Indonesian stock constituents",
+        "headline": "Global index providers adjust Indonesian stocks as MarketVector removes six",
+        "blurb": "The six are BREN, PANI, CDIA, EMTK, TKIM and COIN, removed from the MVIS Indonesia Index. Changes took effect at the start of trading on 21 December, alongside FTSE Russell’s removal of 14 HSC stocks and S&P DJI’s exclusion of securities flagged under Indonesia’s HSC framework. BRIDS said the adjustments could heighten short-term selling pressure and volatility, particularly in TKIM.",
+        "tickers": [
+          "BREN.JK",
+          "PANI.JK",
+          "CDIA.JK",
+          "EMTK.JK",
+          "TKIM.JK",
+          "COIN.JK",
+          "AMMN.JK",
+          "BRMS.JK",
+          "EMAS.JK",
+          "ARCI.JK",
+          "PSAB.JK"
+        ],
+        "supporting_news_ids": [
+          35409,
+          35402
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_05",
         "slot": "story",
         "event": "Abadi Nusantara gains approval for a rights issue and subsidiary acquisitions",
         "headline": "PACK gains approval for USD463 million rights issue and subsidiary acquisitions",
@@ -34,10 +92,24 @@
         "supporting_news_ids": [
           35399
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "Dinamika Wala Pradana divests ENRG shares via reverse repo",
+        "headline": "Dinamika Wala Pradana divests 250 million ENRG shares via reverse repo",
+        "blurb": "Energi Mega Persada shares changed hands on 16 December at Rp565 each, generating Rp141.25 billion. Dinamika Wala Pradana’s holding fell to 1.85 billion shares, or 4.65%, from 2.1 billion shares, or 5.27%.",
+        "tickers": [
+          "ENRG.JK"
+        ],
+        "supporting_news_ids": [
+          35412
+        ],
         "copy_decision": "new story"
       },
       {
-        "id": "cur_03",
+        "id": "cur_07",
         "slot": "story",
         "event": "Suzuyo enters Grahaprima through a share acquisition and capital injection",
         "headline": "Suzuyo agrees to take 34% of GTRA in a Rp340 billion deal",
@@ -48,12 +120,12 @@
         "supporting_news_ids": [
           35400
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_04",
+        "id": "cur_08",
         "slot": "story",
         "event": "Cakra Buana Resources gains approval for a rights issue of up to 48 billion shares",
         "headline": "CBRE wins approval for rights issue of up to 48 billion shares",
@@ -64,28 +136,26 @@
         "supporting_news_ids": [
           35401
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "RAIN plans initial public offering",
+        "headline": "RAIN plans IPO to raise up to Rp175.5 billion",
+        "blurb": "Asuransi Rama Satria Wibawa plans to offer up to 750 million new shares, equal to 25% of post-IPO capital, at Rp187–Rp234 each. CIMB Niaga Sekuritas is the underwriter. Bookbuilding is scheduled for 21–23 December, the public offering for 6–8 January 2027, and listing is expected on 12 January.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35414,
+          35410
+        ],
         "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Bank Mandiri and Bank Rakyat Indonesia declare interim dividends totaling Rp33.1 trillion",
-      "headline": "PT Bank Mandiri (Persero) Tbk (BMRI) and PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) Declare Interim Dividends Totaling Rp33 Trillion",
-      "blurb": null,
-      "tickers": [
-        "BMRI.JK",
-        "BBRI.JK"
-      ],
-      "supporting_news_ids": [
-        35398
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_06",
+      "id": "cur_10",
       "slot": "flash",
       "event": "Trimegah Bangun Persada announces its 2026 interim dividend",
       "headline": "PT Trimegah Bangun Persada Tbk (NCKL) Shares Stay Weak Despite Cheap Valuation and Interim Dividend",
@@ -96,43 +166,26 @@
       "supporting_news_ids": [
         35391
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_11",
       "slot": "flash",
-      "event": "Bank Indonesia raises BI-Rate to 6.25%, prompting property-stock analyst reassessments",
-      "headline": "Analysts favor CTRA, BSDE and PWON as Bank Indonesia raises the BI-Rate to 6.25%",
-      "blurb": null,
-      "tickers": [
-        "CTRA.JK",
-        "BSDE.JK",
-        "PWON.JK",
-        "SMRA.JK"
-      ],
-      "supporting_news_ids": [
-        35403,
-        35405,
-        35395
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_08",
-      "slot": "flash",
-      "event": "VKTR releases limited-reviewed nine-month 2026 financial statements",
-      "headline": "PT VKTR Teknologi Mobilitas Tbk (VKTR) Releases Limited-Reviewed 9M26 Financial Statements with Slightly Lower Net Profit",
+      "event": "VKTR reports nine-month 2026 financial results",
+      "headline": "VKTR Teknologi Mobilitas (VKTR) reports Rp1.06 trillion in 9M26 revenue and Rp11.9 billion in consolidated net profit",
       "blurb": null,
       "tickers": [
         "VKTR.JK"
       ],
       "supporting_news_ids": [
+        35417,
+        35407,
         35392
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: 2 new articles with a new fact: About Rp1.2 billion, roughly 10% of VKTR's net profit, was attributable to parent owners."
     },
     {
-      "id": "cur_09",
+      "id": "cur_12",
       "slot": "flash",
       "event": "COIN shares plunge 92.99% from their start-of-year price",
       "headline": "PT Indokripto Koin Semesta Tbk (COIN) Shares Plunge 92.99%, with Arsari Nusa Investama Among Shareholders",
@@ -143,10 +196,25 @@
       "supporting_news_ids": [
         35389
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "COCO plans indirect acquisition of Momogi maker Sari Murni Abadi",
+      "headline": "Wahana Interfood Nusantara (COCO) plans an around Rp1.15 trillion acquisition of Momogi maker Sari Murni Abadi through Metaside",
+      "blurb": null,
+      "tickers": [
+        "COCO.JK"
+      ],
+      "supporting_news_ids": [
+        35419,
+        35416
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_10",
+      "id": "cur_14",
       "slot": "flash",
       "event": "Multi Prima Sejahtera announces its 2026 interim dividend",
       "headline": "PT Multi Prima Sejahtera Tbk (LPIN) Announces Rp 68 Per Share Interim Dividend, Drawing Investor Interest",
@@ -157,22 +225,24 @@
       "supporting_news_ids": [
         35390
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_15",
       "slot": "flash",
-      "event": "FTSE Russell and S&P DJI remove Indonesian high-shareholding-concentration stocks from indexes",
-      "headline": "FTSE Russell and S&P DJI Remove Indonesian High Shareholding Concentration Stocks from Indexes Effective December 21, 2026",
+      "event": "Bank Indonesia raises BI-Rate to 6.25%",
+      "headline": "Bank Indonesia raised the BI-Rate by 25 basis points to 6.25%",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
-        35402
+        35413,
+        35403,
+        35405
       ],
-      "copy_decision": "new story"
+      "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
     },
     {
-      "id": "cur_12",
+      "id": "cur_16",
       "slot": "flash",
       "event": "Asuransi Digital Bersama reports premium and profit growth through November 2026",
       "headline": "PT Asuransi Digital Bersama Tbk (YOII) Maintains Premium and Profit Growth Ahead of Year-End",
@@ -183,20 +253,72 @@
       "supporting_news_ids": [
         35387
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-28",
-      "timing_label": "28 Dec",
-      "title": "LPIN cum-dividend (regular market) for its Rp 68 interim dividend",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BBRI cum-dividend (regular market) for its Rp140 interim dividend",
       "tickers": [
-        "LPIN.JK"
+        "BBRI.JK",
+        "BMRI.JK"
       ],
       "supporting_news_ids": [
-        35390
+        35415,
+        35408,
+        35398
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BMRI cum-dividend (regular market) for its Rp129 interim dividend",
+      "tickers": [
+        "BBRI.JK",
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35415,
+        35408,
+        35398
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2027-01-01",
+      "timing_label": "1 Jan 2027",
+      "title": "Indonesia-EU CEPA provisional application begins, replacing GSP",
+      "tickers": [],
+      "supporting_news_ids": [
+        35418
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-01-06",
+      "timing_label": "6 Jan 2027",
+      "title": "RAIN public offering opens",
+      "tickers": [],
+      "supporting_news_ids": [
+        35414,
+        35410
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2027-01-27",
+      "timing_label": "27 Jan 2027",
+      "title": "COCO shareholders vote on planned Rp1.15 trillion Sari Murni acquisition",
+      "tickers": [
+        "COCO.JK"
+      ],
+      "supporting_news_ids": [
+        35419,
+        35416
       ]
     }
   ]
