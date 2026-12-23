@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-23",
   "window_start": "2026-12-22T13:50:00Z",
-  "window_end": "2026-12-23T05:57:27Z",
+  "window_end": "2026-12-23T09:57:40Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -16,7 +16,7 @@
       35575,
       35571
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "market_structure_policy": [
@@ -32,7 +32,7 @@
         "supporting_news_ids": [
           35580
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "deals_control": [
@@ -55,26 +55,12 @@
           35550,
           35557
         ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "DNET shares change hands in a Rp723.6 billion negotiated transaction",
-        "headline": "DNET shares change hands in Rp723.6 billion negotiated transaction",
-        "blurb": "Indoritel’s negotiated trade covered 749.9 thousand lots at an average Rp9,650 per share. Ina Sekuritas Indonesia sold, while Ina Sekuritas and Net Sekuritas bought 522.6 thousand and 219.4 thousand lots, respectively. No official explanation has been issued.",
-        "tickers": [
-          "DNET.JK"
-        ],
-        "supporting_news_ids": [
-          35554
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_05",
+        "id": "cur_04",
         "slot": "story",
         "event": "Kiwoom raises PTBA’s price target to Rp4,000",
         "headline": "Kiwoom raises PTBA target to Rp4,000",
@@ -85,12 +71,12 @@
         "supporting_news_ids": [
           35559
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_06",
+        "id": "cur_05",
         "slot": "story",
         "event": "BINA raises Rp750 billion through a private placement",
         "headline": "BINA raises Rp750 billion through private placement",
@@ -101,13 +87,42 @@
         "supporting_news_ids": [
           35541
         ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "Adhi Karya proposes reallocating remaining rights issue funds at extraordinary meeting",
+        "headline": "ADHI proposes reallocating Rp378.69 billion in rights issue funds",
+        "blurb": "The unused 14.2% would move from capital deposits in investment entities to working capital for carry-over projects. ADHI also seeks to extend the funds’ use deadline to the second quarter of 2027, with shareholders set to consider the proposal at an extraordinary meeting on 28 December.",
+        "tickers": [
+          "ADHI.JK"
+        ],
+        "supporting_news_ids": [
+          35566,
+          35551
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ]
   },
   "flash": [
     {
       "id": "cur_07",
+      "slot": "flash",
+      "event": "DNET shares change hands in a Rp723.6 billion negotiated transaction",
+      "headline": "DNET shares change hands in Rp723.6 billion negotiated transaction",
+      "blurb": null,
+      "tickers": [
+        "DNET.JK"
+      ],
+      "supporting_news_ids": [
+        35554
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_08",
       "slot": "flash",
       "event": "ITMA subsidiary joins a Rp315.3 billion power-plant rental contract",
       "headline": "PT Sumber Energi Andalan Tbk (ITMA) Secures Rp 315.3 Billion Gas Power Plant Rental Contract Through Subsidiary",
@@ -118,10 +133,10 @@
       "supporting_news_ids": [
         35560
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_08",
+      "id": "cur_09",
       "slot": "flash",
       "event": "BRI transfers its sharia insurance portfolio to Jasindo Syariah",
       "headline": "BRI (BBRI) Transfers Its Sharia General Insurance Portfolio to Jasindo",
@@ -133,10 +148,10 @@
       "supporting_news_ids": [
         35579
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_09",
+      "id": "cur_10",
       "slot": "flash",
       "event": "IDX sanctions over suspected manipulation in FUJI, CASA, and NSSS trading",
       "headline": "IDX flags suspected manipulation in shares of Fuji Finance Indonesia (FUJI) and two other issuers",
@@ -150,10 +165,10 @@
         35569,
         35553
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_11",
       "slot": "flash",
       "event": "Unilever Indonesia schedules an EGM on food-business sale and board changes",
       "headline": "PT Unilever Indonesia Tbk (UNVR) to Hold Extraordinary Shareholders Meeting in Early 2027 on Food Business Divestment and Board Reshuffle",
@@ -164,10 +179,10 @@
       "supporting_news_ids": [
         35565
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_12",
       "slot": "flash",
       "event": "Indominco Mandiri seeks extension of its coal-mining concession",
       "headline": "ITMG's Subsidiary Indominco Mandiri Coal Mining Contract to Expire in March 2028",
@@ -178,10 +193,10 @@
       "supporting_news_ids": [
         35552
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_13",
       "slot": "flash",
       "event": "TOWR schedules a Rp449.75 billion interim dividend payment",
       "headline": "PT Sarana Menara Nusantara Tbk (TOWR) to Pay Rp 449.75 Billion Interim Dividend, Benefiting Djarum Group Shareholders",
@@ -192,10 +207,10 @@
       "supporting_news_ids": [
         35558
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_13",
+      "id": "cur_14",
       "slot": "flash",
       "event": "IBST approves a Rp150 billion interim dividend",
       "headline": "Inti Bangun Sejahtera (IBST) declares a Rp150 billion interim dividend",
@@ -207,10 +222,10 @@
         35573,
         35563
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_15",
       "slot": "flash",
       "event": "Pukul Rata Kanan launches a voluntary tender offer for TRUK shares",
       "headline": "Guna Timur Raya (TRUK) receives a voluntary tender offer for up to 65.25 million shares at Rp740 each",
@@ -222,22 +237,7 @@
         35576,
         35572
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_15",
-      "slot": "flash",
-      "event": "ADHI proposes redirecting remaining rights-issue funds to working capital",
-      "headline": "Adhi Karya (ADHI.JK) proposes redirecting Rp378.69 billion of rights issue funds to project working capital",
-      "blurb": null,
-      "tickers": [
-        "ADHI.JK"
-      ],
-      "supporting_news_ids": [
-        35566,
-        35551
-      ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_16",
@@ -251,7 +251,7 @@
       "supporting_news_ids": [
         35577
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_17",
@@ -279,7 +279,7 @@
       "supporting_news_ids": [
         35562
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_19",
@@ -291,7 +291,7 @@
       "supporting_news_ids": [
         35567
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
       "id": "cur_20",
@@ -303,72 +303,8 @@
       "supporting_news_ids": [
         35581
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2026-12-28",
-      "timing_label": "28 Dec",
-      "title": "ADHI shareholders vote on redirecting Rp378,693,209,681 in rights proceeds",
-      "tickers": [
-        "ADHI.JK"
-      ],
-      "supporting_news_ids": [
-        35566,
-        35551
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2026-12-28",
-      "timing_label": "28 Dec",
-      "title": "TRUK voluntary tender offer opens at Rp740 a share, until 29 Jan",
-      "tickers": [
-        "TRUK.JK"
-      ],
-      "supporting_news_ids": [
-        35576,
-        35572
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-01-06",
-      "timing_label": "6 Jan 2027",
-      "title": "IBST cum-dividend (regular market) for its Rp111.04 interim dividend",
-      "tickers": [
-        "IBST.JK"
-      ],
-      "supporting_news_ids": [
-        35573,
-        35563
-      ]
-    },
-    {
-      "id": "wtw_04",
-      "sort_date": "2027-01-29",
-      "timing_label": "29 Jan 2027",
-      "title": "UNVR shareholders vote on Rp20.5 trillion food-business sale and board changes",
-      "tickers": [
-        "UNVR.JK"
-      ],
-      "supporting_news_ids": [
-        35565
-      ]
-    },
-    {
-      "id": "wtw_05",
-      "sort_date": "2028-03-31",
-      "timing_label": "Mar 2028",
-      "title": "ITMG's Indominco Mandiri mining contract expires",
-      "tickers": [
-        "ITMG.JK"
-      ],
-      "supporting_news_ids": [
-        35552
-      ]
-    }
-  ]
+  "what_to_watch": []
 }
