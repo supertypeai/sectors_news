@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-24",
   "window_start": "2026-12-23T13:50:00Z",
-  "window_end": "2026-12-24T05:57:59Z",
+  "window_end": "2026-12-24T09:58:05Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -12,12 +12,24 @@
     "supporting_news_ids": [
       35634
     ],
-    "copy_decision": "rewritten: moved from flash to lead"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "market_structure_policy": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "Indonesia approves zero palm oil export levy under IEU-CEPA quota scheme",
+        "headline": "Indonesia approves Rp0 palm oil export levy under EU quota scheme",
+        "blurb": "The 2027 scheme covers 1.9 million MT of CPO and derivatives and 140,000 MT of CPKO and derivatives, with quotas rising 3% annually through year 10. It avoids otherwise applicable 9-18% tariffs worth around Rp5 trillion and takes effect on 1 January 2027, pending a regulation amendment targeted before then.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35646
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_03",
         "slot": "story",
         "event": "BEI investigates suspected coordinated trading in NSSS, CASA, and FUJI",
         "headline": "BEI refers suspected coordinated trading in three stocks, NSSS, CASA and FUJI, to OJK",
@@ -30,12 +42,12 @@
         "supporting_news_ids": [
           35630
         ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "deals_control": [
       {
-        "id": "cur_03",
+        "id": "cur_04",
         "slot": "story",
         "event": "WIFI subsidiary converts receivables into controlling stake in Telemedia Komunikasi Pratama",
         "headline": "WIFI subsidiary converts Rp5.89 trillion in receivables into 87.2% Telemedia stake",
@@ -49,7 +61,22 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_04",
+        "id": "cur_05",
+        "slot": "story",
+        "event": "BNI agrees to acquire 67% of BRI Danareksa Sekuritas from BRI",
+        "headline": "BBNI agrees to acquire 67% of BRI Danareksa Sekuritas for Rp770.5 billion",
+        "blurb": "BNI signed a conditional share purchase agreement with BRI on 18 December for 402 million shares. The deal requires preliminary conditions, including regulatory approvals, before the securities firm becomes controlled by BNI.",
+        "tickers": [
+          "BBNI.JK",
+          "BBRI.JK"
+        ],
+        "supporting_news_ids": [
+          35648
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_06",
         "slot": "story",
         "event": "Edwin Soeryadjaya buys additional SRTG shares",
         "headline": "Edwin Soeryadjaya buys Rp122.03 billion of additional SRTG shares",
@@ -63,7 +90,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_05",
+        "id": "cur_07",
         "slot": "story",
         "event": "AVIA increases its stake in Dextone Lemindo through a capital injection",
         "headline": "AVIA raises Dextone Lemindo stake to 37.5% with Rp553.36 billion injection",
@@ -75,25 +102,11 @@
           35632
         ],
         "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_06",
-        "slot": "story",
-        "event": "WIKA sells its entire stake in Batam International Airport operator",
-        "headline": "WIKA sells 13.91% stake in Batam airport operator for Rp119.09 billion",
-        "blurb": "Wijaya Karya sold 70.76 million shares to AP Indonesia for Rp76.28 billion and 39.71 million shares to IIAC for Rp42.81 billion. AP Indonesia now owns 65% of Bandara Internasional Batam, while IIAC holds 35%; WIKA said the sale aims to improve its financial performance and liquidity and fulfill its creditor restructuring agreement.",
-        "tickers": [
-          "WIKA.JK"
-        ],
-        "supporting_news_ids": [
-          35642
-        ],
-        "copy_decision": "new story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_07",
+        "id": "cur_08",
         "slot": "story",
         "event": "Dian Swastatika reports higher nine-month 2026 net profit",
         "headline": "DSSA reports 28.41% rise in nine-month net profit to USD227.6 million",
@@ -107,7 +120,21 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_08",
+        "id": "cur_09",
+        "slot": "story",
+        "event": "Analysts maintain Buy ratings on ANTM as KB Valbury raises target price",
+        "headline": "KB Valbury raises ANTM target to Rp4,100 as analysts maintain Buy ratings",
+        "blurb": "Antam has 30 Buy ratings and no Hold or Sell calls. BRI Danareksa, Citi and Mandiri Sekuritas retain Rp4,000 targets, while Bloomberg consensus is Rp4,096 over 12 months, implying up to 61.9% upside from Rp2,530.",
+        "tickers": [
+          "ANTM.JK"
+        ],
+        "supporting_news_ids": [
+          35645
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_10",
         "slot": "story",
         "event": "AEP Pinago reports nine-month profit and sets 2027 growth targets",
         "headline": "PNGO reports Rp273.41 billion nine-month profit, targets 13.47% CPO growth in 2027",
@@ -123,7 +150,7 @@
     ],
     "macro_flows": [
       {
-        "id": "cur_09",
+        "id": "cur_11",
         "slot": "story",
         "event": "Bank Indonesia raises the BI Rate to 6.25 percent",
         "headline": "Bank Indonesia raises BI Rate to 6.25%",
@@ -138,7 +165,22 @@
   },
   "flash": [
     {
-      "id": "cur_10",
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "WIKA sells its entire stake in Batam International Airport operator",
+      "headline": "Wijaya Karya (WIKA.JK) sold its 13.91% stake in Batam airport operator BIB for Rp 119,086,239,580",
+      "blurb": null,
+      "tickers": [
+        "WIKA.JK"
+      ],
+      "supporting_news_ids": [
+        35647,
+        35642
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The share transfer became effective on 21 December 2026."
+    },
+    {
+      "id": "cur_13",
       "slot": "flash",
       "event": "PGEO and PLN sign agreements for 45 MW geothermal projects",
       "headline": "PT Pertamina Geothermal Energy Tbk (PGEO) and PLN Sign Power Purchase Agreements for 45 MW Geothermal Projects at Ulubelu and Lahendong",
@@ -149,22 +191,10 @@
       "supporting_news_ids": [
         35643
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_11",
-      "slot": "flash",
-      "event": "OJK targets issuing a business license for Asuransi Jiwa Syariah Indonesia",
-      "headline": "OJK Targets License for PT Asuransi Jiwa Syariah Indonesia (AJSI) to Be Issued by End of 2026",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        35633
-      ],
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_14",
       "slot": "flash",
       "event": "Rata Kanan Capital launches a voluntary tender offer for TRUK",
       "headline": "Gabriel Rey's Rata Kanan Capital Launches Voluntary Tender Offer to Become New Controller of PT Guna Timur Raya Tbk (TRUK)",
@@ -177,7 +207,72 @@
         35636
       ],
       "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "OJK targets issuing a business license for Asuransi Jiwa Syariah Indonesia",
+      "headline": "OJK Targets License for PT Asuransi Jiwa Syariah Indonesia (AJSI) to Be Issued by End of 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35633
+      ],
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": []
+  "what_to_watch": [
+    {
+      "id": "wtw_01",
+      "sort_date": "2026-12-28",
+      "timing_label": "28 Dec",
+      "title": "SRTG regular-market cum-dividend date for its Rp147.47-per-share final dividend",
+      "tickers": [
+        "SRTG.JK"
+      ],
+      "supporting_news_ids": [
+        35638
+      ]
+    },
+    {
+      "id": "wtw_02",
+      "sort_date": "2026-12-31",
+      "timing_label": "By 31 Dec",
+      "title": "OJK targets AJSI sharia life insurance license issuance",
+      "tickers": [],
+      "supporting_news_ids": [
+        35633
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2027-01-01",
+      "timing_label": "1 Jan 2027",
+      "title": "Indonesia's palm-oil export levy exemption for EU quota shipments takes effect",
+      "tickers": [],
+      "supporting_news_ids": [
+        35646
+      ]
+    },
+    {
+      "id": "wtw_04",
+      "sort_date": "2027-03-31",
+      "timing_label": "31 Mar 2027",
+      "title": "IDX-listed companies face first-phase minimum free-float deadline",
+      "tickers": [],
+      "supporting_news_ids": [
+        35634
+      ]
+    },
+    {
+      "id": "wtw_05",
+      "sort_date": "2027-06-30",
+      "timing_label": "By 30 Jun 2027",
+      "title": "MSCI decision on Indonesia's market classification",
+      "tickers": [],
+      "supporting_news_ids": [
+        35634
+      ]
+    }
+  ]
 }
