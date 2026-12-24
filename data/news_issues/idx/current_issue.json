@@ -1,27 +1,41 @@
 {
   "issue_date": "2026-12-24",
   "window_start": "2026-12-23T13:50:00Z",
-  "window_end": "2026-12-24T01:47:55Z",
+  "window_end": "2026-12-24T05:57:59Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "IDX investigates suspected stock manipulation involving NSSS, CASA, and FUJI",
-    "headline": "IDX refers suspected manipulation in NSSS, CASA and FUJI to OJK",
-    "blurb": "The Indonesia Stock Exchange uncovered suspected manipulation through coordinated trading and/or pre-arranged trades involving Nusantara Sawit Sejahtera, Capital Financial Indonesia and Fuji Finance, and referred the case to the Financial Services Authority. The suspected scheme implicated Samuel Sekuritas, KB Valbury Sekuritas and Pacific Sekuritas.",
-    "tickers": [
-      "NSSS.JK",
-      "CASA.JK",
-      "FUJI.JK"
-    ],
+    "event": "IDX-listed companies face March 2027 minimum free-float deadline",
+    "headline": "84 IDX-listed companies face March 2027 free-float deadline",
+    "blurb": "The reform raises the minimum free float from 7.5% to 15%, requiring 84 companies with market capitalizations of at least Rp5 trillion to meet the first phase by 31 March 2027. September 2026 data show 21 must reach 15% by then, while 63 must reach 12.5% by March 2027 and 15% by March 2028. OJK is preparing rules to facilitate private placements, rights issues and employee stock ownership programs.",
+    "tickers": [],
     "supporting_news_ids": [
-      35630
+      35634
     ],
-    "copy_decision": "new story"
+    "copy_decision": "rewritten: moved from flash to lead"
   },
   "sections": {
-    "deals_control": [
+    "market_structure_policy": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "BEI investigates suspected coordinated trading in NSSS, CASA, and FUJI",
+        "headline": "BEI refers suspected coordinated trading in three stocks, NSSS, CASA and FUJI, to OJK",
+        "blurb": "Samuel Sekuritas bought over 466 million NSSS shares at Rp560 each on 21 December, raising its voting rights from 40.21% to 42.17%. KB Valbury Sekuritas and Pacific Sekuritas were also implicated in the case.",
+        "tickers": [
+          "NSSS.JK",
+          "CASA.JK",
+          "FUJI.JK"
+        ],
+        "supporting_news_ids": [
+          35630
+        ],
+        "copy_decision": "rewritten: moved from lead to story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_03",
         "slot": "story",
         "event": "WIFI subsidiary converts receivables into controlling stake in Telemedia Komunikasi Pratama",
         "headline": "WIFI subsidiary converts Rp5.89 trillion in receivables into 87.2% Telemedia stake",
@@ -32,10 +46,10 @@
         "supporting_news_ids": [
           35631
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_03",
+        "id": "cur_04",
         "slot": "story",
         "event": "Edwin Soeryadjaya buys additional SRTG shares",
         "headline": "Edwin Soeryadjaya buys Rp122.03 billion of additional SRTG shares",
@@ -46,10 +60,10 @@
         "supporting_news_ids": [
           35638
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_04",
+        "id": "cur_05",
         "slot": "story",
         "event": "AVIA increases its stake in Dextone Lemindo through a capital injection",
         "headline": "AVIA raises Dextone Lemindo stake to 37.5% with Rp553.36 billion injection",
@@ -60,12 +74,26 @@
         "supporting_news_ids": [
           35632
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "WIKA sells its entire stake in Batam International Airport operator",
+        "headline": "WIKA sells 13.91% stake in Batam airport operator for Rp119.09 billion",
+        "blurb": "Wijaya Karya sold 70.76 million shares to AP Indonesia for Rp76.28 billion and 39.71 million shares to IIAC for Rp42.81 billion. AP Indonesia now owns 65% of Bandara Internasional Batam, while IIAC holds 35%; WIKA said the sale aims to improve its financial performance and liquidity and fulfill its creditor restructuring agreement.",
+        "tickers": [
+          "WIKA.JK"
+        ],
+        "supporting_news_ids": [
+          35642
+        ],
         "copy_decision": "new story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_05",
+        "id": "cur_07",
         "slot": "story",
         "event": "Dian Swastatika reports higher nine-month 2026 net profit",
         "headline": "DSSA reports 28.41% rise in nine-month net profit to USD227.6 million",
@@ -76,10 +104,10 @@
         "supporting_news_ids": [
           35639
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_06",
+        "id": "cur_08",
         "slot": "story",
         "event": "AEP Pinago reports nine-month profit and sets 2027 growth targets",
         "headline": "PNGO reports Rp273.41 billion nine-month profit, targets 13.47% CPO growth in 2027",
@@ -90,12 +118,12 @@
         "supporting_news_ids": [
           35640
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "macro_flows": [
       {
-        "id": "cur_07",
+        "id": "cur_09",
         "slot": "story",
         "event": "Bank Indonesia raises the BI Rate to 6.25 percent",
         "headline": "Bank Indonesia raises BI Rate to 6.25%",
@@ -104,25 +132,39 @@
         "supporting_news_ids": [
           35641
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_08",
+      "id": "cur_10",
       "slot": "flash",
-      "event": "IDX-listed companies face the March 2027 minimum free-float deadline",
-      "headline": "84 Major IDX-Listed Companies Race to Meet March 2027 Free Float Deadline",
+      "event": "PGEO and PLN sign agreements for 45 MW geothermal projects",
+      "headline": "PT Pertamina Geothermal Energy Tbk (PGEO) and PLN Sign Power Purchase Agreements for 45 MW Geothermal Projects at Ulubelu and Lahendong",
       "blurb": null,
-      "tickers": [],
+      "tickers": [
+        "PGEO.JK"
+      ],
       "supporting_news_ids": [
-        35634
+        35643
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_09",
+      "id": "cur_11",
+      "slot": "flash",
+      "event": "OJK targets issuing a business license for Asuransi Jiwa Syariah Indonesia",
+      "headline": "OJK Targets License for PT Asuransi Jiwa Syariah Indonesia (AJSI) to Be Issued by End of 2026",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35633
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_12",
       "slot": "flash",
       "event": "Rata Kanan Capital launches a voluntary tender offer for TRUK",
       "headline": "Gabriel Rey's Rata Kanan Capital Launches Voluntary Tender Offer to Become New Controller of PT Guna Timur Raya Tbk (TRUK)",
@@ -134,63 +176,8 @@
       "supporting_news_ids": [
         35636
       ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_10",
-      "slot": "flash",
-      "event": "OJK targets issuing a business license for Asuransi Jiwa Syariah Indonesia",
-      "headline": "OJK Targets License for PT Asuransi Jiwa Syariah Indonesia (AJSI) to Be Issued by End of 2026",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        35633
-      ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2026-12-28",
-      "timing_label": "28 Dec",
-      "title": "SRTG cum-dividend (regular market) for its Rp147.47 final cash dividend",
-      "tickers": [
-        "SRTG.JK"
-      ],
-      "supporting_news_ids": [
-        35638
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2026-12-31",
-      "timing_label": "By 31 Dec",
-      "title": "OJK targets new sharia insurer license issuance",
-      "tickers": [],
-      "supporting_news_ids": [
-        35633
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-03-31",
-      "timing_label": "31 Mar 2027",
-      "title": "IDX-listed companies face first minimum free-float deadline",
-      "tickers": [],
-      "supporting_news_ids": [
-        35634
-      ]
-    },
-    {
-      "id": "wtw_04",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "MSCI expected to decide Indonesia's market classification",
-      "tickers": [],
-      "supporting_news_ids": [
-        35634
-      ]
-    }
-  ]
+  "what_to_watch": []
 }
