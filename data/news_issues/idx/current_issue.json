@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-25",
   "window_start": "2026-12-24T13:50:00Z",
-  "window_end": "2026-12-25T01:47:45Z",
+  "window_end": "2026-12-25T05:58:09Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -14,7 +14,7 @@
     "supporting_news_ids": [
       35653
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "earnings_guidance": [
@@ -30,22 +30,95 @@
         "supporting_news_ids": [
           35654
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Apexindo reports higher third-quarter net profit",
+        "headline": "APEX reports third-quarter net profit up 234.87% to USD5.09 million",
+        "blurb": "Apexindo's accumulated revenue fell 31.4% to USD43.71 million, while direct expenses narrowed to USD30.59 million from USD47.01 million. Gross profit was USD13.12 million.",
+        "tickers": [
+          "APEX.JK"
+        ],
+        "supporting_news_ids": [
+          35658
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Menteng Heritage Realty reports lower revenue and wider net loss",
+        "headline": "HRME revenue falls 12.23% as Q3 net loss widens 177.36% to Rp15.81 billion",
+        "blurb": "Menteng Heritage Realty posted revenue of Rp65.06 billion as of 30 September, down from Rp74.15 billion a year earlier as shipping services declined. Hotel revenue rose to Rp58.90 billion from Rp56.94 billion, while gross profit fell 25.96% to Rp32.06 billion.",
+        "tickers": [
+          "HRME.JK"
+        ],
+        "supporting_news_ids": [
+          35659
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "macro_flows": [
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "Bank Indonesia raises BI Rate to 6.25% and signals possible further hikes",
+        "headline": "Bank Indonesia raises BI Rate to 6.25% and signals further hikes",
+        "blurb": "Samuel Sekuritas expects BI to raise rates by up to 100 bps in 2027 if rupiah depreciation persists or MSCI-related outflows occur. The 25-basis-point December hike brought BI’s total increases in 2026 to 150 bps.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35656
+        ],
         "copy_decision": "new story"
       }
     ]
   },
-  "flash": [],
+  "flash": [
+    {
+      "id": "cur_06",
+      "slot": "flash",
+      "event": "BRI interim dividend announcement and analyst response",
+      "headline": "Analysts Recommend Buying PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) Shares After Rp21.09 Trillion Interim Dividend Announcement",
+      "blurb": null,
+      "tickers": [
+        "BBRI.JK"
+      ],
+      "supporting_news_ids": [
+        35655
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "BNI agrees to acquire 67% of BRI Danareksa Sekuritas",
+      "headline": "PT Bank Negara Indonesia Tbk (BBNI) to Acquire 67% of PT BRI Danareksa Sekuritas from PT Bank Rakyat Indonesia Tbk (BBRI) for Rp 770.5 Billion",
+      "blurb": null,
+      "tickers": [
+        "BBNI.JK",
+        "BBRI.JK"
+      ],
+      "supporting_news_ids": [
+        35657
+      ],
+      "copy_decision": "new story"
+    }
+  ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-06-21",
-      "timing_label": "By 21 Jun 2027",
-      "title": "BIPI deadline to complete SBG stake sale to BMB",
+      "sort_date": "2026-12-31",
+      "timing_label": "31 Dec",
+      "title": "BBRI subsidiary deadline to meet sharia insurance spin-off obligations",
       "tickers": [
-        "BIPI.JK"
+        "BBNI.JK",
+        "BBRI.JK"
       ],
       "supporting_news_ids": [
-        35653
+        35657
       ]
     }
   ]
