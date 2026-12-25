@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-25",
   "window_start": "2026-12-24T13:50:00Z",
-  "window_end": "2026-12-25T09:57:50Z",
+  "window_end": "2026-12-25T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -15,7 +15,7 @@
     "supporting_news_ids": [
       35663
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "deals_control": [
@@ -31,28 +31,57 @@
         "supporting_news_ids": [
           35653
         ],
-        "copy_decision": "rewritten: moved from lead to story"
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Avia Avian raises its stake in Dextone Lemindo to 37.5%",
+        "headline": "AVIA raises its Dextone Lemindo stake to 37.5%",
+        "blurb": "Avian Brands invested Rp553.36 billion through a purchase of new shares, up from a 16.67% holding. It has distributed Dextone products through its nationwide network since May 2025, as the companies seek to combine Dextone’s brand strength with Avian Brands’ distribution reach.",
+        "tickers": [
+          "AVIA.JK"
+        ],
+        "supporting_news_ids": [
+          35665
+        ],
+        "copy_decision": "new story"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_03",
+        "id": "cur_04",
         "slot": "story",
-        "event": "Adhi Karya obtains Rp1 trillion liquidity support from Danantara Asset Management",
-        "headline": "ADHI obtains Rp1 trillion liquidity support from Danantara",
-        "blurb": "Adhi Karya's facility from Danantara Asset Management backs guarantees provided by state-owned banks and equals 30.42% of its equity. Signed on 22 December, it will support working capital and new infrastructure projects during the company's financial restructuring.",
+        "event": "Danantara provides ADHI Rp1 trillion liquidity support guarantee",
+        "headline": "Danantara provides ADHI Rp1 trillion liquidity support guarantee",
+        "blurb": "The guarantee covers bank guarantee facilities from Himbara banks and is intended to support working capital and project bids during Adhi Karya’s financial restructuring. Adhi Karya projects the facility will generate Rp6.56 trillion in additional revenue over 2027-2029. The parties signed the agreement on 22 December.",
         "tickers": [
           "ADHI.JK"
         ],
         "supporting_news_ids": [
+          35667,
           35661
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: ADHI projects the facility will generate additional revenue of Rp6.56 trillion over 2027–2029."
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "United Tractors executes December share buyback",
+        "headline": "UNTR buys back 4.76 million shares in December",
+        "blurb": "United Tractors spent an estimated Rp115.99 billion across 15 transactions from 1 to 21 December. The purchases are part of its internally funded, up-to-Rp2 trillion buyback program, which runs through 31 December.",
+        "tickers": [
+          "UNTR.JK"
+        ],
+        "supporting_news_ids": [
+          35666
         ],
         "copy_decision": "new story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_04",
+        "id": "cur_06",
         "slot": "story",
         "event": "Alfamart operator prepares Rp6–6.5 trillion capex for 2027 expansion",
         "headline": "AMRT prepares Rp6–6.5 trillion in 2027 capex",
@@ -63,10 +92,10 @@
         "supporting_news_ids": [
           35660
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_05",
+        "id": "cur_07",
         "slot": "story",
         "event": "Kiwoom Sekuritas issues a new price target for INCO",
         "headline": "Kiwoom sets new INCO price target as limonite sales are projected at 28 million wmt",
@@ -80,7 +109,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_06",
+        "id": "cur_08",
         "slot": "story",
         "event": "Apexindo reports higher third-quarter net profit",
         "headline": "APEX reports third-quarter net profit up 234.87% to USD5.09 million",
@@ -94,7 +123,7 @@
         "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_07",
+        "id": "cur_09",
         "slot": "story",
         "event": "Menteng Heritage Realty reports lower revenue and wider net loss",
         "headline": "HRME revenue falls 12.23% as Q3 net loss widens 177.36% to Rp15.81 billion",
@@ -111,7 +140,7 @@
   },
   "flash": [
     {
-      "id": "cur_08",
+      "id": "cur_10",
       "slot": "flash",
       "event": "BRI interim dividend announcement and analyst response",
       "headline": "Analysts Recommend Buying PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) Shares After Rp21.09 Trillion Interim Dividend Announcement",
@@ -125,7 +154,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_09",
+      "id": "cur_11",
       "slot": "flash",
       "event": "BNI agrees to acquire 67% of BRI Danareksa Sekuritas",
       "headline": "PT Bank Negara Indonesia Tbk (BBNI) to Acquire 67% of PT BRI Danareksa Sekuritas from PT Bank Rakyat Indonesia Tbk (BBRI) for Rp 770.5 Billion",
@@ -140,7 +169,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_12",
       "slot": "flash",
       "event": "Dian Swastatika Sentosa reports nine-month 2026 financial results",
       "headline": "PT Dian Swastatika Sentosa Tbk (DSSA) Posts 41.32% Revenue Growth and 28.42% Net Profit Rise Through September 2026",
@@ -151,10 +180,10 @@
       "supporting_news_ids": [
         35662
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_13",
       "slot": "flash",
       "event": "Waskita Karya restructuring advances with a focus on asset restructuring",
       "headline": "BP BUMN and Danantara Advance Restructuring of PT Waskita Karya (Persero) Tbk with Focus on Asset Restructuring",
@@ -165,10 +194,10 @@
       "supporting_news_ids": [
         35664
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_14",
       "slot": "flash",
       "event": "Bank Indonesia raises BI Rate to 6.25% and signals possible further hikes",
       "headline": "Bank Indonesia raises BI Rate to 6.25% and signals further hikes",
@@ -177,20 +206,21 @@
       "supporting_news_ids": [
         35656
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-06-21",
-      "timing_label": "21 Jun 2027",
-      "title": "BIPI deadline to complete sale of 99.90% of SBG to BMB",
+      "sort_date": "2026-12-31",
+      "timing_label": "By 31 Dec",
+      "title": "BBRI subsidiary’s sharia spin-off compliance deadline",
       "tickers": [
-        "BIPI.JK"
+        "BBNI.JK",
+        "BBRI.JK"
       ],
       "supporting_news_ids": [
-        35653
+        35657
       ]
     }
   ]
