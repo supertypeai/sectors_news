@@ -3,7 +3,7 @@
         "source": "BusinessTimesSG",
         "date": "20261225",
         "articles_found": 1,
-        "duration_minutes": 0.04038186950298647,
+        "duration_minutes": 0.03687470812971393,
         "requests": 4,
         "successful_requests": 4,
         "failed_requests": 0,
@@ -19,7 +19,7 @@
         "source": "StraitsTimes",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.006360214482992887,
+        "duration_minutes": 0.0060456760538121065,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -29,8 +29,8 @@
     {
         "source": "ChannelNewsAsiaSG",
         "date": "20261225",
-        "articles_found": 4,
-        "duration_minutes": 0.00564298159442842,
+        "articles_found": 6,
+        "duration_minutes": 0.005490619378785293,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -41,7 +41,7 @@
         "source": "SBRSG",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.1096444397388647,
+        "duration_minutes": 0.2097338422201574,
         "requests": 16,
         "successful_requests": 16,
         "failed_requests": 0,
@@ -69,7 +69,7 @@
         "source": "AsiaNews",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.025454983798166117,
+        "duration_minutes": 0.025856965656081834,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -82,7 +82,7 @@
         "source": "EdgeProp",
         "date": "20261225",
         "articles_found": 3,
-        "duration_minutes": 0.07918922166960934,
+        "duration_minutes": 0.08072684779763221,
         "requests": 5,
         "successful_requests": 5,
         "failed_requests": 0,
@@ -99,7 +99,7 @@
         "source": "NextInsight",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.0149760236342748,
+        "duration_minutes": 0.011420102060462038,
         "requests": 2,
         "successful_requests": 2,
         "failed_requests": 0,
@@ -113,7 +113,7 @@
         "source": "TheSmartInvestor",
         "date": "20261225",
         "articles_found": 1,
-        "duration_minutes": 0.027456436399370433,
+        "duration_minutes": 0.025047482177615165,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -123,42 +123,83 @@
     {
         "source": "TheEdgeSingapore",
         "date": "20261225",
-        "articles_found": 1,
-        "duration_minutes": 0.025117397137607137,
-        "requests": 3,
-        "successful_requests": 3,
-        "failed_requests": 0,
+        "articles_found": 0,
+        "duration_minutes": 1.1061617910085866,
+        "requests": 1,
+        "successful_requests": 0,
+        "failed_requests": 1,
         "http_statuses": [
-            200,
-            200,
-            200
+            502
         ],
-        "failures": []
+        "failures": [
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/section/news/1",
+                "status": 502,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 502"
+            }
+        ]
     },
     {
         "source": "TheEdgeReits",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.08858573623001575,
+        "duration_minutes": 4.390260348670806,
         "requests": 7,
-        "successful_requests": 7,
-        "failed_requests": 0,
+        "successful_requests": 2,
+        "failed_requests": 5,
         "http_statuses": [
             200,
+            502,
+            503,
+            504,
             200,
-            200,
-            200,
-            200,
-            200,
-            200
+            404
         ],
-        "failures": []
+        "failures": [
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/editors-note",
+                "status": 502,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 502"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/elite-uk-reit-sterling-case-income-98-yield-and-growth",
+                "status": 503,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 503"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/careit-delivers-stellar-first-year-report-card-living-sector-assets-gain",
+                "status": null,
+                "reason": "Timeout",
+                "message": "Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+            },
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/oue-reit-moves-close-value-gap-ceo-han-sees-exciting-inflexion-point",
+                "status": 504,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 504"
+            },
+            {
+                "stage": "fetch",
+                "url": "https://www.theedgesingapore.com/capital/reits-report-2026/digital-core-reit-recycles-capital-unlock-next-phase-growth",
+                "status": 404,
+                "reason": "HTTPStatusError",
+                "message": "Received status code 404"
+            }
+        ]
     },
     {
         "source": "SGXMarketUpdates",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.02147559371466438,
+        "duration_minutes": 0.02412641211412847,
         "requests": 0,
         "successful_requests": 0,
         "failed_requests": 0,
@@ -169,7 +210,7 @@
         "source": "SmallCapAsia",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.006770553796862562,
+        "duration_minutes": 0.002955813736965259,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
@@ -182,7 +223,7 @@
         "source": "ZaobaoSG",
         "date": "20261225",
         "articles_found": 0,
-        "duration_minutes": 0.006442367440710465,
+        "duration_minutes": 0.03063112615297238,
         "requests": 1,
         "successful_requests": 1,
         "failed_requests": 0,
