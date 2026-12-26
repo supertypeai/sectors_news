@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-26",
   "window_start": "2026-12-25T13:50:00Z",
-  "window_end": "2026-12-26T05:57:50Z",
+  "window_end": "2026-12-26T09:58:31Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -45,12 +45,26 @@
         "supporting_news_ids": [
           35676
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "ECII discloses plan to sell treasury shares",
+        "headline": "ECII plans to sell or transfer up to 119.45 million treasury shares",
+        "blurb": "Electronic City shares gained 59.41% over the week, rising 35% on 22 December and 19.26% on 23 December. The company plans to sell or transfer all or part of the shares, equal to about 8.95% of shares outstanding, through BCA Sekuritas from 30 December to 31 March 2027.",
+        "tickers": [
+          "ECII.JK"
+        ],
+        "supporting_news_ids": [
+          35674
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "deals_control": [
       {
-        "id": "cur_04",
+        "id": "cur_05",
         "slot": "story",
         "event": "PRK announces voluntary tender offer for TRUK shares",
         "headline": "PRK announces voluntary tender offer for up to 15% of TRUK at Rp740 a share",
@@ -63,14 +77,28 @@
         ],
         "copy_decision": "kept: same articles"
       }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "OJK restricts Nasional Re business activity over solvency and equity shortfalls",
+        "headline": "OJK bars Nasional Re from new business with solvency ratio at -189.90%",
+        "blurb": "The restriction took effect on 21 December and covers conventional and sharia operations until the causes are resolved. Nasional Re remains obligated to fulfill existing reinsurance agreements; its solvency level was negative Rp1.88 trillion as of November 2026.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35673
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
+      "id": "cur_07",
       "slot": "flash",
-      "event": "Indonesian capital market authorities roll out reforms after MSCI scrutiny",
-      "headline": "Indonesia's Capital Market Overhaul After MSCI Scrutiny: Eight Reform Actions, Leadership Resignations, and Record Fines",
+      "event": "Indonesian capital-market reforms and leadership changes after MSCI scrutiny",
+      "headline": "Indonesia's capital market overhaul includes Rp 2.1 trillion in fines and leadership changes.",
       "blurb": null,
       "tickers": [
         "DSSA.JK",
@@ -85,12 +113,27 @@
         "POLL.JK"
       ],
       "supporting_news_ids": [
+        35681,
         35678
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: OJK imposed fines totaling Rp2.1 trillion."
+    },
+    {
+      "id": "cur_08",
+      "slot": "flash",
+      "event": "AVIA increases ownership in Dextone Lemindo to 37.5%",
+      "headline": "PT Avia Avian Tbk (AVIA) Adds Rp 553.36 Billion Investment in PT Dextone Lemindo, Raising Ownership to 37.5%",
+      "blurb": null,
+      "tickers": [
+        "AVIA.JK"
+      ],
+      "supporting_news_ids": [
+        35680
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
       "event": "Danantara provides ADHI Rp1 trillion bank guarantee support facility",
       "headline": "PT Adhi Karya Tbk (ADHI) Secures Rp 1 Trillion Bank Guarantee Support Facility from Danantara Asset Management",
@@ -101,24 +144,10 @@
       "supporting_news_ids": [
         35677
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
-      "slot": "flash",
-      "event": "ECII plans treasury share sale",
-      "headline": "PT Electronic City Indonesia Tbk (ECII) Shares Surge on Plan to Sell Treasury Shares",
-      "blurb": null,
-      "tickers": [
-        "ECII.JK"
-      ],
-      "supporting_news_ids": [
-        35674
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_08",
+      "id": "cur_10",
       "slot": "flash",
       "event": "Bank Indonesia governor transition from Perry Warjiyo to Destry Damayanti",
       "headline": "Perry Warjiyo Resigns as Bank Indonesia Governor; Destry Damayanti Sworn In as First Female Governor for 2026-2031",
@@ -128,52 +157,45 @@
         35671
       ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_09",
-      "slot": "flash",
-      "event": "OJK restricts Nasional Re business over solvency and equity shortfalls",
-      "headline": "OJK Imposes Business Activity Restriction on PT Reasuransi Nasional Indonesia (Nasional Re) Over Solvency and Equity Shortfalls",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        35673
-      ],
-      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-02-17",
-      "timing_label": "17 Feb 2027",
-      "title": "PACK tentative cum-HMETD date for rights issue of up to Rp8.18 trillion",
+      "sort_date": "2026-12-28",
+      "timing_label": "28 Dec",
+      "title": "TRUK voluntary tender offer opens at Rp740 a share, until 29 Jan 2027",
       "tickers": [
-        "PACK.JK"
+        "TRUK.JK"
       ],
       "supporting_news_ids": [
-        35676
+        35670
       ]
     },
     {
       "id": "wtw_02",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "Indonesian market’s MSCI classification review results due",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BBRI cum-dividend (regular market) for its Rp21 trillion interim dividend",
       "tickers": [
-        "BREN.JK",
-        "CUAN.JK",
-        "DSSA.JK",
-        "HOMI.JK",
-        "LUCY.JK",
-        "PANR.JK",
-        "POLL.JK",
-        "RONY.JK",
-        "SAMF.JK",
-        "SMDM.JK"
+        "BBRI.JK",
+        "BMRI.JK"
       ],
       "supporting_news_ids": [
-        35678
+        35668
+      ]
+    },
+    {
+      "id": "wtw_03",
+      "sort_date": "2026-12-30",
+      "timing_label": "30 Dec",
+      "title": "BMRI cum-dividend (regular market) for its Rp12.03 trillion interim dividend",
+      "tickers": [
+        "BBRI.JK",
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35668
       ]
     }
   ]
