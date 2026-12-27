@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-27",
   "window_start": "2026-12-26T13:50:00Z",
-  "window_end": "2026-12-27T05:57:50Z",
+  "window_end": "2026-12-27T09:57:43Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -32,12 +32,40 @@
         "supporting_news_ids": [
           35692
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
       {
         "id": "cur_03",
+        "slot": "story",
+        "event": "KB Valbury raises its price target for BBCA",
+        "headline": "KB Valbury raises BBCA price target to Rp9,480",
+        "blurb": "KB Valbury maintained its buy recommendation on BCA, setting the higher target on a 2027 price-to-book value of 3.6 times. For 28 December trading, it set an entry range of Rp5,925-5,950, a daily target of Rp6,025 and a stop loss at Rp5,825.",
+        "tickers": [
+          "BBCA.JK"
+        ],
+        "supporting_news_ids": [
+          35695
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "DSSA reports nine-month 2026 net profit growth",
+        "headline": "DSSA reports 28.4% nine-month net profit growth",
+        "blurb": "Dian Swastatika Sentosa’s net profit attributable to parent owners reached Rp4.07 trillion, from Rp3.17 trillion a year earlier. Revenue rose 41.3% to US$2.85 billion, led by coal mining and trading, which contributed 85.5% of total revenue.",
+        "tickers": [
+          "DSSA.JK"
+        ],
+        "supporting_news_ids": [
+          35694
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_05",
         "slot": "story",
         "event": "MNC Sekuritas upgrades Gudang Garam to buy",
         "headline": "MNC Sekuritas upgrades GGRM to buy with Rp24,700 target",
@@ -48,13 +76,43 @@
         "supporting_news_ids": [
           35688
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_04",
+      "id": "cur_06",
+      "slot": "flash",
+      "event": "BRI plans to sell its BRI Danareksa Sekuritas stake to BNI",
+      "headline": "BRI to Sell 67% Stake in BRI Danareksa Sekuritas to BNI for Rp 770.5 Billion",
+      "blurb": null,
+      "tickers": [
+        "BBRI.JK",
+        "BBNI.JK"
+      ],
+      "supporting_news_ids": [
+        35698
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "Indonesian banks report November 2026 consumer lending slowdown",
+      "headline": "Bank Mandiri (BMRI.JK) reports 3.37% consumer lending growth as Indonesian consumer credit slows to 4.4%",
+      "blurb": null,
+      "tickers": [
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35697,
+        35693
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: Consumer credit growth slowed to 4.4% year on year in November 2026."
+    },
+    {
+      "id": "cur_08",
       "slot": "flash",
       "event": "TOBA signs a 30-year Wado hydropower power purchase agreement with PLN",
       "headline": "TBS Energi Utama Tbk (TOBA) Secures US$564 Million 30-Year Power Purchase Contract for 50 MW Wado Hydropower Plant",
@@ -65,22 +123,10 @@
       "supporting_news_ids": [
         35690
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Indonesian consumer lending growth slows as vehicle loans contract",
-      "headline": "Consumer Lending Loses Momentum as Vehicle Loans Come Under the Most Pressure",
-      "blurb": null,
-      "tickers": [],
-      "supporting_news_ids": [
-        35693
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
       "event": "Boy Thohir exits Australian mining investments and refocuses capital on Indonesia",
       "headline": "Boy Thohir Exits Australian Mining Investments to Refocus Capital on Indonesia",
@@ -91,23 +137,8 @@
       "supporting_news_ids": [
         35691
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "Indonesia market: MSCI to announce final classification decision",
-      "tickers": [
-        "BREN.JK",
-        "CUAN.JK",
-        "DSSA.JK"
-      ],
-      "supporting_news_ids": [
-        35692
-      ]
-    }
-  ]
+  "what_to_watch": []
 }
