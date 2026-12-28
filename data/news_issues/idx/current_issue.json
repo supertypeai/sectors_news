@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-28",
   "window_start": "2026-12-27T13:50:00Z",
-  "window_end": "2026-12-28T09:58:51Z",
+  "window_end": "2026-12-28T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -32,7 +32,7 @@
           35733,
           35703
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "other": [
@@ -48,10 +48,10 @@
         "supporting_news_ids": [
           35738
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
-    "capital_raising_buybacks": [
+    "deals_control": [
       {
         "id": "cur_04",
         "slot": "story",
@@ -65,51 +65,11 @@
           35723
         ],
         "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_05",
-        "slot": "story",
-        "event": "ADHI secures Rp1 trillion bank-guarantee support from Danantara",
-        "headline": "ADHI secures Rp1 trillion bank-guarantee support from Danantara",
-        "blurb": "Adhi Karya signed the agreement on 22 December, with DAM guaranteeing bank-guarantee facilities from Himbara banks to support working capital and new projects. If the guarantees are fully claimed, its debt-to-equity ratio could rise from 736.56% to 1,102.33%. The support is recorded as a contingent liability unless claimed.",
-        "tickers": [
-          "ADHI.JK"
-        ],
-        "supporting_news_ids": [
-          35729,
-          35736,
-          35712
-        ],
-        "copy_decision": "rewritten: 2 new articles with a new fact: If the guarantees are fully claimed, ADHI's debt-to-equity ratio could rise to 1,102.33%."
-      },
-      {
-        "id": "cur_06",
-        "slot": "story",
-        "event": "RAIN announces its January 2027 IPO",
-        "headline": "RAIN plans January 2027 IPO to raise up to Rp175.5 billion",
-        "blurb": "Rama Satria Wibawa will offer up to 750 million new shares, equal to 25% of enlarged capital, at Rp187–Rp234 each. The insurer plans to list on 12 January 2027, and controller Muhammad Farid Andika is set to retain a 52.41% stake.",
-        "tickers": [],
-        "supporting_news_ids": [
-          35704
-        ],
-        "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_07",
-        "slot": "story",
-        "event": "WANG's planned January 2027 IPO",
-        "headline": "WANG plans January 2027 IPO to raise up to Rp108.30 billion",
-        "blurb": "Maharum Group plans to offer up to 285 million new shares, or 25.11% of enlarged capital, at Rp350–Rp380 per share. It may also issue up to 142.5 million Series I warrants at Rp380, while 77.96% of IPO proceeds after costs is earmarked for working capital. Listing is scheduled for 11 January 2027.",
-        "tickers": [],
-        "supporting_news_ids": [
-          35714
-        ],
-        "copy_decision": "kept: same articles"
       }
     ],
     "market_structure_policy": [
       {
-        "id": "cur_08",
+        "id": "cur_05",
         "slot": "story",
         "event": "Indonesia's proposed 2027 coal production quota reduction",
         "headline": "Indonesia proposes 2027 coal quota of 650-700 million tons",
@@ -124,11 +84,9 @@
           35700
         ],
         "copy_decision": "kept: same articles"
-      }
-    ],
-    "deals_control": [
+      },
       {
-        "id": "cur_09",
+        "id": "cur_06",
         "slot": "story",
         "event": "IBST's delisting and go-private plan",
         "headline": "IBST pursues delisting and go-private plan with Iforte holding 99.99%",
@@ -142,24 +100,51 @@
         "copy_decision": "kept: same articles"
       }
     ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "ADHI secures Rp1 trillion bank-guarantee support from Danantara",
+        "headline": "ADHI secures Rp1 trillion bank-guarantee support from Danantara",
+        "blurb": "Adhi Karya signed the agreement on 22 December, with DAM guaranteeing bank-guarantee facilities from Himbara banks to support working capital and new projects. If the guarantees are fully claimed, its debt-to-equity ratio could rise from 736.56% to 1,102.33%. The support is recorded as a contingent liability unless claimed.",
+        "tickers": [
+          "ADHI.JK"
+        ],
+        "supporting_news_ids": [
+          35729,
+          35736,
+          35712
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "RAIN announces its January 2027 IPO",
+        "headline": "RAIN plans January 2027 IPO to raise up to Rp175.5 billion",
+        "blurb": "Rama Satria Wibawa will offer up to 750 million new shares, equal to 25% of enlarged capital, at Rp187–Rp234 each. The insurer plans to list on 12 January 2027, and controller Muhammad Farid Andika is set to retain a 52.41% stake.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35704
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "WANG's planned January 2027 IPO",
+        "headline": "WANG plans January 2027 IPO to raise up to Rp108.30 billion",
+        "blurb": "Maharum Group plans to offer up to 285 million new shares, or 25.11% of enlarged capital, at Rp350–Rp380 per share. It may also issue up to 142.5 million Series I warrants at Rp380, while 77.96% of IPO proceeds after costs is earmarked for working capital. Listing is scheduled for 11 January 2027.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35714
+        ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
     "earnings_guidance": [
       {
         "id": "cur_10",
-        "slot": "story",
-        "event": "SDRA and BBKP report mixed October 2026 results",
-        "headline": "SDRA swings to Rp596.11 billion profit as BBKP reports Rp159.77 billion loss through October",
-        "blurb": "Woori Saudara’s impairment losses fell 78.30% year on year to Rp365.32 billion, while net interest income declined 6.04% to Rp1.32 trillion. KB Bank’s non-operating profit fell to Rp84.34 billion from Rp542.74 billion, despite net interest income growth of 18.83% to Rp967.73 billion.",
-        "tickers": [
-          "SDRA.JK",
-          "BBKP.JK"
-        ],
-        "supporting_news_ids": [
-          35739
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_11",
         "slot": "story",
         "event": "United Tractors reports January–November 2026 operating results",
         "headline": "UNTR reports 3,570 Komatsu equipment sales, down 17.70% in January–November",
@@ -171,27 +156,13 @@
           35732,
           35702
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: Gold-equivalent sales fell 66.04% year on year to 73,000 ounces."
-      },
-      {
-        "id": "cur_12",
-        "slot": "story",
-        "event": "Timah submits its 2027 mining work plan and production target",
-        "headline": "TINS submits 2027 mining plan targeting 25,000-30,000 tons",
-        "blurb": "Timah's plan still needs government approval. Mirae Asset Sekuritas Indonesia, Binaartha Sekuritas and Henan Putihrai Sekuritas all rate TINS buy, with price targets of Rp 2,940, Rp 3,790 and Rp 4,350 per share.",
-        "tickers": [
-          "TINS.JK"
-        ],
-        "supporting_news_ids": [
-          35734
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_13",
+      "id": "cur_11",
       "slot": "flash",
       "event": "Foreign investors trade BBCA and BBRI shares differently ahead of year-end",
       "headline": "Foreign Investors Accumulate BBCA While Selling BBRI Ahead of Year-End",
@@ -204,10 +175,10 @@
       "supporting_news_ids": [
         35731
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_12",
       "slot": "flash",
       "event": "BBRI's Rp21.09 trillion interim dividend",
       "headline": "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) Sets Cum Dividend Date This Week for Rp21 Trillion Interim Dividend",
@@ -217,6 +188,38 @@
       ],
       "supporting_news_ids": [
         35715
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "Timah submits its 2027 mining work plan and production target",
+      "headline": "TINS submits 2027 mining plan targeting 25,000-30,000 tons",
+      "blurb": null,
+      "tickers": [
+        "TINS.JK"
+      ],
+      "supporting_news_ids": [
+        35734
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_14",
+      "slot": "flash",
+      "event": "Indonesia advances a major state-owned enterprise restructuring",
+      "headline": "Indonesian State-Owned Enterprises Undergo Major Mergers and Restructuring Throughout 2026",
+      "blurb": null,
+      "tickers": [
+        "ADHI.JK",
+        "PTPP.JK",
+        "WSKT.JK",
+        "WIKA.JK",
+        "GIAA.JK"
+      ],
+      "supporting_news_ids": [
+        35735
       ],
       "copy_decision": "kept: same articles"
     },
@@ -289,72 +292,19 @@
         35720
       ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_20",
-      "slot": "flash",
-      "event": "Indonesia advances a major state-owned enterprise restructuring",
-      "headline": "Indonesian State-Owned Enterprises Undergo Major Mergers and Restructuring Throughout 2026",
-      "blurb": null,
-      "tickers": [
-        "ADHI.JK",
-        "PTPP.JK",
-        "WSKT.JK",
-        "WIKA.JK",
-        "GIAA.JK"
-      ],
-      "supporting_news_ids": [
-        35735
-      ],
-      "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2026-12-30",
-      "timing_label": "30 Dec",
-      "title": "BBRI cum-dividend (regular market) for its Rp140 interim dividend",
+      "sort_date": "2027-04-08",
+      "timing_label": "8 Apr 2027",
+      "title": "IBST targets delisting from the Indonesia Stock Exchange",
       "tickers": [
-        "BBCA.JK",
-        "BBRI.JK",
-        "BMRI.JK"
+        "IBST.JK"
       ],
       "supporting_news_ids": [
-        35731,
-        35715
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2027-01-06",
-      "timing_label": "6 Jan 2027",
-      "title": "OASA issues 103.9 million shares in private placement",
-      "tickers": [
-        "OASA.JK"
-      ],
-      "supporting_news_ids": [
-        35718
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-01-11",
-      "timing_label": "11 Jan 2027",
-      "title": "WANG lists on the Indonesia Stock Exchange",
-      "tickers": [],
-      "supporting_news_ids": [
-        35714
-      ]
-    },
-    {
-      "id": "wtw_04",
-      "sort_date": "2027-01-12",
-      "timing_label": "12 Jan 2027",
-      "title": "RAIN lists on the Indonesia Stock Exchange",
-      "tickers": [],
-      "supporting_news_ids": [
-        35704
+        35719
       ]
     }
   ]
