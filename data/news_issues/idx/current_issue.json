@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-29",
   "window_start": "2026-12-28T13:50:00Z",
-  "window_end": "2026-12-29T01:47:34Z",
+  "window_end": "2026-12-29T05:57:53Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -16,12 +16,56 @@
     "supporting_news_ids": [
       35745
     ],
-    "copy_decision": "new story"
+    "copy_decision": "kept: same articles"
   },
   "sections": {
-    "market_structure_policy": [
+    "macro_flows": [
       {
         "id": "cur_02",
+        "slot": "story",
+        "event": "Indonesian rupiah reaches successive record lows against the US dollar",
+        "headline": "Rupiah hits successive record lows, weakening to Rp18,488 per US dollar",
+        "blurb": "The currency closed at Rp18,457 on 28 December. Separate reports cited Rp18,475 in spot trading and Rp18,514 in NDF trading on 29 December, while government bond yields rose amid selling pressure.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35771,
+          35776,
+          35766,
+          35763,
+          35747
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      }
+    ],
+    "market_structure_policy": [
+      {
+        "id": "cur_03",
+        "slot": "story",
+        "event": "Indonesia issues PMK 95/2026 imposing additional mining PNBP",
+        "headline": "Indonesia issues PMK 95/2026 setting 60% minimum state share of mining benefits",
+        "blurb": "The regulation took effect on 28 December and applies only to designated entities, whose list has not been announced. Samuel Sekuritas’ simulation of 15 listed miners estimated Bayan Resources’ net profit attributable to parent owners could fall 35.7%.",
+        "tickers": [
+          "BYAN.JK",
+          "NCKL.JK",
+          "ANTM.JK",
+          "AADI.JK",
+          "ITMG.JK",
+          "PTBA.JK",
+          "INDY.JK"
+        ],
+        "supporting_news_ids": [
+          35775,
+          35781,
+          35767,
+          35774,
+          35773,
+          35772,
+          35768
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_04",
         "slot": "story",
         "event": "Danantara prepares construction SOE consolidation as issuers repair finances",
         "headline": "Danantara plans to consolidate 7 construction SOEs into 3 as issuers repair finances",
@@ -35,52 +79,21 @@
         "supporting_news_ids": [
           35753
         ],
-        "copy_decision": "new story"
-      }
-    ],
-    "deals_control": [
-      {
-        "id": "cur_03",
-        "slot": "story",
-        "event": "MEJA plans rights issue to acquire a 45% stake in Trimata Coal Perkasa",
-        "headline": "MEJA plans Rp1.34 trillion rights issue to acquire 45% of Trimata Coal",
-        "blurb": "Harta Djaya Karya plans to issue 4.2 billion shares at Rp286 each to Subagio Wirjoatmodjo in exchange for his 45% stake, plus 500 million shares for working capital. Shareholders are scheduled to vote on the plan on 3 February 2027.",
-        "tickers": [
-          "MEJA.JK"
-        ],
-        "supporting_news_ids": [
-          35761,
-          35754
-        ],
-        "copy_decision": "new story"
-      },
-      {
-        "id": "cur_04",
-        "slot": "story",
-        "event": "AVIA increases its stake in Dextone to 37.5%",
-        "headline": "AVIA raises Dextone stake to 37.5%",
-        "blurb": "Avian bought Rp533.36 billion in new shares from Dextone Lemindo, increasing its holding from 16.76%. The move aims to combine Dextone’s brand strength with Avian Brands’ distribution capabilities to expand market reach.",
-        "tickers": [
-          "AVIA.JK"
-        ],
-        "supporting_news_ids": [
-          35744
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
       {
         "id": "cur_05",
         "slot": "story",
-        "event": "PTRO reports strong nine-month earnings and a US$5.54 billion project backlog",
-        "headline": "PTRO reports US$5.54 billion backlog as 9M26 net profit rises 997.4%",
-        "blurb": "Petrosea’s backlog was up 24% year on year at 1H26, supported by Rp15.79 trillion in new contracts and amendments, including Freeport and INPEX projects. For 9M26, revenue rose 42% to US$829.77 million and net profit reached US$192.78 million.",
+        "event": "Bakrie Telecom files its Q1 2026 financial report showing a Rp5.96 trillion equity deficit",
+        "headline": "BTEL files Q1 2026 report with Rp5.96 trillion equity deficit",
+        "blurb": "Bakrie Telecom's unaudited report was disclosed on 28 December, with the deficit nearly unchanged from Rp5.97 trillion at end-December 2025. Revenue fell 27.47% year on year to Rp25.38 billion, while net profit rose 51.59% to Rp4.47 billion. Its shares remain suspended, last priced at 50.",
         "tickers": [
-          "PTRO.JK"
+          "BTEL.JK"
         ],
         "supporting_news_ids": [
-          35758
+          35778
         ],
         "copy_decision": "new story"
       },
@@ -96,7 +109,7 @@
         "supporting_news_ids": [
           35751
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_07",
@@ -110,12 +123,69 @@
         "supporting_news_ids": [
           35765
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_08",
+        "slot": "story",
+        "event": "Bussan Auto Finance reports 39.2% net profit growth in Q3 2026",
+        "headline": "Bussan Auto Finance reports 39.2% net profit growth in Q3 2026",
+        "blurb": "Net profit for the quarter was Rp477.39 billion. No other financial details were available.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35770
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "MEJA plans rights issue to acquire a 45% stake in Trimata Coal Perkasa",
+        "headline": "MEJA plans Rp1.34 trillion rights issue to acquire 45% of Trimata Coal",
+        "blurb": "Harta Djaya Karya plans to issue 4.2 billion shares at Rp286 each to Subagio Wirjoatmodjo in exchange for his 45% stake, plus 500 million shares for working capital. Shareholders are scheduled to vote on the plan on 3 February 2027.",
+        "tickers": [
+          "MEJA.JK"
+        ],
+        "supporting_news_ids": [
+          35761,
+          35754
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "AVIA increases its stake in Dextone to 37.5%",
+        "headline": "AVIA raises Dextone stake to 37.5%",
+        "blurb": "Avian bought Rp533.36 billion in new shares from Dextone Lemindo, increasing its holding from 16.76%. The move aims to combine Dextone’s brand strength with Avian Brands’ distribution capabilities to expand market reach.",
+        "tickers": [
+          "AVIA.JK"
+        ],
+        "supporting_news_ids": [
+          35744
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_11",
+        "slot": "story",
+        "event": "COIN cancels its planned Rp200 billion acquisition of a data-center stake",
+        "headline": "COIN cancels planned Rp200 billion acquisition of a data-center stake",
+        "blurb": "Indokripto Koin Semesta had planned to buy a 10% stake, or 1.22 million new shares, in Mitra Informatika Gemilang. Citing global and national macroeconomic considerations, it terminated the conditional agreement on 28 December, scrapping its planned data-center expansion.",
+        "tickers": [
+          "COIN.JK"
+        ],
+        "supporting_news_ids": [
+          35779
+        ],
         "copy_decision": "new story"
       }
     ],
     "capital_raising_buybacks": [
       {
-        "id": "cur_08",
+        "id": "cur_12",
         "slot": "story",
         "event": "TGRA postpones private placement after EGMS fails to reach quorum",
         "headline": "TGRA postpones Rp210 billion private placement after meeting fails quorum",
@@ -126,13 +196,27 @@
         "supporting_news_ids": [
           35749
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_09",
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "United Tractors invests US$25 million in the Doup gold mine",
+      "headline": "United Tractors Strengthens Gold Business with US$25 Million Investment in Doup Mine",
+      "blurb": null,
+      "tickers": [
+        "UNTR.JK"
+      ],
+      "supporting_news_ids": [
+        35769
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_14",
       "slot": "flash",
       "event": "Bank Mandiri raises fiscal 2026 interim dividends to Rp18.20 trillion",
       "headline": "Bank Mandiri (BMRI.JK) raises 2026 interim dividends 95% to Rp18.20 trillion",
@@ -147,10 +231,38 @@
         35750,
         35743
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "OJK report prompts Pandu Sjahrir to leave Danantara's CIO post over Supra Sekuritas violations",
+      "headline": "OJK Chief's Report to President Prabowo Led Pandu Sjahrir to Step Down as BPI Danantara CIO Over Supra Sekuritas Violations",
+      "blurb": null,
+      "tickers": [
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        35782
+      ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_10",
+      "id": "cur_16",
+      "slot": "flash",
+      "event": "IBST plans to delist from the IDX and become a private company",
+      "headline": "PT Inti Bangun Sejahtera Tbk (IBST) Plans Delisting from Indonesia Stock Exchange to Go Private",
+      "blurb": null,
+      "tickers": [
+        "IBST.JK"
+      ],
+      "supporting_news_ids": [
+        35780
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_17",
       "slot": "flash",
       "event": "CNMA explains stock decline amid MSCI reclassification uncertainty",
       "headline": "PT Nusantara Sejahtera Raya Tbk (CNMA) Responds to Stock Price Falling Far Below IPO Price, Citing MSCI Uncertainty",
@@ -161,10 +273,10 @@
       "supporting_news_ids": [
         35740
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_18",
       "slot": "flash",
       "event": "LPIN's fiscal 2026 interim dividend reaches its ex date",
       "headline": "PT Multi Prima Sejahtera Tbk (LPIN) Enters Interim Dividend Ex Date with 11% Yield, But Risks Loom",
@@ -175,90 +287,22 @@
       "supporting_news_ids": [
         35759
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_19",
       "slot": "flash",
-      "event": "Rupiah closes at a record low against the US dollar",
-      "headline": "The rupiah closed at a record low of Rp 18,457 per US dollar on 28 December 2026.",
+      "event": "CLEO expresses optimism for higher performance growth in 2027",
+      "headline": "Sariguna Primatirta (CLEO) Optimistic for Higher Performance Growth in 2027",
       "blurb": null,
-      "tickers": [],
+      "tickers": [
+        "CLEO.JK"
+      ],
       "supporting_news_ids": [
-        35766,
-        35763,
-        35747
+        35777
       ],
       "copy_decision": "new story"
     }
   ],
-  "what_to_watch": [
-    {
-      "id": "wtw_01",
-      "sort_date": "2026-12-30",
-      "timing_label": "30 Dec",
-      "title": "BMRI cum-dividend (regular market) for its Rp129 interim dividend",
-      "tickers": [
-        "BMRI.JK"
-      ],
-      "supporting_news_ids": [
-        35762,
-        35752,
-        35742,
-        35750,
-        35743
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2027-01-01",
-      "timing_label": "1 Jan 2027",
-      "title": "Indonesia's single-door coal export mechanism adds fees",
-      "tickers": [
-        "AADI.JK",
-        "ADRO.JK",
-        "PTBA.JK"
-      ],
-      "supporting_news_ids": [
-        35745
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-01-11",
-      "timing_label": "11 Jan 2027",
-      "title": "TGRA shareholders vote on its private placement",
-      "tickers": [
-        "TGRA.JK"
-      ],
-      "supporting_news_ids": [
-        35749
-      ]
-    },
-    {
-      "id": "wtw_04",
-      "sort_date": "2027-02-03",
-      "timing_label": "3 Feb 2027",
-      "title": "MEJA shareholders vote on its Rp1.34 trillion rights issue",
-      "tickers": [
-        "MEJA.JK"
-      ],
-      "supporting_news_ids": [
-        35761,
-        35754
-      ]
-    },
-    {
-      "id": "wtw_05",
-      "sort_date": "2027-06-30",
-      "timing_label": "30 Jun 2027",
-      "title": "MSCI conducts its scheduled review",
-      "tickers": [],
-      "supporting_news_ids": [
-        35766,
-        35763,
-        35747
-      ]
-    }
-  ]
+  "what_to_watch": []
 }
