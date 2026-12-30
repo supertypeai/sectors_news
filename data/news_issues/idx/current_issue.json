@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-30",
   "window_start": "2026-12-29T13:50:00Z",
-  "window_end": "2026-12-30T09:57:46Z",
+  "window_end": "2026-12-30T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -19,24 +19,26 @@
       35833,
       35829
     ],
-    "copy_decision": "rewritten: 3 new articles with a new fact: Reports put the 30 December closing rate at either Rp18,486 or Rp18,475 per US dollar."
+    "copy_decision": "kept: same articles"
   },
   "sections": {
     "deals_control": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "Chandra Asri Pacific records jumbo negotiation-market transactions",
-        "headline": "TPIA records Rp16.63 trillion in negotiation-market transactions",
-        "blurb": "Chandra Asri touched Rp1,390 at 11:04 WIB, up 14.40% on the day. Three trades between 10:31 and 10:34 totaled about 129.8 million lots at Rp1,282–Rp1,283 per share, while the parties involved remained unidentified and no official explanation had been issued.",
+        "event": "Prajogo Pangestu completes acquisition of 15% of Chandra Asri Pacific",
+        "headline": "Prajogo Pangestu completes US$900 million purchase of 15% of TPIA",
+        "blurb": "The deal covered 12.98 billion shares acquired from Top Investment Indonesia for around Rp16.64 trillion. Bangkok Bank provided a credit facility to finance the purchase.",
         "tickers": [
           "TPIA.JK"
         ],
         "supporting_news_ids": [
+          35887,
+          35883,
           35864,
           35839
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: TPIA touched Rp1,390 at 11:04 WIB, up 14.40% on the day."
+        "copy_decision": "rewritten: 2 new articles with a new fact: Prajogo Pangestu acquired a 15% TPIA stake from Top Investment Indonesia for US$900 million, reported as around Rp16.64 trillion."
       },
       {
         "id": "cur_03",
@@ -50,10 +52,27 @@
         "supporting_news_ids": [
           35874
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_04",
+        "slot": "story",
+        "event": "Garuda Indonesia launches Rights Issue III",
+        "headline": "GIAA launches Rp6.22 trillion rights issue",
+        "blurb": "Garuda Indonesia says shareholders who do not exercise their rights face dilution of up to 19.51%. The offer covers up to 98.69 billion shares at Rp63 each, while Danantara Asset Management will contribute its 65.77% stake in GMFI. Rights trading and exercise run through 8 January 2027.",
+        "tickers": [
+          "GIAA.JK",
+          "GMFI.JK"
+        ],
+        "supporting_news_ids": [
+          35891,
+          35862,
+          35831
+        ],
+        "copy_decision": "rewritten: 1 new articles with a new fact: Shareholders who do not exercise their rights face dilution of up to 19.51%."
+      },
+      {
+        "id": "cur_05",
         "slot": "story",
         "event": "Semen Indonesia merges subsidiaries into Semen Indonesia Distributor",
         "headline": "SMGR completes Rp1.62 trillion merger of seven subsidiaries into distributor",
@@ -66,45 +85,99 @@
           35820
         ],
         "copy_decision": "kept: same articles"
-      },
-      {
-        "id": "cur_05",
-        "slot": "story",
-        "event": "PP Presisi divests its stake in Lancarjaya Mandiri Abadi",
-        "headline": "PPRE sells 51% stake in Lancarjaya Mandiri Abadi for Rp1.61 trillion",
-        "blurb": "The buyer is Lancarjaya Investama Abadi, and PPRE said it plans to use the proceeds to repay part of its bank loans. PPRE shares closed at 51 on 29 December.",
-        "tickers": [
-          "PPRE.JK",
-          "PTPP.JK"
-        ],
-        "supporting_news_ids": [
-          35861,
-          35830
-        ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: PPRE shares closed at 51 on 29 December 2026."
       }
     ],
-    "capital_raising_buybacks": [
+    "other": [
       {
         "id": "cur_06",
         "slot": "story",
-        "event": "Garuda Indonesia launches its third rights issue",
-        "headline": "GIAA launches third rights issue of up to 98.69 billion shares at Rp63",
-        "blurb": "Garuda Indonesia’s major shareholder will exercise its rights through an in-kind contribution of 82.10 billion GMFI shares, while cash proceeds of around Rp552.7 billion will fund its 2027 transformation program. Garuda acknowledged the issue alone will not meet BEI’s 12.5% minimum free-float requirement by 31 March 2027, and rights trading and exercise run through 8 January.",
+        "event": "Police investigate alleged DSSA share manipulation and related illicit gains",
+        "headline": "Police investigate alleged DSSA manipulation linked to Rp10.6 trillion in gains",
+        "blurb": "Police and OJK allege at least 22 customer fund accounts were used for fictitious or matched trades in Dian Swastatika Sentosa shares from January 2024 to February 2026, benefiting 11 BVI companies. Fifteen of 18 suspects have been detained, while three remain on the wanted list.",
         "tickers": [
-          "GIAA.JK",
-          "GMFI.JK"
+          "DSSA.JK"
         ],
         "supporting_news_ids": [
-          35862,
-          35831
+          35889,
+          35885,
+          35886,
+          35878,
+          35888,
+          35875,
+          35892,
+          35865
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: Garuda acknowledged the rights issue alone will not meet the BEI's 12.5% minimum free-float requirement by 31 March 2027."
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_07",
+        "slot": "story",
+        "event": "Authorities discuss continued enforcement and investor confidence after DSSA and MPAM cases",
+        "headline": "Authorities say enforcement will continue after 21 suspects named in DSSA and MPAM cases",
+        "blurb": "Dian Swastatika Sentosa's case involves 18 suspects over alleged fictitious share trading, while three suspects face allegations of insider trading and mutual fund client fraud at Minna Padi Aset Manajemen. Bareskrim and OJK continue monitoring securities transactions, and OJK says enforcement should strengthen investor confidence.",
+        "tickers": [
+          "DSSA.JK"
+        ],
+        "supporting_news_ids": [
+          35877,
+          35884,
+          35876
+        ],
+        "copy_decision": "new story"
       }
     ],
     "market_structure_policy": [
       {
-        "id": "cur_07",
+        "id": "cur_08",
+        "slot": "story",
+        "event": "Indonesia and the United States amend their tariff agreement",
+        "headline": "Indonesia and US amend tariff deal, capping additional tariffs at 18%",
+        "blurb": "The deal exempts 1,819 product types, including palm oil, rubber, coffee and cocoa. Indonesia’s planned removal of duties on most US goods awaits legal completion in both countries, while written responses to the US Section 301 investigation are due 5 January 2027 ahead of hearings from 25 January 2027.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35867
+        ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "Indonesia issues tariff-quota rules for palm oil exports to the European Union",
+        "headline": "Indonesia sets EU palm oil tariff quota at 1.9 million metric tons in year one",
+        "blurb": "EU-bound crude palm oil and derivatives are exempt from export duties and levies within the quota, allocated on a first-come, first-served basis. It rises to almost 2.5 million metric tons by year 10, while palm kernel oil has a separate 2027 cap of 140,000 tons. The Indonesia-EU CEPA takes effect on 1 January; shipments above the 2.04 million metric ton 2027 total and exports to other markets remain subject to levies.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35879
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_10",
+        "slot": "story",
+        "event": "OJK reports Rp2.63 trillion in fines across 32 capital-market manipulation cases",
+        "headline": "OJK reports Rp2.63 trillion in capital-market fines",
+        "blurb": "OJK said Rp2.26 trillion came from case examinations involving 215 parties, while Rp374.53 billion came from late filings and non-case violations. By 29 December, it had reported 32 completed market-manipulation cases.",
+        "tickers": [
+          "DSSA.JK",
+          "BREN.JK",
+          "CUAN.JK",
+          "BRMS.JK",
+          "AYLS.JK",
+          "FILM.JK",
+          "BSML.JK"
+        ],
+        "supporting_news_ids": [
+          35880,
+          35890,
+          35854,
+          35869,
+          35858,
+          35846
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
+      },
+      {
+        "id": "cur_11",
         "slot": "story",
         "event": "OJK steps up supervision of Bank MNC Internasional’s liquidity",
         "headline": "OJK steps up BABP supervision as LCR stands at 81.09%",
@@ -117,24 +190,12 @@
           35873,
           35845
         ],
-        "copy_decision": "rewritten: 2 new articles with a new fact: OJK said it would continue close monitoring and could take further supervisory steps as needed."
-      },
-      {
-        "id": "cur_08",
-        "slot": "story",
-        "event": "Indonesia and the United States amend their tariff agreement",
-        "headline": "Indonesia and US amend tariff deal, capping additional tariffs at 18%",
-        "blurb": "The deal exempts 1,819 product types, including palm oil, rubber, coffee and cocoa. Indonesia’s planned removal of duties on most US goods awaits legal completion in both countries, while written responses to the US Section 301 investigation are due 5 January 2027 ahead of hearings from 25 January 2027.",
-        "tickers": [],
-        "supporting_news_ids": [
-          35867
-        ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_09",
+        "id": "cur_12",
         "slot": "story",
         "event": "Nexora Energy Infrastructure reports nine-month 2026 results",
         "headline": "DOOH reports Rp67.88 billion nine-month 2026 profit, up about 902%",
@@ -145,10 +206,10 @@
         "supporting_news_ids": [
           35856
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       },
       {
-        "id": "cur_10",
+        "id": "cur_13",
         "slot": "story",
         "event": "Widodo Makmur Unggas reports narrower losses and higher sales",
         "headline": "WMUU narrows net loss 80.88% as sales rise 62.79%",
@@ -161,11 +222,41 @@
         ],
         "copy_decision": "kept: same articles"
       }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_14",
+        "slot": "story",
+        "event": "BTN plans capital instruments to support its 2027 capital position",
+        "headline": "BTN plans Rp3-4 trillion in capital instruments for 2027",
+        "blurb": "Bank Tabungan Negara aims to issue Additional Tier 1 and Tier 2 instruments, targeting a capital adequacy ratio above 17%. Potential investors include Danantara Asset Management, Danareksa Investment Management and Sarana Multigriya Finansial, while the bank rules out a rights issue.",
+        "tickers": [],
+        "supporting_news_ids": [
+          35893
+        ],
+        "copy_decision": "new story"
+      }
     ]
   },
   "flash": [
     {
-      "id": "cur_11",
+      "id": "cur_15",
+      "slot": "flash",
+      "event": "PP Presisi divests its stake in Lancarjaya Mandiri Abadi",
+      "headline": "PPRE sells 51% stake in Lancarjaya Mandiri Abadi for Rp1.61 trillion",
+      "blurb": null,
+      "tickers": [
+        "PPRE.JK",
+        "PTPP.JK"
+      ],
+      "supporting_news_ids": [
+        35861,
+        35830
+      ],
+      "copy_decision": "kept: same articles, headline kept in flash from story"
+    },
+    {
+      "id": "cur_16",
       "slot": "flash",
       "event": "Solid Capital plans to acquire control of Dewi Shri Farmindo",
       "headline": "Solid Capital plans to acquire control of DEWI by Q1 2027",
@@ -176,99 +267,25 @@
       "supporting_news_ids": [
         35825
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_12",
-      "slot": "flash",
-      "event": "Golden Energy Mines schedules US$100 million interim dividend",
-      "headline": "PT Golden Energy Mines Tbk (GEMS) to Pay Second Interim Dividend of US$100 Million for Fiscal Year 2026",
-      "blurb": null,
-      "tickers": [
-        "GEMS.JK",
-        "DSSA.JK"
-      ],
-      "supporting_news_ids": [
-        35823
-      ],
       "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_13",
-      "slot": "flash",
-      "event": "Humpuss Maritim acquires tanker Sinar Busan",
-      "headline": "HUMI acquires Sinar Busan tanker for Rp129.58 billion",
-      "blurb": null,
-      "tickers": [
-        "HUMI.JK"
-      ],
-      "supporting_news_ids": [
-        35842
-      ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
-    },
-    {
-      "id": "cur_14",
-      "slot": "flash",
-      "event": "PP injects assets into Hotel Indonesia Natour for hotel consolidation",
-      "headline": "PT PP Tbk (PTPP) Injects Rp 546.49 Billion in Non-Cash Assets into Hotel Indonesia Natour",
-      "blurb": null,
-      "tickers": [
-        "PTPP.JK"
-      ],
-      "supporting_news_ids": [
-        35841
-      ],
-      "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_15",
-      "slot": "flash",
-      "event": "Foreign investors record Rp132.9 trillion net sales of Indonesian stocks",
-      "headline": "Foreign Investors Dump $7.2 Billion in Indonesian Stocks, With BCA Leading Sell-Off",
-      "blurb": null,
-      "tickers": [
-        "BBCA.JK",
-        "BMRI.JK",
-        "BBRI.JK",
-        "BUMI.JK",
-        "TPIA.JK",
-        "INCO.JK",
-        "TINS.JK",
-        "MDKA.JK",
-        "ADRO.JK",
-        "UNTR.JK"
-      ],
-      "supporting_news_ids": [
-        35824
-      ],
-      "copy_decision": "kept: same articles"
-    },
-    {
-      "id": "cur_16",
-      "slot": "flash",
-      "event": "OJK imposes Rp2.63 trillion in 2026 capital-market fines",
-      "headline": "OJK imposed Rp2.63 trillion in capital-market fines on 1,110 parties in 2026",
-      "blurb": null,
-      "tickers": [
-        "DSSA.JK",
-        "BREN.JK",
-        "CUAN.JK",
-        "BRMS.JK",
-        "AYLS.JK",
-        "FILM.JK",
-        "BSML.JK"
-      ],
-      "supporting_news_ids": [
-        35854,
-        35869,
-        35858,
-        35846
-      ],
-      "copy_decision": "rewritten: 3 new articles with a new fact: OJK completed investigations into 47 suspected manipulation cases, exceeding its annual target of 32."
     },
     {
       "id": "cur_17",
+      "slot": "flash",
+      "event": "BRI and Mandiri set entitlement dates for interim dividends",
+      "headline": "BBRI and BMRI Set Last Day to Buy Shares for Rp 33.13 Trillion Interim Dividends",
+      "blurb": null,
+      "tickers": [
+        "BBRI.JK",
+        "BMRI.JK"
+      ],
+      "supporting_news_ids": [
+        35849
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_18",
       "slot": "flash",
       "event": "Finance Ministry PMK 95/2026 adds PNBP obligations for mining companies",
       "headline": "PMK 95/2026 adds mining PNBP as FY25 simulation puts ANTM at a Rp12.17 trillion loss",
@@ -293,10 +310,76 @@
         35852,
         35828
       ],
-      "copy_decision": "kept: same articles, headline kept in flash from story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_18",
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "Humpuss Maritim acquires tanker Sinar Busan",
+      "headline": "HUMI acquires Sinar Busan tanker for Rp129.58 billion",
+      "blurb": null,
+      "tickers": [
+        "HUMI.JK"
+      ],
+      "supporting_news_ids": [
+        35842
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_20",
+      "slot": "flash",
+      "event": "PP injects assets into Hotel Indonesia Natour for hotel consolidation",
+      "headline": "PT PP Tbk (PTPP) Injects Rp 546.49 Billion in Non-Cash Assets into Hotel Indonesia Natour",
+      "blurb": null,
+      "tickers": [
+        "PTPP.JK"
+      ],
+      "supporting_news_ids": [
+        35841
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_21",
+      "slot": "flash",
+      "event": "Foreign investors record Rp132.9 trillion net sales of Indonesian stocks",
+      "headline": "Foreign Investors Dump $7.2 Billion in Indonesian Stocks, With BCA Leading Sell-Off",
+      "blurb": null,
+      "tickers": [
+        "BBCA.JK",
+        "BMRI.JK",
+        "BBRI.JK",
+        "BUMI.JK",
+        "TPIA.JK",
+        "INCO.JK",
+        "TINS.JK",
+        "MDKA.JK",
+        "ADRO.JK",
+        "UNTR.JK"
+      ],
+      "supporting_news_ids": [
+        35824
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_22",
+      "slot": "flash",
+      "event": "Golden Energy Mines schedules US$100 million interim dividend",
+      "headline": "PT Golden Energy Mines Tbk (GEMS) to Pay Second Interim Dividend of US$100 Million for Fiscal Year 2026",
+      "blurb": null,
+      "tickers": [
+        "GEMS.JK",
+        "DSSA.JK"
+      ],
+      "supporting_news_ids": [
+        35823
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_23",
       "slot": "flash",
       "event": "Mitra Adiperkasa ownership consolidation through insider share transfers",
       "headline": "Mitra Adiperkasa (MAPI.JK) insiders each transferred 51 shares without consideration",
@@ -311,7 +394,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_19",
+      "id": "cur_24",
       "slot": "flash",
       "event": "Samudra Investment sells Mitra Adiperkasa shares",
       "headline": "Samudra (Investment) Sell Shares of Mitra Adiperkasa",
@@ -325,7 +408,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_20",
+      "id": "cur_25",
       "slot": "flash",
       "event": "Kawasan Industri Jababeka sells its stake in Likuid Nusantara Gas",
       "headline": "PT Kawasan Industri Jababeka Tbk (KIJA) Divests Entire Stake in PT Likuid Nusantara Gas for Rp 87.79 Billion",
@@ -336,10 +419,10 @@
       "supporting_news_ids": [
         35860
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_21",
+      "id": "cur_26",
       "slot": "flash",
       "event": "Authorities uncover Minna Padi insider-trading and mutual-fund fraud scheme",
       "headline": "PT Minna Padi Aset Manajemen’s schemes involving PADI and ANDI shares caused around Rp73.86 billion in losses, police say",
@@ -352,10 +435,10 @@
         35872,
         35855
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_22",
+      "id": "cur_27",
       "slot": "flash",
       "event": "Jaya Trishindo private placement and Putra Elang Angkasaraya acquisition",
       "headline": "Jaya Trishindo (HELI.JK) completed a Rp15.24 billion private placement to fund the acquisition of 60% of PEAR.",
@@ -367,23 +450,36 @@
         35863,
         35822
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: HELI allocated Rp14.4 billion to acquire a 60% stake in PEAR."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_23",
+      "id": "cur_28",
       "slot": "flash",
-      "event": "OJK capital-market reforms and meetings with MSCI and FTSE Russell",
-      "headline": "OJK had completed 49 of 57 capital-market integrity reforms, about 86%, by 29 December 2026",
+      "event": "OJK reports completion of 86% of capital-market integrity reforms",
+      "headline": "OJK Completes 86% of Capital Market Integrity Reform as IHSG Falls 40% in 2026",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
-        35871,
         35857
+      ],
+      "copy_decision": "rewritten: regrouped, 1 of its articles moved out"
+    },
+    {
+      "id": "cur_29",
+      "slot": "flash",
+      "event": "Chandra Daya Investasi enters water-treatment and waste-to-energy partnerships",
+      "headline": "PT Chandra Daya Investasi Tbk (CDIA) Expands Across Water and Waste-to-Energy Sectors Amid Analyst Caution",
+      "blurb": null,
+      "tickers": [
+        "CDIA.JK"
+      ],
+      "supporting_news_ids": [
+        35882
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_24",
+      "id": "cur_30",
       "slot": "flash",
       "event": "Sarana Menara Nusantara expands into fiber optics",
       "headline": "PT Sarana Menara Nusantara Tbk (TOWR) Expands into Fiber Optics as Analysts Maintain Buy Ratings",
@@ -396,88 +492,30 @@
       "supporting_news_ids": [
         35859
       ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_31",
+      "slot": "flash",
+      "event": "OJK and exchange regulators meet MSCI and FTSE Russell on market reforms",
+      "headline": "OJK Holds Over 20 Meetings with MSCI and FTSE Russell on Indonesian Stock Exchange Reform",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35871
+      ],
       "copy_decision": "new story"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-01-01",
-      "timing_label": "1 Jan 2027",
-      "title": "Danantara begins charging mining exporters a 0.5% export-verification fee",
-      "tickers": [
-        "AADI.JK",
-        "AMMN.JK",
-        "ANTM.JK",
-        "BYAN.JK",
-        "INCO.JK",
-        "INDY.JK",
-        "ITMG.JK",
-        "MBMA.JK",
-        "MDKA.JK",
-        "NCKL.JK",
-        "PTBA.JK",
-        "TINS.JK"
-      ],
-      "supporting_news_ids": [
-        35843,
-        35836,
-        35852,
-        35828
-      ]
-    },
-    {
-      "id": "wtw_02",
-      "sort_date": "2027-01-05",
-      "timing_label": "5 Jan 2027",
-      "title": "US closes written responses in its Section 301 investigation",
+      "sort_date": "2026-12-31",
+      "timing_label": "31 Dec",
+      "title": "OJK's 7% auto-rejection lower-limit adjustment ends",
       "tickers": [],
       "supporting_news_ids": [
-        35867
-      ]
-    },
-    {
-      "id": "wtw_03",
-      "sort_date": "2027-01-06",
-      "timing_label": "6 Jan 2027",
-      "title": "BTPN independent shareholders vote on delisting and go-private plan",
-      "tickers": [
-        "BTPN.JK"
-      ],
-      "supporting_news_ids": [
-        35874
-      ]
-    },
-    {
-      "id": "wtw_04",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "MSCI decision on Indonesia's equity-market status due",
-      "tickers": [
-        "ADRO.JK",
-        "BBCA.JK",
-        "BBRI.JK",
-        "BMRI.JK",
-        "BUMI.JK",
-        "INCO.JK",
-        "MDKA.JK",
-        "TINS.JK",
-        "TPIA.JK",
-        "UNTR.JK"
-      ],
-      "supporting_news_ids": [
-        35824
-      ]
-    },
-    {
-      "id": "wtw_05",
-      "sort_date": "2027-06-30",
-      "timing_label": "30 Jun 2027",
-      "title": "OJK buyback-without-meeting policy extension ends",
-      "tickers": [],
-      "supporting_news_ids": [
-        35871,
-        35857
+        35871
       ]
     }
   ]
