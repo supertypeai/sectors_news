@@ -1,7 +1,7 @@
 {
   "issue_date": "2026-12-31",
   "window_start": "2026-12-30T13:50:00Z",
-  "window_end": "2026-12-31T05:57:48Z",
+  "window_end": "2026-12-31T09:57:34Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -20,38 +20,58 @@
     "copy_decision": "kept: same articles"
   },
   "sections": {
-    "macro_flows": [
+    "capital_raising_buybacks": [
       {
         "id": "cur_02",
         "slot": "story",
-        "event": "IHSG records a 40.78% decline in 2026 amid foreign selling and MSCI concerns.",
-        "headline": "IHSG falls 40.78% in 2026 amid foreign selling and MSCI concerns",
-        "blurb": "It closed at 5,120.6 on 29 December as OJK reported Rp104.93 trillion in foreign net selling for the year. MSCI proposed downgrading Indonesia to Standalone Market, with consultation through 30 April 2027 and a decision expected by 30 June.",
-        "tickers": [],
+        "event": "Wijaya Karya bondholders and sukuk holders approve debt restructuring",
+        "headline": "WIKA bondholders and sukuk holders approve restructuring of Rp10.27 trillion debt",
+        "blurb": "Wijaya Karya's 10 bond and sukuk series, representing all its outstanding debt securities, received approval at meetings held on 21, 22 and 30 December. The terms adjust coupon rates, principal and coupon maturities for Q3 and/or Q4 2026, financial covenants, and obligations related to planned divestments.",
+        "tickers": [
+          "WIKA.JK"
+        ],
         "supporting_news_ids": [
-          35912,
-          35906
+          35929
         ],
         "copy_decision": "new story"
       }
     ],
-    "capital_raising_buybacks": [
+    "market_structure_policy": [
       {
         "id": "cur_03",
         "slot": "story",
-        "event": "BTN plans Rp3–4 trillion in capital-instrument issuance for 2027.",
-        "headline": "BTN plans Rp3–4 trillion in capital instruments for 2027",
-        "blurb": "BTN plans to issue Additional Tier 1 and Tier 2 instruments instead of pursuing a rights issue, targeting a CAR above 17%. It is exploring potential investors including Danantara Asset Management, Danareksa Investment Management and Sarana Multigriya Finansial.",
+        "event": "OJK reports progress on capital market integrity reforms",
+        "headline": "OJK and IDX complete 49 of 57 capital market reform subprograms",
+        "blurb": "Measures include raising the minimum free float from 7.5% to 15% and removing 386 stocks with high Aggregate Shareholding Concentration from the IHSG calculation. MSCI’s consultation on Indonesia’s market classification remains open until 30 April 2027.",
         "tickers": [],
         "supporting_news_ids": [
-          35908
+          35912,
+          35899
         ],
         "copy_decision": "rewritten: moved from flash to story"
       }
     ],
-    "earnings_guidance": [
+    "deals_control": [
       {
         "id": "cur_04",
+        "slot": "story",
+        "event": "Guna Timur Raya shareholder plans a voluntary tender offer",
+        "headline": "TRUK shareholder launches Rp48.29 billion voluntary tender offer",
+        "blurb": "Pukul Rata Kanan is offering Rp740 per share for up to 65.25 million Guna Timur Raya shares, or 15% of paid-in capital. The offer runs from 28 December to 29 January 2027 and could lift Pukul Rata Kanan’s stake from 15% to 30%, making it the company’s controlling shareholder.",
+        "tickers": [
+          "TRUK.JK",
+          "MKNT.JK",
+          "IDEA.JK"
+        ],
+        "supporting_news_ids": [
+          35922
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "earnings_guidance": [
+      {
+        "id": "cur_05",
         "slot": "story",
         "event": "Bank Bumi Arta targets 367.8% profit growth through 2026",
         "headline": "BNBA targets up to 367.8% profit growth through 2026",
@@ -68,7 +88,36 @@
   },
   "flash": [
     {
-      "id": "cur_05",
+      "id": "cur_06",
+      "slot": "flash",
+      "event": "BSSR approves a US$60 million second interim dividend for fiscal 2026.",
+      "headline": "Baramulti Suksessarana (BSSR) announced a US$60 million second interim dividend for 2026",
+      "blurb": null,
+      "tickers": [
+        "BSSR.JK"
+      ],
+      "supporting_news_ids": [
+        35917,
+        35903
+      ],
+      "copy_decision": "kept: same articles"
+    },
+    {
+      "id": "cur_07",
+      "slot": "flash",
+      "event": "Mitrabahtera Segara Sejati signs contracts to build 92 barges",
+      "headline": "PT Mitrabahtera Segara Sejati Tbk (MBSS) Plans Construction of 92 Barges Worth Rp 750.32 Billion Under New Controller Haji Andy Wibowo",
+      "blurb": null,
+      "tickers": [
+        "MBSS.JK"
+      ],
+      "supporting_news_ids": [
+        35923
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_08",
       "slot": "flash",
       "event": "Prajogo Pangestu acquires a 15% stake in Chandra Asri Pacific",
       "headline": "Prajogo Pangestu acquires a 15% stake in PT Chandra Asri Pacific Tbk (TPIA.JK) for Rp 16.64 trillion.",
@@ -83,7 +132,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
       "event": "Police investigate alleged DSSA stock manipulation and trace Rp10.6 trillion in gains.",
       "headline": "Police named 18 suspects in alleged Dian Swastatika Sentosa (DSSA) share manipulation involving Rp10.6 trillion in gains",
@@ -96,40 +145,68 @@
         35897,
         35900
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: OJK said any return of the alleged gains to investors awaits the criminal trial's outcome."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_10",
       "slot": "flash",
-      "event": "Danantara transfers GMFI Series B shares to GIAA through an inbreng for GIAA's rights issue.",
-      "headline": "PT Danantara Asset Management Transfers 82.1 Billion GMFI Series B Shares to PT Garuda Indonesia Tbk via Inbreng",
+      "event": "Indofood CBP completes its share buyback",
+      "headline": "PT Indofood CBP Sukses Makmur Tbk (ICBP) Completes Buyback of 858,000 Shares as Stock Gains 4.89% in Three Months",
+      "blurb": null,
+      "tickers": [
+        "ICBP.JK"
+      ],
+      "supporting_news_ids": [
+        35925
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_11",
+      "slot": "flash",
+      "event": "Indofood completes its share buyback",
+      "headline": "PT Indofood Sukses Makmur Tbk (INDF) Completes Buyback of 2.17 Million Shares",
+      "blurb": null,
+      "tickers": [
+        "INDF.JK"
+      ],
+      "supporting_news_ids": [
+        35924
+      ],
+      "copy_decision": "new story"
+    },
+    {
+      "id": "cur_12",
+      "slot": "flash",
+      "event": "Garuda Indonesia pursues a rights issue funded partly with GMFI shares",
+      "headline": "Garuda Indonesia (GIAA) receives 82,100,173,900 GMFI shares through an inbreng",
       "blurb": null,
       "tickers": [
         "GIAA.JK",
         "GMFI.JK"
       ],
       "supporting_news_ids": [
+        35931,
         35914
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: GIAA holds 73.05% of GMFI after the transfer."
+    },
+    {
+      "id": "cur_13",
+      "slot": "flash",
+      "event": "Semen Indonesia merges seven subsidiaries into Semen Indonesia Distributor",
+      "headline": "PT Semen Indonesia Tbk (SMGR) Merges Seven Subsidiaries into PT Semen Indonesia Distributor in Rp 1.618 Trillion Transaction",
+      "blurb": null,
+      "tickers": [
+        "SMGR.JK"
+      ],
+      "supporting_news_ids": [
+        35926
       ],
       "copy_decision": "new story"
     },
     {
-      "id": "cur_08",
-      "slot": "flash",
-      "event": "BSSR approves a US$60 million second interim dividend for fiscal 2026.",
-      "headline": "Baramulti Suksessarana (BSSR) announced a US$60 million second interim dividend for 2026",
-      "blurb": null,
-      "tickers": [
-        "BSSR.JK"
-      ],
-      "supporting_news_ids": [
-        35917,
-        35903
-      ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The second interim dividend is equivalent to Rp1.1 trillion in total."
-    },
-    {
-      "id": "cur_09",
+      "id": "cur_14",
       "slot": "flash",
       "event": "BLES reports strong 2026 results and expects positive momentum to continue.",
       "headline": "Superior Prima Sukses (BLES) Expects Positive Momentum Through End of 2026",
@@ -140,10 +217,10 @@
       "supporting_news_ids": [
         35916
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_15",
       "slot": "flash",
       "event": "OJK places Bank MNC Internasional under intensive supervision",
       "headline": "OJK Places PT Bank MNC Internasional Tbk (BABP) Under Intensive Supervision Over Liquidity Concerns",
@@ -157,21 +234,22 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_16",
       "slot": "flash",
-      "event": "OJK completes 49 capital market integrity reform subprograms",
-      "headline": "OJK and IDX Roll Out Capital Market Integrity Reforms to Prevent MSCI Downgrade of Indonesia",
+      "event": "Asuransi Bintang receives a shareholder loan from Srihana Utama",
+      "headline": "PT Asuransi Bintang Tbk (ASBI.JK) confirms a Rp22,669,928,416 shareholder loan for potential Tier 1 Limited capital recognition",
       "blurb": null,
       "tickers": [
-        "PANR.JK"
+        "ASBI.JK"
       ],
       "supporting_news_ids": [
-        35899
+        35932,
+        35927
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "new story"
     },
     {
-      "id": "cur_12",
+      "id": "cur_17",
       "slot": "flash",
       "event": "FLMC approves a Rp78.12 billion private placement to Futura Living Investama.",
       "headline": "PT Falmaco Nonwoven Industri Tbk (FLMC) Announces Private Placement to PT Futura Living Investama",
@@ -182,18 +260,31 @@
       "supporting_news_ids": [
         35913
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_13",
+      "id": "cur_18",
       "slot": "flash",
-      "event": "The rupiah weakens in 2026 as Bank Indonesia intervenes in currency markets.",
-      "headline": "The rupiah strengthened to Rp 18,460 per US dollar in the final 2026 session after weakening nearly 10% over the year",
+      "event": "Rupiah weakens through 2026 as Bank Indonesia intervenes",
+      "headline": "The rupiah ended 2026 down 9.41% against the US dollar despite a 0.34% final-session gain.",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
+        35919,
         35911,
         35918
+      ],
+      "copy_decision": "rewritten: 1 new articles with a new fact: The rupiah closed 2026 at Rp 18,424 per US dollar, up 0.34% on the final trading day."
+    },
+    {
+      "id": "cur_19",
+      "slot": "flash",
+      "event": "Pupuk Indonesia plans factory modernization and distribution digitalization",
+      "headline": "Pupuk Indonesia Pursues Factory Modernization and Distribution Digitalization to Strengthen National Food Self-Sufficiency",
+      "blurb": null,
+      "tickers": [],
+      "supporting_news_ids": [
+        35930
       ],
       "copy_decision": "new story"
     }
@@ -203,23 +294,24 @@
       "id": "wtw_01",
       "sort_date": "2027-01-12",
       "timing_label": "12 Jan 2027",
-      "title": "FLMC private-placement shares list",
+      "title": "BSSR regular-market cum date for its US$60 million interim dividend",
       "tickers": [
-        "FLMC.JK"
+        "BSSR.JK"
       ],
       "supporting_news_ids": [
-        35913
+        35917,
+        35903
       ]
     },
     {
       "id": "wtw_02",
-      "sort_date": "2027-06-30",
-      "timing_label": "By 30 Jun 2027",
-      "title": "MSCI expected decision on Indonesia's equity-market classification",
+      "sort_date": "2027-04-30",
+      "timing_label": "30 Apr 2027",
+      "title": "MSCI consultation on Indonesia's equity classification closes",
       "tickers": [],
       "supporting_news_ids": [
         35912,
-        35906
+        35899
       ]
     }
   ]
