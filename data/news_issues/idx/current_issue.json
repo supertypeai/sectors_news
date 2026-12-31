@@ -1,23 +1,21 @@
 {
   "issue_date": "2026-12-31",
   "window_start": "2026-12-30T13:50:00Z",
-  "window_end": "2026-12-31T09:57:34Z",
+  "window_end": "2026-12-31T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Indonesia introduces mining PNBP rule PMK No. 95/2026",
-    "headline": "Indonesia introduces mining PNBP rule tied to 60% of economic benefits",
-    "blurb": "PMK No. 95/2026, promulgated on 28 December, requires designated miners to pay the shortfall if existing state receipts are below 60% of total economic benefits from resource operations. In the calculation, costs of goods sold cannot exceed 50% of revenue, with any excess added back to after-tax net profit, potentially increasing payments. Stockbit's analysis for the first nine months of 2026 found COGS-to-revenue ratios of around 65% to 70% at Bayan Resources and Adaro Andalan Indonesia, and approximately 74% to 79% at Indo Tambangraya Megah and Bukit Asam. Investors are awaiting the designated-company list, COGS definition and first financial year covered, while treatment of smelters and downstream processing remains unclear.",
+    "event": "Indonesia's Finance Ministry issues PMK 95/2026 mining-revenue rule",
+    "headline": "Indonesia’s Finance Ministry issues mining-revenue rule with 60% threshold",
+    "blurb": "PMK 95/2026 requires designated mining companies to pay a shortfall if existing state receipts fall below 60% of total economic benefits from natural-resource operations. Costs of goods sold cannot exceed 50% of revenue in the calculation, with any excess added back to after-tax net profit. Abadi Nusantara Hijau Investama said at its 30 December public expose that it was reviewing the rule’s mechanism and implementation. It will assess effects on financial and operational performance once implementation is clear and prepare mitigation steps.",
     "tickers": [
-      "BYAN.JK",
-      "AADI.JK",
-      "ITMG.JK",
-      "PTBA.JK"
+      "PACK.JK"
     ],
     "supporting_news_ids": [
+      35935,
       35895
     ],
-    "copy_decision": "kept: same articles"
+    "copy_decision": "rewritten: 1 new articles with a new fact: PACK management said at its public expose on 30 December 2026 that it was reviewing the rule’s mechanism and implementation."
   },
   "sections": {
     "capital_raising_buybacks": [
@@ -31,9 +29,10 @@
           "WIKA.JK"
         ],
         "supporting_news_ids": [
+          35936,
           35929
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: 1 new articles, no new fact"
       }
     ],
     "market_structure_policy": [
@@ -48,7 +47,7 @@
           35912,
           35899
         ],
-        "copy_decision": "rewritten: moved from flash to story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "deals_control": [
@@ -66,12 +65,56 @@
         "supporting_news_ids": [
           35922
         ],
+        "copy_decision": "kept: same articles"
+      },
+      {
+        "id": "cur_05",
+        "slot": "story",
+        "event": "PP Presisi divests its stake in Lancarjaya Mandiri Abadi",
+        "headline": "PPRE divests 51% of Lancarjaya Mandiri Abadi for Rp1.61 trillion",
+        "blurb": "PP Presisi completed the transaction with Lancarjaya Investama Abadi on 29 December 2026. It expects lower interest expenses and higher net income at PPRE following partial bank loan repayment.",
+        "tickers": [
+          "PTPP.JK",
+          "PPRE.JK",
+          "PPRO.JK"
+        ],
+        "supporting_news_ids": [
+          35934
+        ],
         "copy_decision": "new story"
+      },
+      {
+        "id": "cur_06",
+        "slot": "story",
+        "event": "Mitrabahtera Segara Sejati contracts for construction of 92 barges",
+        "headline": "MBSS contracts construction of 92 barges for Rp750.32 billion",
+        "blurb": "Dok dan Perkapalan Gandasari Indonesia will build 60 barges for Rp480.28 billion, while Gandasri Shipyard Bintan will build 32 for Rp270.04 billion. Both builders are affiliated with Mitrabahtera Segara Sejati through its controlling shareholder, Wibowo Group Capital.",
+        "tickers": [
+          "MBSS.JK"
+        ],
+        "supporting_news_ids": [
+          35923
+        ],
+        "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_05",
+        "id": "cur_07",
+        "slot": "story",
+        "event": "Bank Jago reports January-November profit and broker outlook",
+        "headline": "ARTO reports 45% January-November profit growth as broker sees full-year miss",
+        "blurb": "Bank Jago's bank-only net profit reached Rp361.2 billion, 87% of the full-year estimate, while November provisions rose 80% to Rp136.2 billion and the 11-month cost of credit reached 4.8%, above management's 4.6%-4.7% guidance. BRI Danareksa analyst Victor Stefano expects high credit costs and tight liquidity to weigh on full-year profit but maintains a buy recommendation with a Rp1,300 target price.",
+        "tickers": [
+          "ARTO.JK"
+        ],
+        "supporting_news_ids": [
+          35939
+        ],
+        "copy_decision": "new story"
+      },
+      {
+        "id": "cur_08",
         "slot": "story",
         "event": "Bank Bumi Arta targets 367.8% profit growth through 2026",
         "headline": "BNBA targets up to 367.8% profit growth through 2026",
@@ -88,7 +131,7 @@
   },
   "flash": [
     {
-      "id": "cur_06",
+      "id": "cur_09",
       "slot": "flash",
       "event": "BSSR approves a US$60 million second interim dividend for fiscal 2026.",
       "headline": "Baramulti Suksessarana (BSSR) announced a US$60 million second interim dividend for 2026",
@@ -103,36 +146,23 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_07",
+      "id": "cur_10",
       "slot": "flash",
-      "event": "Mitrabahtera Segara Sejati signs contracts to build 92 barges",
-      "headline": "PT Mitrabahtera Segara Sejati Tbk (MBSS) Plans Construction of 92 Barges Worth Rp 750.32 Billion Under New Controller Haji Andy Wibowo",
-      "blurb": null,
-      "tickers": [
-        "MBSS.JK"
-      ],
-      "supporting_news_ids": [
-        35923
-      ],
-      "copy_decision": "new story"
-    },
-    {
-      "id": "cur_08",
-      "slot": "flash",
-      "event": "Prajogo Pangestu acquires a 15% stake in Chandra Asri Pacific",
-      "headline": "Prajogo Pangestu acquires a 15% stake in PT Chandra Asri Pacific Tbk (TPIA.JK) for Rp 16.64 trillion.",
+      "event": "Prajogo Pangestu acquires 15% of Chandra Asri Pacific from Thai Oil",
+      "headline": "Prajogo Pangestu acquired a 15% stake in Chandra Asri Pacific (TPIA) for Rp16.64 trillion",
       "blurb": null,
       "tickers": [
         "TPIA.JK"
       ],
       "supporting_news_ids": [
+        35938,
         35904,
         35898
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 1 new articles with a new fact: TPIA shares closed up 11.52% on 30 December."
     },
     {
-      "id": "cur_09",
+      "id": "cur_11",
       "slot": "flash",
       "event": "Police investigate alleged DSSA stock manipulation and trace Rp10.6 trillion in gains.",
       "headline": "Police named 18 suspects in alleged Dian Swastatika Sentosa (DSSA) share manipulation involving Rp10.6 trillion in gains",
@@ -148,7 +178,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_12",
       "slot": "flash",
       "event": "Indofood CBP completes its share buyback",
       "headline": "PT Indofood CBP Sukses Makmur Tbk (ICBP) Completes Buyback of 858,000 Shares as Stock Gains 4.89% in Three Months",
@@ -159,10 +189,10 @@
       "supporting_news_ids": [
         35925
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_13",
       "slot": "flash",
       "event": "Indofood completes its share buyback",
       "headline": "PT Indofood Sukses Makmur Tbk (INDF) Completes Buyback of 2.17 Million Shares",
@@ -173,10 +203,10 @@
       "supporting_news_ids": [
         35924
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_12",
+      "id": "cur_14",
       "slot": "flash",
       "event": "Garuda Indonesia pursues a rights issue funded partly with GMFI shares",
       "headline": "Garuda Indonesia (GIAA) receives 82,100,173,900 GMFI shares through an inbreng",
@@ -189,10 +219,10 @@
         35931,
         35914
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: GIAA holds 73.05% of GMFI after the transfer."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_13",
+      "id": "cur_15",
       "slot": "flash",
       "event": "Semen Indonesia merges seven subsidiaries into Semen Indonesia Distributor",
       "headline": "PT Semen Indonesia Tbk (SMGR) Merges Seven Subsidiaries into PT Semen Indonesia Distributor in Rp 1.618 Trillion Transaction",
@@ -203,10 +233,10 @@
       "supporting_news_ids": [
         35926
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_14",
+      "id": "cur_16",
       "slot": "flash",
       "event": "BLES reports strong 2026 results and expects positive momentum to continue.",
       "headline": "Superior Prima Sukses (BLES) Expects Positive Momentum Through End of 2026",
@@ -220,21 +250,22 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_15",
+      "id": "cur_17",
       "slot": "flash",
-      "event": "OJK places Bank MNC Internasional under intensive supervision",
-      "headline": "OJK Places PT Bank MNC Internasional Tbk (BABP) Under Intensive Supervision Over Liquidity Concerns",
+      "event": "OJK intensively supervises Bank MNC Internasional over liquidity",
+      "headline": "OJK places Bank MNC Internasional (BABP) under intensive supervision as its September 2026 liquidity ratios stood below 100%.",
       "blurb": null,
       "tickers": [
         "BABP.JK"
       ],
       "supporting_news_ids": [
+        35937,
         35907
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "rewritten: 1 new articles with a new fact: BABP’s September 2026 LCR was 81.09% and its NSFR was 91.76%."
     },
     {
-      "id": "cur_16",
+      "id": "cur_18",
       "slot": "flash",
       "event": "Asuransi Bintang receives a shareholder loan from Srihana Utama",
       "headline": "PT Asuransi Bintang Tbk (ASBI.JK) confirms a Rp22,669,928,416 shareholder loan for potential Tier 1 Limited capital recognition",
@@ -246,10 +277,10 @@
         35932,
         35927
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_17",
+      "id": "cur_19",
       "slot": "flash",
       "event": "FLMC approves a Rp78.12 billion private placement to Futura Living Investama.",
       "headline": "PT Falmaco Nonwoven Industri Tbk (FLMC) Announces Private Placement to PT Futura Living Investama",
@@ -263,7 +294,7 @@
       "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_18",
+      "id": "cur_20",
       "slot": "flash",
       "event": "Rupiah weakens through 2026 as Bank Indonesia intervenes",
       "headline": "The rupiah ended 2026 down 9.41% against the US dollar despite a 0.34% final-session gain.",
@@ -274,10 +305,10 @@
         35911,
         35918
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The rupiah closed 2026 at Rp 18,424 per US dollar, up 0.34% on the final trading day."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_19",
+      "id": "cur_21",
       "slot": "flash",
       "event": "Pupuk Indonesia plans factory modernization and distribution digitalization",
       "headline": "Pupuk Indonesia Pursues Factory Modernization and Distribution Digitalization to Strengthen National Food Self-Sufficiency",
@@ -286,32 +317,32 @@
       "supporting_news_ids": [
         35930
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     }
   ],
   "what_to_watch": [
     {
       "id": "wtw_01",
-      "sort_date": "2027-01-12",
-      "timing_label": "12 Jan 2027",
-      "title": "BSSR regular-market cum date for its US$60 million interim dividend",
+      "sort_date": "2027-01-11",
+      "timing_label": "11 Jan 2027",
+      "title": "FLMC private-placement shares are distributed",
       "tickers": [
-        "BSSR.JK"
+        "FLMC.JK"
       ],
       "supporting_news_ids": [
-        35917,
-        35903
+        35913
       ]
     },
     {
       "id": "wtw_02",
-      "sort_date": "2027-04-30",
-      "timing_label": "30 Apr 2027",
-      "title": "MSCI consultation on Indonesia's equity classification closes",
-      "tickers": [],
+      "sort_date": "2027-01-12",
+      "timing_label": "12 Jan 2027",
+      "title": "FLMC private-placement shares list",
+      "tickers": [
+        "FLMC.JK"
+      ],
       "supporting_news_ids": [
-        35912,
-        35899
+        35913
       ]
     }
   ]
