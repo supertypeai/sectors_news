@@ -1,7 +1,7 @@
 {
   "issue_date": "2027-01-01",
   "window_start": "2026-12-31T13:50:00Z",
-  "window_end": "2027-01-01T09:57:44Z",
+  "window_end": "2027-01-01T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
@@ -40,7 +40,7 @@
         "supporting_news_ids": [
           35948
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "capital_raising_buybacks": [
@@ -69,7 +69,7 @@
           35955,
           35943
         ],
-        "copy_decision": "rewritten: 1 new articles with a new fact: OJK put banking-industry CAR at 24.23% as of October 2026."
+        "copy_decision": "kept: same articles"
       },
       {
         "id": "cur_06",
@@ -84,7 +84,7 @@
         "supporting_news_ids": [
           35950
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ],
     "earnings_guidance": [
@@ -112,13 +112,29 @@
         "supporting_news_ids": [
           35949
         ],
+        "copy_decision": "kept: same articles"
+      }
+    ],
+    "deals_control": [
+      {
+        "id": "cur_09",
+        "slot": "story",
+        "event": "PSAT subsidiary sells bulk carrier vessel for USD9.95 million",
+        "headline": "PSAT subsidiary sells bulk carrier for USD9.95 million",
+        "blurb": "Pancaran Samudera's subsidiary, Pancaran Karya Shipping, sold the vessel to BF Marine Limited under a 28 December memorandum of agreement. The company says the sale supports fleet regeneration by replacing vessels over 20 years old and is expected to reduce maintenance costs.",
+        "tickers": [
+          "PSAT.JK"
+        ],
+        "supporting_news_ids": [
+          35956
+        ],
         "copy_decision": "new story"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_09",
+      "id": "cur_10",
       "slot": "flash",
       "event": "Soho Global Health announces Rp520.35 billion interim dividend",
       "headline": "Soho Global Health (SOHO.JK) will distribute an interim dividend totaling Rp520.35 billion",
@@ -130,10 +146,10 @@
         35953,
         35945
       ],
-      "copy_decision": "rewritten: 1 new articles with a new fact: The interim dividend totals Rp520.35 billion, with payment scheduled for 29 January 2027."
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_10",
+      "id": "cur_11",
       "slot": "flash",
       "event": "Mitrabahtera Segara Sejati signs Rp750.32 billion barge-building contract",
       "headline": "PT Mitrabahtera Segara Sejati Tbk (MBSS) Shares Hit Auto Reject Top After Announcing Rp750.32 Billion Contract to Build 92 Barges",
@@ -144,10 +160,10 @@
       "supporting_news_ids": [
         35954
       ],
-      "copy_decision": "new story"
+      "copy_decision": "kept: same articles"
     },
     {
-      "id": "cur_11",
+      "id": "cur_12",
       "slot": "flash",
       "event": "HELI completes acquisition of 60% stake in PEAR",
       "headline": "Hermanto Tanoko-Backed Issuer PT Jaya Trishindo Tbk (HELI) Completes Acquisition of 60% Stake in PT Putra Elang Angkasaraya",
