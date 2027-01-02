@@ -1,19 +1,20 @@
 {
   "issue_date": "2027-01-02",
   "window_start": "2027-01-01T13:50:00Z",
-  "window_end": "2027-01-02T09:57:39Z",
+  "window_end": "2027-01-02T13:50:00Z",
   "lead": {
     "id": "cur_01",
     "slot": "lead",
-    "event": "Global oil prices react to escalating US-Iran conflict and strikes",
-    "headline": "Analysts say Brent could approach US$100 after US-Israel strikes on Iran",
-    "blurb": "Brent gained $6.01, or 7.1%, to $90.33 per barrel on 31 December, while WTI rose 5.9% to $80.87. Phillip Nova senior analyst Priyanka Sachdeva and Eurasia Group said a rise to that level could not be ruled out if the conflict escalated. Trading is due to resume on 4 January.",
+    "event": "Global oil prices surge amid US-Israel-Iran conflict",
+    "headline": "Brent rises 7.1% to $90.33 as Iran bans tankers from Gulf terminals",
+    "blurb": "Iran’s Revolutionary Guard said the docking ban took effect at 17:00 Tehran time on Saturday and warned that terminals violating it could be treated as legitimate targets. WTI crude futures rose nearly 8% in weekend trading on IG’s platform, amid concerns over the Strait of Hormuz, which carried about 20% of global oil supply before the conflict. Phillip Nova analyst Priyanka Sachdeva and Eurasia Group said Brent could approach $100 per barrel when trading resumes, with further gains possible if the conflict escalates.",
     "tickers": [],
     "supporting_news_ids": [
+      35967,
       35962,
       35957
     ],
-    "copy_decision": "rewritten: 1 new articles with a new fact: After US-Israel air strikes on Iran, Brent could approach US$100 per barrel when trading reopens on Monday, 4 January 2027."
+    "copy_decision": "rewritten: 1 new articles with a new fact: Iran’s Revolutionary Guard announced a ban on tanker ships docking at Gulf and Gulf of Oman oil terminals, effective at 17:00 Tehran time on Saturday."
   },
   "sections": {
     "deals_control": [
@@ -32,23 +33,42 @@
         "copy_decision": "kept: same articles"
       }
     ],
-    "capital_raising_buybacks": [
+    "macro_flows": [
       {
         "id": "cur_03",
         "slot": "story",
-        "event": "BTN prepares Rp3–4 trillion in additional capital for 2027",
-        "headline": "BTN plans Rp3–4 trillion in additional capital for 2027",
-        "blurb": "The banking industry's CAR fell to 24.23% in October 2026, from 24.30% in September and 26.38% a year earlier. BTN is considering AT1 instruments and Tier 2 subordinated debt, with potential investors including Danantara Asset Management, Danareksa Investment Management and SMF. It aims to keep its CAR above 17%.",
+        "event": "QatarEnergy suspends port operations at Ras Laffan and Mesaieed",
+        "headline": "QatarEnergy suspends Ras Laffan and Mesaieed ports, orders all vessels out",
+        "blurb": "The 2 January shutdown followed an IRGC threat to target Gulf ports loading tankers after 5:00 PM Tehran time. Petronet LNG had issued QatarEnergy a force majeure notice on 1 January after receiving no confirmation that LNG supplies would resume.",
         "tickers": [],
         "supporting_news_ids": [
-          35959
+          35966
+        ],
+        "copy_decision": "new story"
+      }
+    ],
+    "capital_raising_buybacks": [
+      {
+        "id": "cur_04",
+        "slot": "story",
+        "event": "Salim Group issuers conclude Rp2.25 trillion share buyback programs",
+        "headline": "INDF, ICBP and LSIP complete Rp2.25 trillion buybacks",
+        "blurb": "London Sumatra repurchased 1,303,000 shares under its Rp750 billion buyback. Indofood, Indofood CBP and London Sumatra each funded their programs with Rp750 billion of internal cash, capped at 20% of paid-up capital, and repurchased 4,326,700 shares combined.",
+        "tickers": [
+          "ICBP.JK",
+          "INDF.JK",
+          "LSIP.JK"
+        ],
+        "supporting_news_ids": [
+          35965,
+          35964
         ],
         "copy_decision": "rewritten: moved from flash to story"
       }
     ],
     "earnings_guidance": [
       {
-        "id": "cur_04",
+        "id": "cur_05",
         "slot": "story",
         "event": "Intermedia Capital reports a narrower loss for the first nine months of 2026",
         "headline": "MDIA reports 16.46% narrower nine-month 2026 loss at Rp9.03 billion",
@@ -59,38 +79,22 @@
         "supporting_news_ids": [
           35963
         ],
-        "copy_decision": "new story"
+        "copy_decision": "kept: same articles"
       }
     ]
   },
   "flash": [
     {
-      "id": "cur_05",
-      "slot": "flash",
-      "event": "Salim Group completes share buybacks at ICBP, INDF, and LSIP",
-      "headline": "Salim Group Completes Rp2.25 Trillion Share Buyback Across ICBP, INDF, and LSIP",
-      "blurb": null,
-      "tickers": [
-        "ICBP.JK",
-        "INDF.JK",
-        "LSIP.JK"
-      ],
-      "supporting_news_ids": [
-        35964
-      ],
-      "copy_decision": "new story"
-    },
-    {
       "id": "cur_06",
       "slot": "flash",
-      "event": "Jakarta Composite Index records a 41% decline in 2026",
-      "headline": "JCI Plunges 41% in 2026, Worst Among Major Global Markets",
+      "event": "BTN prepares Rp3–4 trillion in additional capital for 2027",
+      "headline": "BTN plans Rp3–4 trillion in additional capital for 2027",
       "blurb": null,
       "tickers": [],
       "supporting_news_ids": [
-        35960
+        35959
       ],
-      "copy_decision": "kept: same articles"
+      "copy_decision": "kept: same articles, headline kept in flash from story"
     }
   ],
   "what_to_watch": [
